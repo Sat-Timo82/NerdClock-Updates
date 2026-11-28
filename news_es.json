@@ -1,8 +1,24 @@
 {
- "updated": 1795883096,
+ "updated": 1795905367,
  "mode": "stichworte",
  "lang": "es",
  "items": [
+  {
+   "title": "Blackrock Leads Record $5.78B Bitcoin ETF Exodus With $4.83B Exit",
+   "summary": "U.S. spot bitcoin ETFs shed $389.03 million on Friday, extending their losing streak to eight trading sessions.",
+   "source": "Bitcoin.com News",
+   "ts": 1795899013,
+   "url": "https://news.bitcoin.com/bitcoin-etf/blackrock-leads-record-5-78b-bitcoin-etf-exodus-with-4-83b-exit/",
+   "ad": false
+  },
+  {
+   "title": "Liquid Network Hackers Move 598.5 BTC After Months of Dormancy",
+   "summary": "Liquid Network hackers moved 598.5 BTC worth $35.5M into two fresh addresses nearly three months after September's $320M exploit.",
+   "source": "Bitcoin.com News",
+   "ts": 1795895104,
+   "url": "https://news.bitcoin.com/crypto-news/liquid-network-hackers-move-598-5-btc-after-months-of-dormancy/",
+   "ad": false
+  },
   {
    "title": "2017 Whale Moves Nearly 760 BTC as Bitcoin Price Struggles Below $60K",
    "summary": "Dormant bitcoin wallets moved $135M in November, including a $45M fortune from 2017, despite bitcoin's steep monthly price decline.",
@@ -44,43 +60,27 @@
    "ad": false
   },
   {
-   "title": "Bitcoin Price Lags as Wall Street Posts Its Best Week Since 2022",
-   "summary": "Bitcoin price slipped to $60K after a Black Friday drop to $58,792 while the S&P 500 rose 5.6% and the Dow had its best week since 2022.",
-   "source": "Bitcoin.com News",
-   "ts": 1795854621,
-   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-lags-wall-street-best-week-since-2022/",
-   "ad": false
-  },
-  {
-   "title": "Chamath Palihapitiya Warns AI Could Crack Bitcoin as Leaders Push Back",
-   "summary": "Chamath Palihapitiya warns AI could break Bitcoin's cryptography, drawing sharp rebuttals from industry leaders.",
-   "source": "Bitcoin.com News",
-   "ts": 1795851026,
-   "url": "https://news.bitcoin.com/featured/chamath-palihapitiya-warns-ai-could-crack-bitcoin-as-leaders-push-back/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin's Correlation With Gold Hits Record High, Galaxy Research Finds",
-   "summary": "Bitcoin's daily price moves tracked gold more closely over 90 trading days than at any point in Galaxy Research's data going back to 2011. The correlation",
-   "source": "Bitcoin.com News",
-   "ts": 1795843852,
-   "url": "https://news.bitcoin.com/featured/bitcoins-correlation-with-gold-hits-record-high-galaxy-research-finds/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Whales Add 121,117 BTC as Price Falls Nearly 30%",
-   "summary": "Bitcoin addresses holding 1,000 to 10,000 BTC added 121,117 BTC in the first 52 days of the fourth quarter as bitcoin fell 29.5%, Cryptoquant found.",
-   "source": "Bitcoin.com News",
-   "ts": 1795838737,
-   "url": "https://news.bitcoin.com/market-updates/bitcoin-whales-add-121117-btc-as-price-falls-nearly-30/",
-   "ad": false
-  },
-  {
    "title": "Could AI Break Bitcoin? Not Yet, Research Firm K33 Says",
    "summary": "A draft AI-assisted proof of the Riemann Hypothesis renewed worries about the math securing Bitcoin, but K33 says no cryptographic compromise has been demonstrated.",
    "source": "Decrypt",
    "ts": 1795812362,
    "url": "https://decrypt.co/384218/could-ai-break-bitcoin-not-yet-research-firm-k33-says",
+   "ad": false
+  },
+  {
+   "title": "4 Scary Bitcoin Charts That Suggest This Bear Market Is Different",
+   "summary": "Bitcoin is trading below several of its most popular long-term price models, breaking historical support levels that previously helped investors anticipate the cryptocurrency's eventual recovery from prolonged, painful bear markets.",
+   "source": "Decrypt",
+   "ts": 1795808762,
+   "url": "https://decrypt.co/384177/bitcoin-4-scary-charts-crypto-winter-bear-market",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin whales pile into BTC despite shrinking profit cushion",
+   "summary": "CryptoQuant data shows Bitcoin whales are breaking with historical fourth-quarter selling patterns despite a market downturn.",
+   "source": "Cointelegraph",
+   "ts": 1795807380,
+   "url": "https://cointelegraph.com/markets/bitcoin-whales-pile-btc-despite-shrinking-profit-cushion?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign",
    "ad": false
   }
  ]
