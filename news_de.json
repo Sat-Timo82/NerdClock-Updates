@@ -1,8 +1,16 @@
 {
- "updated": 1795922141,
+ "updated": 1795955488,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "KI soll Bitcoin knacken: \"Wird der Kurs unweigerlich auf null fallen?\"",
+   "summary": "Ein Investor und Unternehmer fragt sich, ob Bitcoin gegen KI-Angriffe geschützt ist. Michael Saylor und Adam geben Antwort. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1795923000,
+   "url": "https://www.btc-echo.de/news/ki-soll-bitcoin-knacken-wird-der-kurs-unweigerlich-auf-null-fallen-241730/",
+   "ad": false
+  },
   {
    "title": "Bitcoin vor historischem Minus – ETF-Premiere in der Schweiz",
    "summary": "Bitcoin steuert auf eines seiner schwächsten Schlussquartale zu, Strategy sitzt auf Milliardenverlusten und die Schweiz startet ihren ersten echten Bitcoin ETF. Das sind die fünf wichtigsten Krypto-News der Woche. Source: BTC-ECHO BTC-ECHO",
@@ -73,14 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1795795200,
    "url": "https://www.btc-echo.de/news/zwischen-nvidia-und-zinsangst-wie-steht-es-um-bitcoin-241664/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Haltefrist: Kabinettstermin schon wieder abgesagt",
-   "summary": "Die neue Krypto-Steuer soll nun doch nicht mehr am 9. Dezember im Kabinett beraten werden. Ist das Ende der Bitcoin-Haltefrist für 2027 damit endgültig vom Tisch?",
-   "source": "Blocktrainer",
-   "ts": 1795782219,
-   "url": "https://www.blocktrainer.de/blog/bitcoin-haltefrist-kabinettstermin-schon-wieder-abgesagt",
    "ad": false
   }
  ]

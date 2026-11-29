@@ -1,5 +1,5 @@
 {
- "updated": 1795922141,
+ "updated": 1795955488,
  "mode": "stichworte",
  "lang": "es",
  "items": [
@@ -20,27 +20,11 @@
    "ad": false
   },
   {
-   "title": "Blackrock Leads Record $5.78B Bitcoin ETF Exodus With $4.83B Exit",
-   "summary": "U.S. spot bitcoin ETFs shed $389.03 million on Friday, extending their losing streak to eight trading sessions.",
-   "source": "Bitcoin.com News",
-   "ts": 1795899013,
-   "url": "https://news.bitcoin.com/bitcoin-etf/blackrock-leads-record-5-78b-bitcoin-etf-exodus-with-4-83b-exit/",
-   "ad": false
-  },
-  {
-   "title": "Liquid Network Hackers Move 598.5 BTC After Months of Dormancy",
-   "summary": "Liquid Network hackers moved 598.5 BTC worth $35.5M into two fresh addresses nearly three months after September's $320M exploit.",
-   "source": "Bitcoin.com News",
-   "ts": 1795895104,
-   "url": "https://news.bitcoin.com/crypto-news/liquid-network-hackers-move-598-5-btc-after-months-of-dormancy/",
-   "ad": false
-  },
-  {
-   "title": "2017 Whale Moves Nearly 760 BTC as Bitcoin Price Struggles Below $60K",
-   "summary": "Dormant bitcoin wallets moved $135M in November, including a $45M fortune from 2017, despite bitcoin's steep monthly price decline.",
-   "source": "Bitcoin.com News",
-   "ts": 1795882217,
-   "url": "https://news.bitcoin.com/featured/2017-whale-moves-nearly-760-btc-as-bitcoin-price-struggles-below-60k/",
+   "title": "Inside Bhutan's Bitcoin Strategy w/ 3iQ's Tommaso Mancuso",
+   "summary": "Bitcoin Magazine Inside Bhutan's Bitcoin Strategy w/ 3iQ's Tommaso Mancuso Tommaso Mancuso – President & CIO of 3iQ – joins Spencer Nichols on the Bitcoin Magazine Podcast to explain how Bhutan built one of the world's most unusual Bitcoin stories. This post Inside Bhutan's Bitcoin Strategy w/ 3iQ's Tommaso Mancuso first…",
+   "source": "Bitcoin Magazine",
+   "ts": 1795878012,
+   "url": "https://bitcoinmagazine.com/videos/inside-bhutans-bitcoin-strategy-w-3iqs-tommaso-mancuso",
    "ad": false
   },
   {
@@ -81,6 +65,22 @@
    "source": "Cointelegraph",
    "ts": 1795807380,
    "url": "https://cointelegraph.com/markets/bitcoin-whales-pile-btc-despite-shrinking-profit-cushion?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign",
+   "ad": false
+  },
+  {
+   "title": "$7 Billion in Bitcoin Options Just Expired: Here's What It Means",
+   "summary": "Bitcoin's largest options expiry this month comes as traders increasingly seek protection against further losses, with some hedging against a potential drop to $40,000 before the end of the year.",
+   "source": "Decrypt",
+   "ts": 1795803363,
+   "url": "https://decrypt.co/384154/7-billion-bitcoin-options-just-expired-what-it-means",
+   "ad": false
+  },
+  {
+   "title": "Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack",
+   "summary": "Binance said its withdrawal recovery work is complete and the suspension tied to the Oct. 29 hack has been fully lifted, as researchers track North Korean launderers moving the stolen funds. This post Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack first appeared on Bitcoin Magazine and is written by…",
+   "source": "Bitcoin Magazine",
+   "ts": 1795802400,
+   "url": "https://bitcoinmagazine.com/news/binance-lifts-withdrawal-suspension-hack",
    "ad": false
   }
  ]
