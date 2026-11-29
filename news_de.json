@@ -1,8 +1,24 @@
 {
- "updated": 1795955488,
+ "updated": 1795985507,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Bitcoin oder Gold? Experte verrät seine Anlagestrategie",
+   "summary": "Gold und Bitcoin werden oft miteinander verglichen. Sollte man sich für eins der beiden entscheiden oder ist doch eine Kombination sinnvoll? Das sagt Experte Mark J. Valek. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1795968687,
+   "url": "https://www.btc-echo.de/news/bitcoin-oder-gold-experte-verraet-seine-anlagestrategie-241511/",
+   "ad": false
+  },
+  {
+   "title": "Hyperliquid im Krypto-ETF: Warum Anleger jetzt auf diese Marke achten",
+   "summary": "Franklin Templeton nimmt Hyperliquid ab 1. Dezember in seinen Krypto-Index-ETF auf. Doch kann davon auch der HYPEKurs profitieren? Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1795957200,
+   "url": "https://www.btc-echo.de/news/hyperliquid-im-krypto-etf-warum-anleger-jetzt-auf-diese-marke-achten-241749/",
+   "ad": false
+  },
   {
    "title": "KI soll Bitcoin knacken: \"Wird der Kurs unweigerlich auf null fallen?\"",
    "summary": "Ein Investor und Unternehmer fragt sich, ob Bitcoin gegen KI-Angriffe geschützt ist. Michael Saylor und Adam geben Antwort. Source: BTC-ECHO BTC-ECHO",
@@ -57,30 +73,6 @@
    "source": "BTC-ECHO",
    "ts": 1795834800,
    "url": "https://www.btc-echo.de/news/faellt-bitcoin-auf-28-200-us-dollar-analyst-geht-trotzdem-nicht-als-baer-ins-jahr-2027-241633/",
-   "ad": false
-  },
-  {
-   "title": "Strategys niedriges mNAV und hohe ETF-Abflüsse: JPMorgan identifiziert Signale der…",
-   "summary": "JPMorgan-Analysten ordnen die historisch niedrige Bewertung der Strategy-Aktie als Kapitulationssignal für den Bitcoin-Markt ein und verweisen auf hohe ETF-Abflüsse.",
-   "source": "Blocktrainer",
-   "ts": 1795803798,
-   "url": "https://www.blocktrainer.de/blog/jpmorgan-identifiziert-signale-der-kapitulation-im-bitcoin-markt",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin vor dem Death Cross: Droht BTC jetzt der Absturz?",
-   "summary": "In der Vergangenheit folgten auf das Signal teils Verluste von über 60 Prozent. Zuletzt ging es danach aber kaum noch abwärts. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1795800097,
-   "url": "https://www.btc-echo.de/news/bitcoin-vor-dem-death-cross-kommt-jetzt-der-todesstoss-fuer-btc-241714/",
-   "ad": false
-  },
-  {
-   "title": "Zwischen Nvidia und Zinsangst – Wie steht es um Bitcoin?",
-   "summary": "Erst Jubel über Jensen Huangs Rückkehr zu Nvidia, dann Bärenmarkt-Alarm beim Nasdaq: Bitcoin schwankte binnen zwei Tagen um mehr als 7.000 US-Dollar. Die größere Gefahr lauert aber woanders. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1795795200,
-   "url": "https://www.btc-echo.de/news/zwischen-nvidia-und-zinsangst-wie-steht-es-um-bitcoin-241664/",
    "ad": false
   }
  ]

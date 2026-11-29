@@ -1,22 +1,30 @@
 {
- "updated": 1795955488,
+ "updated": 1795985507,
  "mode": "stichworte",
  "lang": "es",
  "items": [
   {
-   "title": "Bitcoin Held at a Loss Tops 2022 Bear Market Levels, Analyst Says",
-   "summary": "More than half of bitcoin's measured supply was held at a paper loss, according to an analysis that included dormant and potentially lost coins. The 11.1",
+   "title": "Bitcoin in Focus as Cryptographers Unite Amid AI Breakthrough Rumors",
+   "summary": "Cryptographers form CIRG amid AI breakthrough rumors as Coinbase addresses Bitcoin security and the P versus NP debate intensifies.",
    "source": "Bitcoin.com News",
-   "ts": 1795919447,
-   "url": "https://news.bitcoin.com/market-updates/bitcoin-held-at-a-loss-tops-2022-bear-market-levels-analyst-says/",
+   "ts": 1795975345,
+   "url": "https://news.bitcoin.com/featured/bitcoin-in-focus-as-cryptographers-unite-amid-ai-breakthrough-rumors/",
    "ad": false
   },
   {
-   "title": "Two Solo Bitcoin Miners Hit $376K in Jackpots as 2026 Tally Reaches 41",
-   "summary": "Two solo bitcoin miners collect $376K in consecutive jackpots, bringing 2026's documented solo block count to 41 and total rewards to $7.66M.",
+   "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+   "summary": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June's record of $4.51 billion, after an eighth straight day of outflows on Friday.",
+   "source": "Decrypt",
+   "ts": 1795971662,
+   "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+   "ad": false
+  },
+  {
+   "title": "'The Dots Add Up': Saylor Hints at Fresh Bitcoin Buy as Strategy Sits Underwater",
+   "summary": "Michael Saylor hinted that Strategy may have bought more bitcoin while the company was sitting on an unrealized loss of about $13.2 billion on its crypto",
    "source": "Bitcoin.com News",
-   "ts": 1795907424,
-   "url": "https://news.bitcoin.com/mining/two-solo-bitcoin-miners-hit-376k-in-jackpots-as-2026-tally-reaches-41/",
+   "ts": 1795969231,
+   "url": "https://news.bitcoin.com/featured/the-dots-add-up-saylor-hints-at-fresh-bitcoin-buy-as-strategy-sits-underwater/",
    "ad": false
   },
   {
@@ -41,46 +49,6 @@
    "source": "Bitcoinist",
    "ts": 1795868973,
    "url": "https://bitcoinist.com/crypto-fear-and-greed-index-bitcoin-crash-bottom/",
-   "ad": false
-  },
-  {
-   "title": "Could AI Break Bitcoin? Not Yet, Research Firm K33 Says",
-   "summary": "A draft AI-assisted proof of the Riemann Hypothesis renewed worries about the math securing Bitcoin, but K33 says no cryptographic compromise has been demonstrated.",
-   "source": "Decrypt",
-   "ts": 1795812362,
-   "url": "https://decrypt.co/384218/could-ai-break-bitcoin-not-yet-research-firm-k33-says",
-   "ad": false
-  },
-  {
-   "title": "4 Scary Bitcoin Charts That Suggest This Bear Market Is Different",
-   "summary": "Bitcoin is trading below several of its most popular long-term price models, breaking historical support levels that previously helped investors anticipate the cryptocurrency's eventual recovery from prolonged, painful bear markets.",
-   "source": "Decrypt",
-   "ts": 1795808762,
-   "url": "https://decrypt.co/384177/bitcoin-4-scary-charts-crypto-winter-bear-market",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin whales pile into BTC despite shrinking profit cushion",
-   "summary": "CryptoQuant data shows Bitcoin whales are breaking with historical fourth-quarter selling patterns despite a market downturn.",
-   "source": "Cointelegraph",
-   "ts": 1795807380,
-   "url": "https://cointelegraph.com/markets/bitcoin-whales-pile-btc-despite-shrinking-profit-cushion?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign",
-   "ad": false
-  },
-  {
-   "title": "$7 Billion in Bitcoin Options Just Expired: Here's What It Means",
-   "summary": "Bitcoin's largest options expiry this month comes as traders increasingly seek protection against further losses, with some hedging against a potential drop to $40,000 before the end of the year.",
-   "source": "Decrypt",
-   "ts": 1795803363,
-   "url": "https://decrypt.co/384154/7-billion-bitcoin-options-just-expired-what-it-means",
-   "ad": false
-  },
-  {
-   "title": "Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack",
-   "summary": "Binance said its withdrawal recovery work is complete and the suspension tied to the Oct. 29 hack has been fully lifted, as researchers track North Korean launderers moving the stolen funds. This post Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack first appeared on Bitcoin Magazine and is written by…",
-   "source": "Bitcoin Magazine",
-   "ts": 1795802400,
-   "url": "https://bitcoinmagazine.com/news/binance-lifts-withdrawal-suspension-hack",
    "ad": false
   }
  ]
