@@ -1,8 +1,16 @@
 {
- "updated": 1795905367,
+ "updated": 1795922141,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Bitcoin vor historischem Minus – ETF-Premiere in der Schweiz",
+   "summary": "Bitcoin steuert auf eines seiner schwächsten Schlussquartale zu, Strategy sitzt auf Milliardenverlusten und die Schweiz startet ihren ersten echten Bitcoin ETF. Das sind die fünf wichtigsten Krypto-News der Woche. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1795921200,
+   "url": "https://www.btc-echo.de/news/bitcoin-vor-historischem-minus-etf-premiere-in-der-schweiz-241696/",
+   "ad": false
+  },
   {
    "title": "Vom \"Blockchain-Pionier\" zum Bitcoin-Kritiker: Was bleibt von Julian Hosp?",
    "summary": "Für Julian Hosp waren TenX und Cake zwei Erfolgsgeschichten, für Anleger nicht. Was die neue Amazon-Doku über den einstigen Bitcoin-Pionier erzählt – und was sie auslässt. Source: BTC-ECHO BTC-ECHO",
@@ -73,14 +81,6 @@
    "source": "Blocktrainer",
    "ts": 1795782219,
    "url": "https://www.blocktrainer.de/blog/bitcoin-haltefrist-kabinettstermin-schon-wieder-abgesagt",
-   "ad": false
-  },
-  {
-   "title": "Krypto-Prognose 2027: Warum Anleger bei Bitcoin vorerst nicht auf Rekorde hoffen sollten",
-   "summary": "Eine Jahresendrallye ist noch nicht vom Tisch. Abseits von Bitcoin sehen die Analysten attraktive Investmentchancen, allerdings birgt einer ihrer Favoriten erhebliche Risiken. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1795773600,
-   "url": "https://www.btc-echo.de/news/krypto-prognose-2027-warum-anleger-bei-bitcoin-vorerst-nicht-auf-rekorde-hoffen-241578/",
    "ad": false
   }
  ]
