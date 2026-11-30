@@ -1,78 +1,86 @@
 {
- "updated": 1796006386,
+ "updated": 1796045044,
  "mode": "stichworte",
  "lang": "nl",
  "items": [
   {
-   "title": "$1.8 Trillion Asset Manager Franklin Templeton Adds HYPE to Crypto ETF",
-   "summary": "Franklin Templeton will add hyperliquid (HYPE) to its crypto index ETF on Dec. 1, expanding the fund's portfolio to eight digital assets.",
+   "title": "Strategy Buys 1,195 Bitcoin Hours Before MSCI Index Exclusion",
+   "summary": "Strategy buys $71.5 million in bitcoin and repurchases $227.1 million in STRC as its MSCI removal threatens billions in passive selling.",
    "source": "Bitcoin.com News",
-   "ts": 1796002827,
-   "url": "https://news.bitcoin.com/finance/1-8-trillion-asset-manager-franklin-templeton-adds-hype-to-crypto-etf/",
+   "ts": 1796044395,
+   "url": "https://news.bitcoin.com/crypto-news/strategy-buys-1195-bitcoin-hours-before-msci-index-exclusion/",
    "ad": false
   },
   {
-   "title": "Bitcoin Price Faces 20% November Loss as Analysts Question Tax Selling",
-   "summary": "BTC faces November losses exceeding 20% as ETF outflows hit $5.78B, with analysts weighing tax-loss harvesting and broader economic pressures",
-   "source": "Bitcoin.com News",
-   "ts": 1795995038,
-   "url": "https://news.bitcoin.com/featured/bitcoin-price-faces-20-november-loss-as-analysts-question-tax-selling/",
-   "ad": false
-  },
-  {
-   "title": "Kuwait Seizes Hundreds of Bitcoin Miners in Residential Mining Bust",
-   "summary": "Kuwait seizes 362 bitcoin mining machines across five homes as authorities target underground operations exploiting subsidized electricity.",
-   "source": "Bitcoin.com News",
-   "ts": 1795988424,
-   "url": "https://news.bitcoin.com/mining/kuwait-seizes-hundreds-of-bitcoin-miners-in-residential-mining-bust/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin in Focus as Cryptographers Unite Amid AI Breakthrough Rumors",
-   "summary": "Cryptographers form CIRG amid AI breakthrough rumors as Coinbase addresses Bitcoin security and the P versus NP debate intensifies.",
-   "source": "Bitcoin.com News",
-   "ts": 1795975345,
-   "url": "https://news.bitcoin.com/featured/bitcoin-in-focus-as-cryptographers-unite-amid-ai-breakthrough-rumors/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-   "summary": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June's record of $4.51 billion, after an eighth straight day of outflows on Friday.",
-   "source": "Decrypt",
-   "ts": 1795971662,
-   "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
-   "ad": false
-  },
-  {
-   "title": "'The Dots Add Up': Saylor Hints at Fresh Bitcoin Buy as Strategy Sits Underwater",
-   "summary": "Michael Saylor hinted that Strategy may have bought more bitcoin while the company was sitting on an unrealized loss of about $13.2 billion on its crypto",
-   "source": "Bitcoin.com News",
-   "ts": 1795969231,
-   "url": "https://news.bitcoin.com/featured/the-dots-add-up-saylor-hints-at-fresh-bitcoin-buy-as-strategy-sits-underwater/",
-   "ad": false
-  },
-  {
-   "title": "Inside Bhutan's Bitcoin Strategy w/ 3iQ's Tommaso Mancuso",
-   "summary": "Bitcoin Magazine Inside Bhutan's Bitcoin Strategy w/ 3iQ's Tommaso Mancuso Tommaso Mancuso – President & CIO of 3iQ – joins Spencer Nichols on the Bitcoin Magazine Podcast to explain how Bhutan built one of the world's most unusual Bitcoin stories. This post Inside Bhutan's Bitcoin Strategy w/ 3iQ's Tommaso Mancuso first…",
-   "source": "Bitcoin Magazine",
-   "ts": 1795878012,
-   "url": "https://bitcoinmagazine.com/videos/inside-bhutans-bitcoin-strategy-w-3iqs-tommaso-mancuso",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-   "summary": "There's rock bottom, and then there's something many layers below that, and that's where bitcoin sentiment is right now.",
+   "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
+   "summary": "The exchange moved the last 7,500 BTC out of its user protection fund over the weekend, citing an unnamed regulatory requirement, and put back $500 million in USDC, well under the $800 million floor its own rules set.",
    "source": "CoinDesk",
-   "ts": 1795870938,
-   "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+   "ts": 1796044294,
+   "url": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
    "ad": false
   },
   {
-   "title": "Crypto Fear And Greed Index: 16 Days Of Panic, But Is The Bitcoin Crash Really Over?",
-   "summary": "Key takeaways CoinMarketCap's Crypto Fear and Greed Index read 9 out of 100 on Saturday, reportedly its 16th straight day in extreme fear. Bitcoin briefly approached $55,000 last week, a two-year low. Extreme fear is partly a product of falling prices, so it is a weak buy signal on its own. In March, Alternative.me's index […]",
+   "title": "Michael Saylor's Strategy adds another $71.5 million worth of bitcoin as paper losses remain…",
+   "summary": "Strategy's total holdings account for more than 4% of bitcoin's supply cap, with $13.5 billion in paper losses.",
+   "source": "The Block",
+   "ts": 1796044178,
+   "url": "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662",
+   "ad": false
+  },
+  {
+   "title": "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022",
+   "summary": "Bitcoin is hovering near $60,000 after a 23% monthly drop, as analysts see stabilization rather than a confirmed reversal.",
+   "source": "Decrypt",
+   "ts": 1796042546,
+   "url": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022",
+   "ad": false
+  },
+  {
+   "title": "Cathie Wood Says Bitcoin Could Resist AI Hacks Better Than Banks",
+   "summary": "ARK Invest CEO Cathie Wood believes Bitcoin's open-source infrastructure could make it more resilient against AI-powered cyberattacks.",
+   "source": "Bitcoin.com News",
+   "ts": 1796041823,
+   "url": "https://news.bitcoin.com/security/cathie-wood-says-bitcoin-could-resist-ai-hacks-better-than-banks/",
+   "ad": false
+  },
+  {
+   "title": "Live updates: Bitcoin holding near $59,000, eyeing almost a 25% loss for November",
+   "summary": "CoreWeave, Cipher Digital and IREN each rose about 2% ahead of the U.S. open, while Nvidia fell 2%.",
+   "source": "CoinDesk",
+   "ts": 1796040644,
+   "url": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Flashes a 2022 Bottom Signal, but $87,000 Leaves a Supply Problem",
+   "summary": "Key takeaways FundingVest's block-profitability ratio fell to 4.95, below the researcher's historical bottoming threshold of 6. Glassnode places 40% of measured invested capital between estimated cost bases of $63,448 and $85,032. From a $60,000 reference price, reaching the $82,417 median invested-capital cost basis requires…",
    "source": "Bitcoinist",
-   "ts": 1795868973,
-   "url": "https://bitcoinist.com/crypto-fear-and-greed-index-bitcoin-crash-bottom/",
+   "ts": 1796038774,
+   "url": "https://bitcoinist.com/bitcoin-2022-bottom-signal-supply-wall/",
+   "ad": false
+  },
+  {
+   "title": "Strategy and Metaplanet Face MSCI Removal Today. What Happens to Bitcoin?",
+   "summary": "Key takeaways MSCI's November 30 rebalance removes Strategy and Metaplanet from affected equity benchmarks, effective December 1. Strategy allocated $115.3 million of $528.5 million in common-stock proceeds to Bitcoin over the two weeks ending November 15. The same two weeks saw $394.6 million of those proceeds allocated to…",
+   "source": "Bitcoinist",
+   "ts": 1796036023,
+   "url": "https://bitcoinist.com/strategy-metaplanet-msci-removal-bitcoin/",
+   "ad": false
+  },
+  {
+   "title": "Worst November since 2018: Three things to know in Bitcoin this week",
+   "summary": "Bitcoin was down 23% in November ahead of Monday's close, with US jobs data and Jensen Huang's congressional appearances due this week.",
+   "source": "Cointelegraph",
+   "ts": 1796033997,
+   "url": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_p",
+   "ad": false
+  },
+  {
+   "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
+   "summary": "Your look at what's coming in the week starting Nov. 30.",
+   "source": "CoinDesk",
+   "ts": 1796032786,
+   "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
    "ad": false
   }
  ]

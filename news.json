@@ -1,8 +1,40 @@
 {
- "updated": 1796006386,
+ "updated": 1796045044,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Kündigung wegen Bitcoin: \"Ich musste es machen\"",
+   "summary": "Raus aus dem Hamsterrad, rein in die finanzielle Unabhängigkeit. Für diesen Traum gab Nicole Nowak ihre Konzernkarriere auf, doch ihre Bitcoin-Prognose ging nicht auf. Warum die YouTuberin trotzdem an der Entscheidung festhält. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796032800,
+   "url": "https://www.btc-echo.de/news/kuendigung-wegen-bitcoin-ich-musste-es-machen-241754/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin ETFs vor historischem Monatsminus: Japan mit höheren Zinsen",
+   "summary": "Nur an zwei Tagen flossen im November neue Gelder in die Bitcoin-ETFs. Und auch von den Notenbanken kommt wenig Hoffnung. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796022823,
+   "url": "https://www.btc-echo.de/news/bitcoin-etfs-vor-historischem-monatsminus-japan-mit-hoeheren-zinsen-241759/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin vor dem Aus durch KI? So schätzen Analysten die Lage ein",
+   "summary": "Kann KI nun Bitcoins Verschlüsselung knacken oder nicht? Das Analysehaus K33 sieht keinen Grund zur Panik. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796009400,
+   "url": "https://www.btc-echo.de/news/bitcoin-vor-dem-aus-durch-ki-so-schaetzen-analysten-die-lage-ein-241752/",
+   "ad": false
+  },
+  {
+   "title": "Was für Bitcoin und Krypto diese Woche wichtig wird",
+   "summary": "Der US-Arbeitsmarktbericht sowie die ISM-Einkaufsmanagerindizes könnten die Kursentwicklung von Bitcoin (BTC) maßgeblich beeinflussen. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796007600,
+   "url": "https://www.btc-echo.de/news/was-wird-fuer-bitcoin-und-krypto-diese-woche-wichtig-71-241662/",
+   "ad": false
+  },
   {
    "title": "Bitcoin oder Gold? Experte verrät seine Anlagestrategie",
    "summary": "Gold und Bitcoin werden oft miteinander verglichen. Sollte man sich für eins der beiden entscheiden oder ist doch eine Kombination sinnvoll? Das sagt Experte Mark J. Valek. Source: BTC-ECHO BTC-ECHO",
@@ -41,38 +73,6 @@
    "source": "BTC-ECHO",
    "ts": 1795881600,
    "url": "https://www.btc-echo.de/news/vom-blockchain-pionier-zum-bitcoin-kritiker-was-bleibt-von-julian-hosp-241481/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin oder MSCI World: Welche Geldanlage lohnt sich für Sparer langfristig?",
-   "summary": "Wer sein Geld für sich arbeiten lassen möchte, hat zahlreiche Möglichkeiten. Wie stark sich die verschiedenen Anlageformen bei Rendite und Risiko unterscheiden, wird oft unterschätzt. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1795860000,
-   "url": "https://www.btc-echo.de/news/welche-geldanlage-ist-besser-als-sparen-241678/",
-   "ad": false
-  },
-  {
-   "title": "Ohne frisches Geld gibt es beim Bitcoin-Kurs keine Erholung",
-   "summary": "Das USDT-Angebot schrumpft so stark wie seit 2022 nicht. Doch was kann Bitcoin jetzt noch helfen? Laut CryptoQuant: Tether. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1795858200,
-   "url": "https://www.btc-echo.de/news/ohne-frisches-geld-gibt-es-beim-bitcoin-kurs-keine-erholung-241720/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Kurs kratzt an 60.000 US-Dollar: Warum Anleger jetzt auf den Sonntag blicken",
-   "summary": "Bitcoin notiert erneut unter 60.000 US-Dollar, doch bei Aktien und Co. geht es wieder bergauf. Woran das liegen kann – und warum am morgigen Sonntag eine Serie weitergehen könnte. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1795852114,
-   "url": "https://www.btc-echo.de/news/bitcoin-kurs-kratzt-an-60000-dollar-warum-anleger-auf-sonntag-blicken-241728/",
-   "ad": false
-  },
-  {
-   "title": "Fällt Bitcoin auf 28.200 US-Dollar? Analyst geht trotzdem \"nicht als Bär ins Jahr 2027\"",
-   "summary": "Auch Analysten irren sich, das musste Alex Thorn jüngst zugeben. Laut seiner neuen Untersuchung könnte Bitcoin noch tiefer fallen – hat er diesmal recht? Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1795834800,
-   "url": "https://www.btc-echo.de/news/faellt-bitcoin-auf-28-200-us-dollar-analyst-geht-trotzdem-nicht-als-baer-ins-jahr-2027-241633/",
    "ad": false
   }
  ]
