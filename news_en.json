@@ -1,8 +1,32 @@
 {
- "updated": 1795985507,
+ "updated": 1796006386,
  "mode": "stichworte",
  "lang": "en",
  "items": [
+  {
+   "title": "$1.8 Trillion Asset Manager Franklin Templeton Adds HYPE to Crypto ETF",
+   "summary": "Franklin Templeton will add hyperliquid (HYPE) to its crypto index ETF on Dec. 1, expanding the fund's portfolio to eight digital assets.",
+   "source": "Bitcoin.com News",
+   "ts": 1796002827,
+   "url": "https://news.bitcoin.com/finance/1-8-trillion-asset-manager-franklin-templeton-adds-hype-to-crypto-etf/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Price Faces 20% November Loss as Analysts Question Tax Selling",
+   "summary": "BTC faces November losses exceeding 20% as ETF outflows hit $5.78B, with analysts weighing tax-loss harvesting and broader economic pressures",
+   "source": "Bitcoin.com News",
+   "ts": 1795995038,
+   "url": "https://news.bitcoin.com/featured/bitcoin-price-faces-20-november-loss-as-analysts-question-tax-selling/",
+   "ad": false
+  },
+  {
+   "title": "Kuwait Seizes Hundreds of Bitcoin Miners in Residential Mining Bust",
+   "summary": "Kuwait seizes 362 bitcoin mining machines across five homes as authorities target underground operations exploiting subsidized electricity.",
+   "source": "Bitcoin.com News",
+   "ts": 1795988424,
+   "url": "https://news.bitcoin.com/mining/kuwait-seizes-hundreds-of-bitcoin-miners-in-residential-mining-bust/",
+   "ad": false
+  },
   {
    "title": "Bitcoin in Focus as Cryptographers Unite Amid AI Breakthrough Rumors",
    "summary": "Cryptographers form CIRG amid AI breakthrough rumors as Coinbase addresses Bitcoin security and the P versus NP debate intensifies.",
