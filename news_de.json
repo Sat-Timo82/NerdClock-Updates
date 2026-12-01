@@ -1,8 +1,72 @@
 {
- "updated": 1796098275,
+ "updated": 1796166310,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Schlechtester Bitcoin-ETF-Monat der Geschichte: Das sind die Gründe",
+   "summary": "Die Bitcoin ETFs verzeichneten im November mit Rekordabflüssen von 6,2 Milliarden US-Dollar den schwächsten Monat seit ihrer Auflegung. Gelingt 2027 die Trendwende? Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796148000,
+   "url": "https://www.btc-echo.de/news/schlechtester-bitcoin-etf-monat-der-geschichte-das-sind-die-gruende-241810/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin-Millionär plant eigenes Steuerparadies in der Karibik",
+   "summary": "Olivier Janssens will auf Nevis eine Zone mit eigenen Gerichten und Krypto-Banken schaffen. Für die Insel geht es dabei um viel Geld. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796142588,
+   "url": "https://www.btc-echo.de/news/bitcoin-millionar-plant-eigenes-steuerparadies-241828/",
+   "ad": false
+  },
+  {
+   "title": "PQB: Quantensichere Bitcoin-Transaktionen ohne Soft Fork?",
+   "summary": "Quantenresistente Bitcoin-Transaktionen ohne Soft Fork: Fireblocks stellt mit PQB einen vielversprechenden neuen Forschungsansatz vor.",
+   "source": "Blocktrainer",
+   "ts": 1796141277,
+   "url": "https://www.blocktrainer.de/blog/pqb-quantensichere-bitcoin-transaktionen-ohne-soft-fork",
+   "ad": false
+  },
+  {
+   "title": "Anthropics KI-Durchbruch entpuppt sich als harmlos: Bitcoin nur indirekt betroffen.",
+   "summary": "Die mit Spannung erwarteten Forschungsergebnisse von Anthropic sind öffentlich. Warum die Aufregung um Bitcoins Sicherheit unbegründet war.",
+   "source": "Blocktrainer",
+   "ts": 1796138418,
+   "url": "https://www.blocktrainer.de/blog/anthropics-ki-durchbruch-entpuppt-sich-als-harmlos-viel-aufregung-um-nichts",
+   "ad": false
+  },
+  {
+   "title": "Entwarnung für Bitcoin: Zcash steigt zweistellig",
+   "summary": "Gerüchte über einen Kryptografie-Durchbruch bei Anthropic haben den Krypto-Markt aufgeschreckt. Nach der Entwarnung legt der Privacy Coin Zcash kräftig zu. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796130000,
+   "url": "https://www.btc-echo.de/news/entwarnung-fuer-bitcoin-zcash-steigt-zweistellig-241815/",
+   "ad": false
+  },
+  {
+   "title": "Mit Bitcoin verzockt? Trump Media muss sich erneut Geld leihen",
+   "summary": "Trump Media hat sich eine großzügige Bitcoin-Reserve gegönnt, zum Teil durch Schulden. Um diese zu begleichen, leiht sich der Konzern erneut Geld – gegen seine Bitcoin. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796126100,
+   "url": "https://www.btc-echo.de/news/mit-bitcoin-verzockt-trump-media-muss-sich-erneut-geld-leihen-241812/",
+   "ad": false
+  },
+  {
+   "title": "Gerd Kommer: Warum der frühere Krypto-Skeptiker heute selbst Bitcoin besitzt",
+   "summary": "Solana und XRP kommen für Gerd Kommer nicht infrage. Warum dem Vermögensexperten zwei Kryptowährungen völlig reichen, erklärt er im Interview. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796119200,
+   "url": "https://www.btc-echo.de/news/gerd-kommer-kauft-jetzt-doch-bitcoin-241777/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin an kritischer Schwelle – ist der Boden erreicht?",
+   "summary": "Der Krypto-Markt kann sich leicht von seinen Verlusten erholen. Bitcoin-Anleger stehen derweil ordentlich unter Wasser. Ist der Boden allmählich erreicht? Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796108997,
+   "url": "https://www.btc-echo.de/news/bitcoin-an-kritischer-schwelle-ist-der-boden-erreicht-241801/",
+   "ad": false
+  },
   {
    "title": "Bitcoin angeblich von KI geknackt: Was ist an den Gerüchten dran?",
    "summary": "Anthropics KI-Modell Claude soll angeblich gängige Verschlüsselungsverfahren geknackt haben. Die Folgen wären verheerend – nicht nur für Bitcoin. Source: BTC-ECHO BTC-ECHO",
@@ -17,70 +81,6 @@
    "source": "Blocktrainer",
    "ts": 1796086030,
    "url": "https://www.blocktrainer.de/blog/bitcoin-beendet-schlechtesten-monat-seit-sommer-2022",
-   "ad": false
-  },
-  {
-   "title": "Trump Media tilgt Schulden und stellt direkte Bitcoin-Verkäufe in Aussicht",
-   "summary": "Trump Media hat Bitcoin-bezogene Wertpapiere verkauft, um Schulden zu tilgen. Zur Finanzierung des Geschäftsbetriebs sollen künftig auch direkte Verkäufe herhalten.",
-   "source": "Blocktrainer",
-   "ts": 1796083863,
-   "url": "https://www.blocktrainer.de/blog/trump-media-tilgt-schulden-und-stellt-direkte-bitcoin-verkaeufe-in-aussicht",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin und Gold fallen – warum das ein gutes Zeichen ist",
-   "summary": "Zwei Anlagen, die gegen dieselbe Gefahr schützen sollen, verlieren im selben Quartal zweistellig. Ein Blick auf den Anleihemarkt erklärt, warum. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796061600,
-   "url": "https://www.btc-echo.de/news/warum-fallen-bitcoin-und-gold-gleichzeitig-241457/",
-   "ad": false
-  },
-  {
-   "title": "Coinbase CEO \"optimistisch\": Hat Bitcoin den Boden erreicht?",
-   "summary": "Der Bitcoin-Kurs hat zuletzt deutlich Federn gelassen. Laut Coinbase CEO Brian Armstrong ist das Ende der Durststrecke für Anleger aber bald erreicht. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796058666,
-   "url": "https://www.btc-echo.de/news/coinbase-ceo-optimistisch-hat-bitcoin-den-boden-erreicht-241790/",
-   "ad": false
-  },
-  {
-   "title": "KI-Hacks: Bitcoin ist nicht gefährdet, Banken aber schon!",
-   "summary": "Nach den Quantencomputern soll jetzt KI Bitcoin den Garaus machen. Dabei treffen die Sicherheitsbedenken vor allem Banken, nicht Bitcoin. Ein Kommentar über eine unnötige Panikmache. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796054400,
-   "url": "https://www.btc-echo.de/news/ki-hacks-bitcoin-ist-nicht-gefaehrdet-banken-aber-schon-241778/",
-   "ad": false
-  },
-  {
-   "title": "Trotz Milliardenverlust: Michael Saylor kauft weiter Bitcoin",
-   "summary": "Erst ab 75.424 US-Dollar wäre der Bitcoin-Bestand wieder im Plus. Bis dahin kosten Zinsen und Dividenden 1,5 Milliarden US-Dollar im Jahr. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796049137,
-   "url": "https://www.btc-echo.de/news/trotz-milliardenverlust-michael-saylor-kauft-weiter-bitcoin-241773/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin offenbar nicht betroffen: Kryptograf enthüllt erste Details zu Anhropics KI-Durchbruch!",
-   "summary": "Ein renommierter Kryptograf hat bereits Einblick in Anthropics geheime Forschungsarbeit erhalten. Für Bitcoin-Besitzer gibt es offenbar gute Nachrichten.",
-   "source": "Blocktrainer",
-   "ts": 1796047701,
-   "url": "https://www.blocktrainer.de/blog/ki-durchbruch-in-der-kryptografie-experte-gibt-vorlaeufige-entwarnung-fuer-bitcoin",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin: Mehr Coins im Verlust als im Bärenmarkt 2022",
-   "summary": "Aktuell befinden sich mehr Bitcoin im Verlust als zum Tief des Bärenmarkts 2022. Währenddessen steht ein anderes historisches Bodensignal aber noch aus.",
-   "source": "Blocktrainer",
-   "ts": 1796047411,
-   "url": "https://www.blocktrainer.de/blog/bitcoin-mehr-coins-im-verlust-als-im-baerenmarkt-2022",
-   "ad": false
-  },
-  {
-   "title": "Elon Musk befeuert Gerüchte um KI-Durchbruch: Ist Bitcoin in Gefahr?",
-   "summary": "Fällt die wichtigste Verschlüsselung des Internets, trifft es nicht alle gleich. Bitcoin käme glimpflich davon, Börsen eher nicht. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796044902,
-   "url": "https://www.btc-echo.de/news/elon-musk-befeuert-geruechte-um-ki-durchbruch-ist-bitcoin-in-gefahr-241766/",
    "ad": false
   }
  ]

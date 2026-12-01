@@ -1,0 +1,13 @@
+Fireblocks' Post-Quantum-Ansatz
+
+Fireblocks veröffentlichte Open-Source-Forschung, die eine kostengünstigere Methode für quantum-resistente Bitcoin-Transaktionen beschreibt. Das neue "Post-Quantum Bitcoin"-Format reduziert den Grinding-Aufwand von etwa $60 auf rund $3 und verringert Größe und Gebühren gegenüber früheren Designs. Damit wird eine praktischere, günstigere Möglichkeit vorgestellt, um Coins gegen künftige Quantenrisiken zu schützen.
+
+Technik: Hybrid ECDSA + hash-basierte Commitments
+
+Das Schema baut auf einem früheren quantum-sicheren Bitcoin-Modell auf und nutzt hash-basierte Commitments statt alleiniger Abhängigkeit von elliptischen Kurven. Fireblocks ergänzt das durch eine hybride Prüfung, die zuerst die normale ECDSA-Signatur verifiziert, sodass durch geleakte Hash-Geheimnisse allein keine Coins bewegt werden können. Zudem erlaubt das Design flexiblere Transaktionsformen und hat bereits eine Transaktion gemäß NIST Category 1-Richtlinien demonstriert.
+
+Praktikabilität & Grenzen
+
+Die Transaktionen sind non-standard unter Bitcoin Core und können in der Regel nicht über das öffentliche P2P-Netz gebroadcastet werden, weshalb Fireblocks Miner-Direct-Delivery (z. B. über MARA's Slipstream) nutzt. Die Firma sieht die Lösung als pragmatischen Zwischenschritt, nicht als endgültige Antwort auf das Quantenproblem. Langfristig wird ein Protokoll-Upgrade nötig sein, da Millionen BTC in Adressen mit exponierten Public Keys existieren, die potenziell verwundbar bleiben.
+
+Dein Bitcoin-Miner für zu Hause

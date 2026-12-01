@@ -1,0 +1,17 @@
+Bitcoin-Upgrade gegen Quantencomputer
+
+Blockstream-Forscher Jonas Nick erwartet für 2027 einen konkreten Vorschlag, um Bitcoin gegen Quantencomputer und andere technologische Durchbrüche abzusichern. Falls das Upgrade aktiviert wird, könnten Nutzer ihre Bitcoin auf quantenresistente Adressen übertragen und so die Sicherheit ihrer Coins erhöhen.
+
+SHRINCS+ als konservativer Ansatz
+
+Die geplante Lösung basiert auf SHRINCS+, einem verbesserten hash-basierten Signaturschema, das Nick im Dezember 2025 ausführlich beschrieben hat. Forscher setzen zudem auf KI, um die Sicherheitsbeweise zu stärken. Blockstream-CEO Adam Back sieht darin eine konservative Alternative, da SHRINCS+ auf Hashfunktionen aufbaut, die bereits für die Bitcoin-Sicherheit zentral sind.
+
+Forschung und offene Fragen
+
+Ein Entwurf des Vorschlags wurde im August veröffentlicht; die Technologie wurde bereits auf der Liquid-Sidechain und mit bestehenden Hardware-Wallets demonstriert. Gleichzeitig untersuchen Entwickler, wie Coins geschützt werden können, die vor einem möglichen Quantenangriff nicht auf quantenresistente Adressen verschoben wurden.
+
+Quantenangriff derzeit nicht praktikabel
+
+Anthropic betonte, dass die untersuchten mathematischen Angriffe keine unmittelbare Gefahr für aktuelle Systeme darstellen. Sie könnten jedoch das Vertrauen in bestimmte gitterbasierte Post-Quantum-Verfahren schwächen. Kritiker wie Alistair Milne und Andre Dragosch bezeichneten die daraus entstandene Alarmstimmung als unverantwortlich und unverhältnismäßig.
+
+Dein Bitcoin-Miner für zu Hause

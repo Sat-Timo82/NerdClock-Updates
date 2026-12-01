@@ -1,7 +1,55 @@
 {
- "updated": 1796098275,
+ "updated": 1796166310,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "bitcoin-erholung-verliert-schwung--f37ea",
+   "title": "Bitcoin stagniert bei 61.000 Dollar: Nahost-Spannungen treiben Ölpreis",
+   "summary": "Bitcoin erholt sich nur kurz auf 61.000 Dollar. ETF-Abflüsse, extreme Angst und neue Nahost-Spannungen setzen den Kryptomarkt unter Druck.",
+   "ts": 1796157058,
+   "url": "https://nerdminer.de/blogs/news/bitcoin-erholung-verliert-schwung-etf-abflusse",
+   "author": "Yannic Fraebel"
+  },
+  {
+   "id": "bitcoin-testet-support-zone-54000--d5550",
+   "title": "Glassnode: Bitcoin testet Support-Zone bei 54.000 bis 59.000 US-Dollar nach acht Verlustwochen",
+   "summary": "Bitcoin hält eine kritische Support-Zone bei 54.000 bis 59.000 US-Dollar. Glassnode bleibt vorsichtig bullish, warnt aber vor einem tieferen Abverkauf.",
+   "ts": 1796157058,
+   "url": "https://nerdminer.de/blogs/news/bitcoin-testet-support-zone-54000-59000-tieferer-absturz",
+   "author": "Yannic Fraebel"
+  },
+  {
+   "id": "fireblocks-quantensichere-bitcoin--cf990",
+   "title": "Fireblocks: Quantum-Safe Bitcoin-Transaktionen jetzt für nur ~$3",
+   "summary": "Fireblocks senkt Post-Quantum-Bitcoin-Transaktionskosten von ~$60 auf ~$3. Hybrid ECDSA+Hash, NIST-konform, aber non-standard – Miner-Broadcast nötig.",
+   "ts": 1796152623,
+   "url": "https://nerdminer.de/blogs/news/fireblocks-quantensichere-bitcoin-kostenreduktion",
+   "author": "Micah Zimmerman Deutsche Übersetzung…"
+  },
+  {
+   "id": "blockstream-forscher-jonas-nick-bi-1e093",
+   "title": "Bitcoin 2027 quantensicher machen: Blockstream plant Upgrade mit SHRINCS+",
+   "summary": "Blockstream arbeitet an einem Bitcoin-Upgrade gegen Quantencomputer. Der Plan setzt auf SHRINCS+ und quantenresistente Adressen.",
+   "ts": 1796145065,
+   "url": "https://nerdminer.de/blogs/news/blockstream-forscher-jonas-nick-bitcoin-quantensicherheit-2027-vorschlag-shrincs-plus",
+   "author": "Yannic Fraebel"
+  },
+  {
+   "id": "american-bitcoin-hut8-460-million--c1930",
+   "title": "American Bitcoin bekommt bis zu $460 Mio. – Bitcoin-Miner räumen Hut 8-Sites",
+   "summary": "American Bitcoin erhält bis zu $460 Mio. von Hut 8, räumt Mining-Sites in Texas & Alberta. Zahlungen decken Schulden, Hut 8 kündigt $7.2B AI-Lease an.",
+   "ts": 1796140627,
+   "url": "https://nerdminer.de/blogs/news/american-bitcoin-hut8-460-million-geraete-umzug-14-9ehs",
+   "author": "Micah Zimmerman Deutsche Übersetzung…"
+  },
+  {
+   "id": "trump-media-bitcoin-wandelanleihen-0920a",
+   "title": "Trump Media tilgt 883,5 Mio. US-Dollar Schulden mit Bitcoin-besichertem Kredit",
+   "summary": "Trump Media begleicht 883,5 Mio. US-Dollar Schulden mit einem Bitcoin-besicherten Kredit und prüft den Verkauf unbelasteter BTC.",
+   "ts": 1796133067,
+   "url": "https://nerdminer.de/blogs/news/trump-media-bitcoin-wandelanleihen-zuruckgezahlt",
+   "author": "Yannic Fraebel"
+  },
   {
    "id": "bitcoin-faellt-2-prozent-waehrend--3961b",
    "title": "Bitcoin fällt 2 % auf 58.000 US-Dollar – Anthropic führt Tech-Rebound an",
@@ -193,54 +241,6 @@
    "ts": 1795220640,
    "url": "https://nerdminer.de/blogs/news/bitcoin-rutsch-58300-november-verluste",
    "author": "Micah Zimmerman Deutsche Übersetzung…"
-  },
-  {
-   "id": "bitcoin-rutscht-61500-tech-ki-verk-e8193",
-   "title": "Bitcoin rutscht Richtung $61.500 – Tech-Selloff trifft Asien, Spot-ETFs unter Druck",
-   "summary": "Bitcoin fällt nahe $61.500: Tech-Selloff, Spot-ETF-Abflüsse und Liquidationen üben Druck aus – Anleger beobachten $60k-Support.",
-   "ts": 1795197244,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-rutscht-61500-tech-ki-verkaufswelle",
-   "author": "Micah Zimmerman Deutsche Übersetzung…"
-  },
-  {
-   "id": "bitcoin-fallt-unter-60000-tech-akt-e4554",
-   "title": "Bitcoin-Crash auf $59,000: Sell-off, Spot-ETFs & Liquidations belasten Markt",
-   "summary": "Bitcoin stürzt auf $59,000: Spot-ETFs, massive Liquidations und Fed-Hike-Sorgen verschärfen den Sell-off und testen Support um $60,000.",
-   "ts": 1795197244,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-fallt-unter-60000-tech-aktien-volatilitaet",
-   "author": "Micah Zimmerman Deutsche Übersetzung…"
-  },
-  {
-   "id": "bitcoin-verkauf-ai-kapitalabzug",
-   "title": "David Lawant: Starker Bitcoin-Inflow bei $60k – Liquidations, ETF-Flow & Miner-Shift",
-   "summary": "Anchorage-Analyst Lawant sieht starken Bitcoin-Inflow bei $60k. Liquidations, Coinbase-Verkäufe, ETF-Flows und Miner-Shift durch AI prägen die Volatilität.",
-   "ts": 1795138807,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-verkauf-ai-kapitalabzug",
-   "author": "Patrick Green Deutsche Übersetzung…"
-  },
-  {
-   "id": "bukele-trifft-bitcoin-akteure-san--2c8ec",
-   "title": "Im Casa Presidencial-Dinner mit Bukele: Bitcoiners diskutieren Energie, Migration & El…",
-   "summary": "Bukele trifft Bitcoiners im Casa Presidencial: offene Debatten zu Energie, Mining, Geothermie, Migration und El Salvadors wirtschaftlicher Zukunft.",
-   "ts": 1795138807,
-   "url": "https://nerdminer.de/blogs/news/bukele-trifft-bitcoin-akteure-san-salvador",
-   "author": "Juan Galt Deutsche Übersetzung: Yannic…"
-  },
-  {
-   "id": "bitcoin-faellt-fed-protokoll-zinsa-ae1e8",
-   "title": "Bitcoin fällt auf 62.500 Dollar: Fed-Protokoll signalisiert Zinsentscheid als \"knappe…",
-   "summary": "Bitcoin fällt auf 62.500 Dollar. Das Fed-Protokoll deutet auf weitere Zinserhöhungen hin, während Bitcoin-ETFs erneut Abflüsse verzeichnen.",
-   "ts": 1795072809,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-faellt-fed-protokoll-zinsanhebung",
-   "author": "Yannic Fraebel"
-  },
-  {
-   "id": "bitcoin-rutscht-unter-63000-etf-abflusse",
-   "title": "Bitcoin fällt unter 63.000 US-Dollar: Waller bringt kräftige Fed-Zinserhöhung ins Spiel",
-   "summary": "Bitcoin fällt unter 63.000 US-Dollar, während Fed-Gouverneur Waller eine mögliche Zinserhöhung um 50 Basispunkte ins Spiel bringt.",
-   "ts": 1795037649,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-rutscht-unter-63000-etf-abflusse",
-   "author": "Yannic Fraebel"
   }
  ]
 }
