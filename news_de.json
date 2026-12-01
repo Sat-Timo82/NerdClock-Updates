@@ -1,78 +1,86 @@
 {
- "updated": 1796045044,
+ "updated": 1796098275,
  "mode": "stichworte",
  "lang": "de",
  "items": [
   {
-   "title": "Kündigung wegen Bitcoin: \"Ich musste es machen\"",
-   "summary": "Raus aus dem Hamsterrad, rein in die finanzielle Unabhängigkeit. Für diesen Traum gab Nicole Nowak ihre Konzernkarriere auf, doch ihre Bitcoin-Prognose ging nicht auf. Warum die YouTuberin trotzdem an der Entscheidung festhält. Source: BTC-ECHO BTC-ECHO",
+   "title": "Bitcoin angeblich von KI geknackt: Was ist an den Gerüchten dran?",
+   "summary": "Anthropics KI-Modell Claude soll angeblich gängige Verschlüsselungsverfahren geknackt haben. Die Folgen wären verheerend – nicht nur für Bitcoin. Source: BTC-ECHO BTC-ECHO",
    "source": "BTC-ECHO",
-   "ts": 1796032800,
-   "url": "https://www.btc-echo.de/news/kuendigung-wegen-bitcoin-ich-musste-es-machen-241754/",
+   "ts": 1796095800,
+   "url": "https://www.btc-echo.de/news/bitcoin-angeblich-von-ki-geknackt-was-ist-an-den-geruechten-dran-241797/",
    "ad": false
   },
   {
-   "title": "Bitcoin ETFs vor historischem Monatsminus: Japan mit höheren Zinsen",
-   "summary": "Nur an zwei Tagen flossen im November neue Gelder in die Bitcoin-ETFs. Und auch von den Notenbanken kommt wenig Hoffnung. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796022823,
-   "url": "https://www.btc-echo.de/news/bitcoin-etfs-vor-historischem-monatsminus-japan-mit-hoeheren-zinsen-241759/",
+   "title": "23 % Kursverlust im November: Bitcoin beendet den schlechtesten Monat seit Sommer 2022",
+   "summary": "Bitcoin ist im November um mehr als 23 % gefallen, während die Spot-ETFs Rekordabflüsse verzeichneten. Ist nach acht roten Wochen in Folge eine Erholung in Sicht?",
+   "source": "Blocktrainer",
+   "ts": 1796086030,
+   "url": "https://www.blocktrainer.de/blog/bitcoin-beendet-schlechtesten-monat-seit-sommer-2022",
    "ad": false
   },
   {
-   "title": "Bitcoin vor dem Aus durch KI? So schätzen Analysten die Lage ein",
-   "summary": "Kann KI nun Bitcoins Verschlüsselung knacken oder nicht? Das Analysehaus K33 sieht keinen Grund zur Panik. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796009400,
-   "url": "https://www.btc-echo.de/news/bitcoin-vor-dem-aus-durch-ki-so-schaetzen-analysten-die-lage-ein-241752/",
+   "title": "Trump Media tilgt Schulden und stellt direkte Bitcoin-Verkäufe in Aussicht",
+   "summary": "Trump Media hat Bitcoin-bezogene Wertpapiere verkauft, um Schulden zu tilgen. Zur Finanzierung des Geschäftsbetriebs sollen künftig auch direkte Verkäufe herhalten.",
+   "source": "Blocktrainer",
+   "ts": 1796083863,
+   "url": "https://www.blocktrainer.de/blog/trump-media-tilgt-schulden-und-stellt-direkte-bitcoin-verkaeufe-in-aussicht",
    "ad": false
   },
   {
-   "title": "Was für Bitcoin und Krypto diese Woche wichtig wird",
-   "summary": "Der US-Arbeitsmarktbericht sowie die ISM-Einkaufsmanagerindizes könnten die Kursentwicklung von Bitcoin (BTC) maßgeblich beeinflussen. Source: BTC-ECHO BTC-ECHO",
+   "title": "Bitcoin und Gold fallen – warum das ein gutes Zeichen ist",
+   "summary": "Zwei Anlagen, die gegen dieselbe Gefahr schützen sollen, verlieren im selben Quartal zweistellig. Ein Blick auf den Anleihemarkt erklärt, warum. Source: BTC-ECHO BTC-ECHO",
    "source": "BTC-ECHO",
-   "ts": 1796007600,
-   "url": "https://www.btc-echo.de/news/was-wird-fuer-bitcoin-und-krypto-diese-woche-wichtig-71-241662/",
+   "ts": 1796061600,
+   "url": "https://www.btc-echo.de/news/warum-fallen-bitcoin-und-gold-gleichzeitig-241457/",
    "ad": false
   },
   {
-   "title": "Bitcoin oder Gold? Experte verrät seine Anlagestrategie",
-   "summary": "Gold und Bitcoin werden oft miteinander verglichen. Sollte man sich für eins der beiden entscheiden oder ist doch eine Kombination sinnvoll? Das sagt Experte Mark J. Valek. Source: BTC-ECHO BTC-ECHO",
+   "title": "Coinbase CEO \"optimistisch\": Hat Bitcoin den Boden erreicht?",
+   "summary": "Der Bitcoin-Kurs hat zuletzt deutlich Federn gelassen. Laut Coinbase CEO Brian Armstrong ist das Ende der Durststrecke für Anleger aber bald erreicht. Source: BTC-ECHO BTC-ECHO",
    "source": "BTC-ECHO",
-   "ts": 1795968687,
-   "url": "https://www.btc-echo.de/news/bitcoin-oder-gold-experte-verraet-seine-anlagestrategie-241511/",
+   "ts": 1796058666,
+   "url": "https://www.btc-echo.de/news/coinbase-ceo-optimistisch-hat-bitcoin-den-boden-erreicht-241790/",
    "ad": false
   },
   {
-   "title": "Hyperliquid im Krypto-ETF: Warum Anleger jetzt auf diese Marke achten",
-   "summary": "Franklin Templeton nimmt Hyperliquid ab 1. Dezember in seinen Krypto-Index-ETF auf. Doch kann davon auch der HYPEKurs profitieren? Source: BTC-ECHO BTC-ECHO",
+   "title": "KI-Hacks: Bitcoin ist nicht gefährdet, Banken aber schon!",
+   "summary": "Nach den Quantencomputern soll jetzt KI Bitcoin den Garaus machen. Dabei treffen die Sicherheitsbedenken vor allem Banken, nicht Bitcoin. Ein Kommentar über eine unnötige Panikmache. Source: BTC-ECHO BTC-ECHO",
    "source": "BTC-ECHO",
-   "ts": 1795957200,
-   "url": "https://www.btc-echo.de/news/hyperliquid-im-krypto-etf-warum-anleger-jetzt-auf-diese-marke-achten-241749/",
+   "ts": 1796054400,
+   "url": "https://www.btc-echo.de/news/ki-hacks-bitcoin-ist-nicht-gefaehrdet-banken-aber-schon-241778/",
    "ad": false
   },
   {
-   "title": "KI soll Bitcoin knacken: \"Wird der Kurs unweigerlich auf null fallen?\"",
-   "summary": "Ein Investor und Unternehmer fragt sich, ob Bitcoin gegen KI-Angriffe geschützt ist. Michael Saylor und Adam geben Antwort. Source: BTC-ECHO BTC-ECHO",
+   "title": "Trotz Milliardenverlust: Michael Saylor kauft weiter Bitcoin",
+   "summary": "Erst ab 75.424 US-Dollar wäre der Bitcoin-Bestand wieder im Plus. Bis dahin kosten Zinsen und Dividenden 1,5 Milliarden US-Dollar im Jahr. Source: BTC-ECHO BTC-ECHO",
    "source": "BTC-ECHO",
-   "ts": 1795923000,
-   "url": "https://www.btc-echo.de/news/ki-soll-bitcoin-knacken-wird-der-kurs-unweigerlich-auf-null-fallen-241730/",
+   "ts": 1796049137,
+   "url": "https://www.btc-echo.de/news/trotz-milliardenverlust-michael-saylor-kauft-weiter-bitcoin-241773/",
    "ad": false
   },
   {
-   "title": "Bitcoin vor historischem Minus – ETF-Premiere in der Schweiz",
-   "summary": "Bitcoin steuert auf eines seiner schwächsten Schlussquartale zu, Strategy sitzt auf Milliardenverlusten und die Schweiz startet ihren ersten echten Bitcoin ETF. Das sind die fünf wichtigsten Krypto-News der Woche. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1795921200,
-   "url": "https://www.btc-echo.de/news/bitcoin-vor-historischem-minus-etf-premiere-in-der-schweiz-241696/",
+   "title": "Bitcoin offenbar nicht betroffen: Kryptograf enthüllt erste Details zu Anhropics KI-Durchbruch!",
+   "summary": "Ein renommierter Kryptograf hat bereits Einblick in Anthropics geheime Forschungsarbeit erhalten. Für Bitcoin-Besitzer gibt es offenbar gute Nachrichten.",
+   "source": "Blocktrainer",
+   "ts": 1796047701,
+   "url": "https://www.blocktrainer.de/blog/ki-durchbruch-in-der-kryptografie-experte-gibt-vorlaeufige-entwarnung-fuer-bitcoin",
    "ad": false
   },
   {
-   "title": "Vom \"Blockchain-Pionier\" zum Bitcoin-Kritiker: Was bleibt von Julian Hosp?",
-   "summary": "Für Julian Hosp waren TenX und Cake zwei Erfolgsgeschichten, für Anleger nicht. Was die neue Amazon-Doku über den einstigen Bitcoin-Pionier erzählt – und was sie auslässt. Source: BTC-ECHO BTC-ECHO",
+   "title": "Bitcoin: Mehr Coins im Verlust als im Bärenmarkt 2022",
+   "summary": "Aktuell befinden sich mehr Bitcoin im Verlust als zum Tief des Bärenmarkts 2022. Währenddessen steht ein anderes historisches Bodensignal aber noch aus.",
+   "source": "Blocktrainer",
+   "ts": 1796047411,
+   "url": "https://www.blocktrainer.de/blog/bitcoin-mehr-coins-im-verlust-als-im-baerenmarkt-2022",
+   "ad": false
+  },
+  {
+   "title": "Elon Musk befeuert Gerüchte um KI-Durchbruch: Ist Bitcoin in Gefahr?",
+   "summary": "Fällt die wichtigste Verschlüsselung des Internets, trifft es nicht alle gleich. Bitcoin käme glimpflich davon, Börsen eher nicht. Source: BTC-ECHO BTC-ECHO",
    "source": "BTC-ECHO",
-   "ts": 1795881600,
-   "url": "https://www.btc-echo.de/news/vom-blockchain-pionier-zum-bitcoin-kritiker-was-bleibt-von-julian-hosp-241481/",
+   "ts": 1796044902,
+   "url": "https://www.btc-echo.de/news/elon-musk-befeuert-geruechte-um-ki-durchbruch-ist-bitcoin-in-gefahr-241766/",
    "ad": false
   }
  ]

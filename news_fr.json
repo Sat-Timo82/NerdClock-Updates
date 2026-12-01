@@ -1,86 +1,86 @@
 {
- "updated": 1796045044,
+ "updated": 1796098275,
  "mode": "stichworte",
  "lang": "fr",
  "items": [
   {
-   "title": "Strategy Buys 1,195 Bitcoin Hours Before MSCI Index Exclusion",
-   "summary": "Strategy buys $71.5 million in bitcoin and repurchases $227.1 million in STRC as its MSCI removal threatens billions in passive selling.",
+   "title": "Bitcoin Exchange Reserves: 93% in Cold Storage, 213,000 BTC in Hot Wallets",
+   "summary": "Key takeaways 92.8% of identified Bitcoin exchange balances were in cold storage on November 4, 2026. About 213,000 BTC remained in hot wallets; the report estimates 230,000 BTC outside cold storage overall. Bitcoinist calculations suggest the non-cold balance fell roughly 68% from the start of 2020 despite growth in the…",
+   "source": "Bitcoinist",
+   "ts": 1796096575,
+   "url": "https://bitcoinist.com/bitcoin-exchange-reserves-cold-storage/",
+   "ad": false
+  },
+  {
+   "title": "Trump Media Pays Off $883.5 Million Debt With Bitcoin-Backed Loan",
+   "summary": "Trump Media repaid all $883.5 million of its convertible notes with about $450 million in new bitcoin-secured financing plus cash, and its interim CEO said the company will look to convert unencumbered bitcoin to cash. This post Trump Media Pays Off $883.5 Million Debt With Bitcoin-Backed Loan first appeared on Bitcoin…",
+   "source": "Bitcoin Magazine",
+   "ts": 1796092200,
+   "url": "https://bitcoinmagazine.com/news/trump-media-pays-off-debt-bitcoin-loan",
+   "ad": false
+  },
+  {
+   "title": "Russia Bars 'Unfriendly' Foreigners From Buying Bitcoin and Crypto for Six Months",
+   "summary": "The Bank of Russia will stop non-residents from unfriendly countries, including the U.S., U.K. and EU, from buying crypto through Russian intermediaries from Dec. 1 to prevent capital flight. This post Russia Bars 'Unfriendly' Foreigners From Buying Bitcoin and Crypto for Six Months first appeared on Bitcoin Magazine and is…",
+   "source": "Bitcoin Magazine",
+   "ts": 1796090807,
+   "url": "https://bitcoinmagazine.com/news/russia-bars-unfriendly-foreigners-bitcoin",
+   "ad": false
+  },
+  {
+   "title": "Coinbase CEO Brian Armstrong Says Bitcoin Has Probably Bottomed",
+   "summary": "Coinbase CEO Brian Armstrong said bitcoin has \"probably seen the bottom\" of its four-year cycle and could reach $400,000 or more by 2030, repeating a call he first made when the price was near $77,000. This post Coinbase CEO Brian Armstrong Says Bitcoin Has Probably Bottomed first appeared on Bitcoin Magazine and is written by…",
+   "source": "Bitcoin Magazine",
+   "ts": 1796090474,
+   "url": "https://bitcoinmagazine.com/markets/brian-armstrong-bitcoin-bottomed",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin's Quantum Future: Researchers Propose New Way to Protect Wallets and Privacy",
+   "summary": "Localhost proposes a post-quantum signature scheme designed to preserve Bitcoin's watch-only wallets and stealth addresses.",
    "source": "Bitcoin.com News",
-   "ts": 1796044395,
-   "url": "https://news.bitcoin.com/crypto-news/strategy-buys-1195-bitcoin-hours-before-msci-index-exclusion/",
+   "ts": 1796082020,
+   "url": "https://news.bitcoin.com/featured/bitcoins-quantum-future-researchers-propose-way-protect-wallets-privacy/",
    "ad": false
   },
   {
-   "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
-   "summary": "The exchange moved the last 7,500 BTC out of its user protection fund over the weekend, citing an unnamed regulatory requirement, and put back $500 million in USDC, well under the $800 million floor its own rules set.",
-   "source": "CoinDesk",
-   "ts": 1796044294,
-   "url": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
+   "title": "$472 Billion AUM Standard Chartered's Kendrick: The Case for a Bitcoin Bottom",
+   "summary": "Bitcoin Magazine $472 Billion AUM Standard Chartered's Kendrick: The Case for a Bitcoin Bottom Is Bitcoin finally near a floor? This post $472 Billion AUM Standard Chartered's Kendrick: The Case for a Bitcoin Bottom first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "source": "Bitcoin Magazine",
+   "ts": 1796074224,
+   "url": "https://bitcoinmagazine.com/videos/472-billion-aum-standard-chartereds-kendrick-the-case-for-a-bitcoin-bottom",
    "ad": false
   },
   {
-   "title": "Michael Saylor's Strategy adds another $71.5 million worth of bitcoin as paper losses remain…",
-   "summary": "Strategy's total holdings account for more than 4% of bitcoin's supply cap, with $13.5 billion in paper losses.",
-   "source": "The Block",
-   "ts": 1796044178,
-   "url": "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662",
+   "title": "Bitcoin's Sleeping Millionaires Stir as Panic Grips Crypto Market",
+   "summary": "Dormant bitcoin wallets move millions as BTC trades 54% below its record high, revealing staggering potential windfalls for early adopters.",
+   "source": "Bitcoin.com News",
+   "ts": 1796070527,
+   "url": "https://news.bitcoin.com/featured/bitcoins-sleeping-millionaires-stir-panic-grips-crypto-market/",
    "ad": false
   },
   {
-   "title": "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022",
-   "summary": "Bitcoin is hovering near $60,000 after a 23% monthly drop, as analysts see stabilization rather than a confirmed reversal.",
+   "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+   "summary": "Bitcoin has shed a quarter of its value in November as record withdrawals from spot ETFs and mounting pressure in derivatives markets threaten to extend the cryptocurrency's slide into December.",
    "source": "Decrypt",
-   "ts": 1796042546,
-   "url": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022",
+   "ts": 1796070362,
+   "url": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
    "ad": false
   },
   {
-   "title": "Cathie Wood Says Bitcoin Could Resist AI Hacks Better Than Banks",
-   "summary": "ARK Invest CEO Cathie Wood believes Bitcoin's open-source infrastructure could make it more resilient against AI-powered cyberattacks.",
-   "source": "Bitcoin.com News",
-   "ts": 1796041823,
-   "url": "https://news.bitcoin.com/security/cathie-wood-says-bitcoin-could-resist-ai-hacks-better-than-banks/",
+   "title": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000",
+   "summary": "Bitdeer and Bit Digital jump 14% as miners pivot to AI and HPC, while Bitcoin miner reserves hit their lowest level since 2010.",
+   "source": "The Block",
+   "ts": 1796067011,
+   "url": "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135",
    "ad": false
   },
   {
-   "title": "Live updates: Bitcoin holding near $59,000, eyeing almost a 25% loss for November",
-   "summary": "CoreWeave, Cipher Digital and IREN each rose about 2% ahead of the U.S. open, while Nvidia fell 2%.",
-   "source": "CoinDesk",
-   "ts": 1796040644,
-   "url": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Flashes a 2022 Bottom Signal, but $87,000 Leaves a Supply Problem",
-   "summary": "Key takeaways FundingVest's block-profitability ratio fell to 4.95, below the researcher's historical bottoming threshold of 6. Glassnode places 40% of measured invested capital between estimated cost bases of $63,448 and $85,032. From a $60,000 reference price, reaching the $82,417 median invested-capital cost basis requires…",
-   "source": "Bitcoinist",
-   "ts": 1796038774,
-   "url": "https://bitcoinist.com/bitcoin-2022-bottom-signal-supply-wall/",
-   "ad": false
-  },
-  {
-   "title": "Strategy and Metaplanet Face MSCI Removal Today. What Happens to Bitcoin?",
-   "summary": "Key takeaways MSCI's November 30 rebalance removes Strategy and Metaplanet from affected equity benchmarks, effective December 1. Strategy allocated $115.3 million of $528.5 million in common-stock proceeds to Bitcoin over the two weeks ending November 15. The same two weeks saw $394.6 million of those proceeds allocated to…",
-   "source": "Bitcoinist",
-   "ts": 1796036023,
-   "url": "https://bitcoinist.com/strategy-metaplanet-msci-removal-bitcoin/",
-   "ad": false
-  },
-  {
-   "title": "Worst November since 2018: Three things to know in Bitcoin this week",
-   "summary": "Bitcoin was down 23% in November ahead of Monday's close, with US jobs data and Jensen Huang's congressional appearances due this week.",
-   "source": "Cointelegraph",
-   "ts": 1796033997,
-   "url": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_p",
-   "ad": false
-  },
-  {
-   "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
-   "summary": "Your look at what's coming in the week starting Nov. 30.",
-   "source": "CoinDesk",
-   "ts": 1796032786,
-   "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
+   "title": "Bitcoin: Santa Claus Rally, or Coal for Christmas?",
+   "summary": "Bitcoin Magazine Bitcoin: Santa Claus Rally, or Coal for Christmas? Will Santa bring a Bitcoin rally this year? This post Bitcoin: Santa Claus Rally, or Coal for Christmas? first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "source": "Bitcoin Magazine",
+   "ts": 1796066126,
+   "url": "https://bitcoinmagazine.com/videos/bitcoin-santa-claus-rally-or-coal-for-christmas",
    "ad": false
   }
  ]

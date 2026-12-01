@@ -1,7 +1,23 @@
 {
- "updated": 1796045044,
+ "updated": 1796098275,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "bitcoin-faellt-2-prozent-waehrend--3961b",
+   "title": "Bitcoin fällt 2 % auf 58.000 US-Dollar – Anthropic führt Tech-Rebound an",
+   "summary": "Bitcoin fällt auf 58.366 US-Dollar, während Tech-Aktien zulegen. Anleger blicken auf Fed-Zinsentscheid und mögliche Jahresendrally.",
+   "ts": 1796073540,
+   "url": "https://nerdminer.de/blogs/news/bitcoin-faellt-2-prozent-waehrend-tech-aktien-erholen",
+   "author": "Yannic Fraebel"
+  },
+  {
+   "id": "strategy-kauft-1195-bitcoin",
+   "title": "Strategy kauft 1.195 BTC für 59.842 US-Dollar – MSCI-Ausstieg belastet",
+   "summary": "Strategy stockt seine Bitcoin-Bestände um 1.195 BTC auf, während der MSCI-Ausstieg Milliarden an passiven Verkäufen auslösen könnte.",
+   "ts": 1796061663,
+   "url": "https://nerdminer.de/blogs/news/strategy-kauft-1195-bitcoin",
+   "author": "Yannic Fraebel"
+  },
   {
    "id": "novatech-gruender-1-37-milliarden--4bf34",
    "title": "New York erlässt $1,37 Mrd. Urteil gegen NovaTech-Crypto-Ponzi-Gründer",
@@ -225,22 +241,6 @@
    "ts": 1795037649,
    "url": "https://nerdminer.de/blogs/news/bitcoin-rutscht-unter-63000-etf-abflusse",
    "author": "Yannic Fraebel"
-  },
-  {
-   "id": "bitcoin-unter-200-wochen-durchschnitt",
-   "title": "Bitcoin unter 200-Wochen-Durchschnitt: Nur 8,4 % der Zeit auf diesem Niveau",
-   "summary": "Bitcoin notiert unter dem 200-Wochen-Durchschnitt. Historische Daten zeigen hohe Chancen, während KI und Quantum-Risiken begrenzt bleiben.",
-   "ts": 1795026005,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-unter-200-wochen-durchschnitt",
-   "author": "Yannic Fraebel"
-  },
-  {
-   "id": "bitcoin-64000-nvidia-gewinnzahlen--f0b9a",
-   "title": "Bitcoin nahe $64.000 – FedWaller stellt HalfPoint Hike in Aussicht",
-   "summary": "Bitcoin bleibt nahe $64.000, FedWaller erwägt HalfPoint Hike. NvidiaEarnings und SpotBitcoinETFOutflows erhöhen Volatilität.",
-   "ts": 1795021922,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-64000-nvidia-gewinnzahlen-21prozent-rueckgang",
-   "author": "Micah Zimmerman Deutsche Übersetzung…"
   }
  ]
 }
