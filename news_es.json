@@ -1,86 +1,86 @@
 {
- "updated": 1796166310,
+ "updated": 1796235062,
  "mode": "stichworte",
  "lang": "es",
  "items": [
   {
-   "title": "Cypherpunk Technologies Acquires $7.95M Data Center to Expand Zcash Mining",
-   "summary": "The Winklevoss-backed firm is bringing mining infrastructure in-house as it seeks to control 25% of Zcash's network hashrate.",
+   "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
+   "summary": "The crypto exchange used tiny Bitcoin transactions to deliver legal notices to thousands of addresses linked to its October hack, but a court order cannot move the stolen coins itself.",
+   "source": "Decrypt",
+   "ts": 1796232963,
+   "url": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Price Slips Below $60K as Nvidia CEO Grilling Fuels Market Jitters",
+   "summary": "Bitcoin falls below $60,000 as Nvidia CEO Jensen Huang's congressional questioning fuels market uncertainty and ETF outflows hit $4.18B.",
    "source": "Bitcoin.com News",
-   "ts": 1796164236,
-   "url": "https://news.bitcoin.com/mining/cypherpunk-technologies-acquires-7-95m-data-center-zcash-mining/",
+   "ts": 1796232179,
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-slips-below-60k-nvidia-ceo-grilling-fuels-market-jitters/",
    "ad": false
   },
   {
-   "title": "Bitcoin L2s and Sidechains Face Brutal $626 Million Capital Exodus",
-   "summary": "Bitcoin L2s and sidechains face a $626M capital exodus as Lightning, Liquid, Stacks, and Rootstock deal with dwindling interest.",
-   "source": "Bitcoin.com News",
-   "ts": 1796160616,
-   "url": "https://news.bitcoin.com/featured/bitcoin-l2s-sidechains-face-brutal-626-million-capital-exodus/",
+   "title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
+   "summary": "Bitcoin fell to intraday low of $59,165 as tech stocks opened lower and traders reacted to developments at Nvidia.",
+   "source": "Cointelegraph",
+   "ts": 1796231407,
+   "url": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_cam",
    "ad": false
   },
   {
-   "title": "Chris Kline: Bitcoin Inflow from Retirement Accounts Could Be \"Unlike Anything We've Ever Seen\"",
-   "summary": "Bitcoin Magazine Chris Kline: Bitcoin Inflow from Retirement Accounts Could Be \"Unlike Anything We've Ever Seen\" Alternative assets in 401(k)s are now under White House review, and Bitcoin IRA co-founder Chris Kline says it could change everything for Bitcoin demand. This post Chris Kline: Bitcoin Inflow from Retirement…",
-   "source": "Bitcoin Magazine",
-   "ts": 1796158801,
-   "url": "https://bitcoinmagazine.com/videos/chris-kline-bitcoin-inflow-from-retirement-accounts-could-be-unlike-anything-weve-ever-seen",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5%",
-   "summary": "The bitcoin price held near $60,500 on Tuesday afternoon as Treasury yields climbed above 5% after strong jobs data, while Strategy, Coinbase and bitcoin miners rallied. This post Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5% first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
-   "source": "Bitcoin Magazine",
-   "ts": 1796158499,
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-60500-treasury-yields",
-   "ad": false
-  },
-  {
-   "title": "Russia Won't Add Bitcoin to Its National Reserves, Finance Minister Says",
-   "summary": "Russian Finance Minister Anton Siluanov said crypto is too volatile for the country's gold and foreign currency reserves, calling it a lottery, on the same day bitcoin began trading on Moscow Exchange. This post Russia Won't Add Bitcoin to Its National Reserves, Finance Minister Says first appeared on Bitcoin Magazine and is…",
-   "source": "Bitcoin Magazine",
-   "ts": 1796154341,
-   "url": "https://bitcoinmagazine.com/news/russia-siluanov-no-bitcoin-reserves",
-   "ad": false
-  },
-  {
-   "title": "George Selgin: Bitcoin \"Too Risky\" for Banks but Has \"Some Legs\" as Investible Asset",
-   "summary": "Bitcoin Magazine George Selgin: Bitcoin \"Too Risky\" for Banks but Has \"Some Legs\" as Investible Asset George Selgin doesn't expect Bitcoin to replace the dollar or become key bank collateral, but he says it has found its place. This post George Selgin: Bitcoin \"Too Risky\" for Banks but Has \"Some Legs\" as Investible Asset first…",
-   "source": "Bitcoin Magazine",
-   "ts": 1796154037,
-   "url": "https://bitcoinmagazine.com/videos/george-selgin-bitcoin-too-risky-for-banks-but-has-some-legs-as-investible-asset",
-   "ad": false
-  },
-  {
-   "title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
-   "summary": "Binance's lawyers are using onchain transactions to serve legal notices to get back stolen crypto.",
+   "title": "GoMining buys first wholly owned US Bitcoin mine in Texas for $7 million",
+   "summary": "GoMining paid $7M for the 17 MW Caprock Bitcoin mining site in Reeves County, Texas. It's the firm's first wholly owned U.S. facility.",
    "source": "The Block",
-   "ts": 1796151001,
-   "url": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
+   "ts": 1796231401,
+   "url": "https://www.theblock.co/news/business/2026-12-02-gomining-buys-texas-bitcoin-mining-facility-reeves-county-449514",
    "ad": false
   },
   {
-   "title": "Bitcoin's Brutal November Sets Stage for a Painful December, Bitfinex Warns",
-   "summary": "Bitfinex warns that bitcoin's steep November losses, ETF outflows, and historical trends leave it vulnerable to further December declines.",
+   "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
+   "summary": "Bitcoin slipped below $60,000 as Treasury yields climbed above 5%, while onchain data suggests that investors may be approaching capitulation without a clear sign of a sustained recovery just yet.",
+   "source": "Decrypt",
+   "ts": 1796231163,
+   "url": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms",
+   "ad": false
+  },
+  {
+   "title": "South Korea Starts Tracking Bitcoin Sent to Personal Wallets Thursday",
+   "summary": "Starting Dec. 3, South Korean crypto exchanges must report bitcoin transfers to overseas exchanges and personal wallets to the Bank of Korea, which will share the data with tax and customs agencies. This post South Korea Starts Tracking Bitcoin Sent to Personal Wallets Thursday first appeared on Bitcoin Magazine and is written…",
+   "source": "Bitcoin Magazine",
+   "ts": 1796227800,
+   "url": "https://bitcoinmagazine.com/news/south-korea-bitcoin-transfers-personal",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin ETFs Open December With $314M Exit, Extend 10-Session Slump",
+   "summary": "U.S. spot bitcoin ETFs opened December with $314.40 million in net outflows, extending their losing streak to 10 consecutive sessions.",
    "source": "Bitcoin.com News",
-   "ts": 1796149801,
-   "url": "https://news.bitcoin.com/featured/bitcoins-brutal-november-sets-stage-painful-december-bitfinex-warns/",
+   "ts": 1796225413,
+   "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-open-december-314m-exit-extend-10-session-slump/",
    "ad": false
   },
   {
-   "title": "American Bitcoin's $460 Million Hut 8 Deal Starts With Just $25 Million",
-   "summary": "American Bitcoin's deal with Hut 8 could deliver up to $460.7 million, but only $25 million is unconditional. Contractual offsets and a large equipment relocation will determine how much capital the miner can deploy.",
-   "source": "Bitcoinist",
-   "ts": 1796149779,
-   "url": "https://bitcoinist.com/american-bitcoin-hut-8-460-million-deal/",
+   "title": "CoinShares Sees Bitcoin Stuck Between $60,000 and $90,000 Until Inflation Eases",
+   "summary": "CoinShares' 2027 outlook expects bitcoin to trade broadly between $60,000 and $90,000 until inflation clearly falls, with Fed cuts or renewed whale buying needed to bring all-time highs back into contention. This post CoinShares Sees Bitcoin Stuck Between $60,000 and $90,000 Until Inflation Eases first appeared on Bitcoin…",
+   "source": "Bitcoin Magazine",
+   "ts": 1796224500,
+   "url": "https://bitcoinmagazine.com/markets/coinshares-2027-outlook-bitcoin",
    "ad": false
   },
   {
-   "title": "Fireblocks Debuts Quantum-Resistant Bitcoin Transactions With No Fork Required",
-   "summary": "Fireblocks unveils Post-Quantum Bitcoin, enabling quantum-resistant transactions without a soft fork and reducing GPU spend.",
+   "title": "Bitcoin Price Struggles for Direction as Analysts Map $49K to $66K Targets",
+   "summary": "Bitcoin's price battles $60K as four analysts assess price risks, rising exchange inflows, recovering spot volumes and $30 billion in options.",
    "source": "Bitcoin.com News",
-   "ts": 1796146245,
-   "url": "https://news.bitcoin.com/technology/fireblocks-debuts-quantum-resistant-bitcoin-transactions-no-fork-required/",
+   "ts": 1796221825,
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-struggles-for-direction-as-analysts-map-49k-to-66k-targets/",
+   "ad": false
+  },
+  {
+   "title": "Congress Sends Trump a Bill Making Bitcoin Miners and Data Centers Pay Their Grid Costs",
+   "summary": "The permitting bill headed to President Trump requires bitcoin miners, AI data centers and other computing sites to pay the full cost of the grid power and infrastructure they need, with no size threshold. This post Congress Sends Trump a Bill Making Bitcoin Miners and Data Centers Pay Their Grid Costs first appeared on…",
+   "source": "Bitcoin Magazine",
+   "ts": 1796220840,
+   "url": "https://bitcoinmagazine.com/news/congress-bill-bitcoin-miners-grid-costs",
    "ad": false
   }
  ]

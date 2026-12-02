@@ -1,8 +1,56 @@
 {
- "updated": 1796166310,
+ "updated": 1796235062,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Bitcoin bei der Sberbank: Russlands größte Bank eröffnet den Krypto-Handel",
+   "summary": "Die Sberbank holt Bitcoin, Ethereum und USDT in ihre Banking-App. Für Russlands Privatanleger ist das der bislang einfachste Weg zu Krypto – doch die Sache hat einen Haken. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796227200,
+   "url": "https://www.btc-echo.de/news/bitcoin-bei-der-sberbank-krypto-start-in-russland-241888/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin-ETF-Abflüsse: Verlieren institutionelle Investoren wirklich das Interesse?",
+   "summary": "Kehren institutionelle Anleger Bitcoin den Rücken? Eine Glassnode-Analyse liefert eine andere Erklärung für die hohen ETF-Abflüsse.",
+   "source": "Blocktrainer",
+   "ts": 1796211789,
+   "url": "https://www.blocktrainer.de/blog/bitcoin-etf-abfluesse-verlieren-institutionelle-investoren-wirklich-das-interesse",
+   "ad": false
+  },
+  {
+   "title": "Anspruch auf 39.069 verwaiste Wallets: Darf man verlorene Bitcoin für sich beanspruchen?",
+   "summary": "Ein anonymer Kläger beruft sich auf das Fundrecht und fordert Coins, die als verloren gelten. Darunter auch Bestände von Satoshi Nakamoto. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796205600,
+   "url": "https://www.btc-echo.de/news/kann-jeder-bitcoin-fuer-sich-beanspruchen-241830/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin-Miner wird zum KI-Riesen: Warum Anleger die Hut-8-Aktie jetzt feiern",
+   "summary": "Der KI-Boom beschert Hut 8 den nächsten Milliardenauftrag. Auch das von Eric Trump mitgegründete Mining-Unternehmen American Bitcoin könnte von der Neuausrichtung profitieren. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796205600,
+   "url": "https://www.btc-echo.de/news/bitcoin-miner-wird-zum-ki-riesen-warum-anleger-die-hut-8-aktie-jetzt-feiern-241877/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin in Gefahr? Was der Quantenalgorithmus von Claude für Anleger bedeutet",
+   "summary": "Die Sorge vor leistungsfähigen Quantencomputern beschäftigt Bitcoin-Entwickler schon seit Jahren. Neue Forschungsergebnisse des KI-Unternehmens Anthropic liefern nun weiteren Diskussionsstoff. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796198400,
+   "url": "https://www.btc-echo.de/news/bitcoin-in-gefahr-was-der-quantenalgorithmus-von-claude-fuer-anleger-bedeutet-241871/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin unter 60.000 US-Dollar: Warum Trumps Iran-Absage jetzt die Anleger belastet",
+   "summary": "Donald Trump macht den Hoffnungen auf ein baldiges Ende des Iran-Krieges einen Strich durch die Rechnung. An den Aktien- und Krypto-Märkten wächst die Verunsicherung. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796194174,
+   "url": "https://www.btc-echo.de/news/bitcoin-unter-60-000-us-dollar-warum-trumps-iran-absage-jetzt-die-anleger-belastet-241863/",
+   "ad": false
+  },
   {
    "title": "Schlechtester Bitcoin-ETF-Monat der Geschichte: Das sind die Gründe",
    "summary": "Die Bitcoin ETFs verzeichneten im November mit Rekordabflüssen von 6,2 Milliarden US-Dollar den schwächsten Monat seit ihrer Auflegung. Gelingt 2027 die Trendwende? Source: BTC-ECHO BTC-ECHO",
@@ -33,54 +81,6 @@
    "source": "Blocktrainer",
    "ts": 1796138418,
    "url": "https://www.blocktrainer.de/blog/anthropics-ki-durchbruch-entpuppt-sich-als-harmlos-viel-aufregung-um-nichts",
-   "ad": false
-  },
-  {
-   "title": "Entwarnung für Bitcoin: Zcash steigt zweistellig",
-   "summary": "Gerüchte über einen Kryptografie-Durchbruch bei Anthropic haben den Krypto-Markt aufgeschreckt. Nach der Entwarnung legt der Privacy Coin Zcash kräftig zu. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796130000,
-   "url": "https://www.btc-echo.de/news/entwarnung-fuer-bitcoin-zcash-steigt-zweistellig-241815/",
-   "ad": false
-  },
-  {
-   "title": "Mit Bitcoin verzockt? Trump Media muss sich erneut Geld leihen",
-   "summary": "Trump Media hat sich eine großzügige Bitcoin-Reserve gegönnt, zum Teil durch Schulden. Um diese zu begleichen, leiht sich der Konzern erneut Geld – gegen seine Bitcoin. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796126100,
-   "url": "https://www.btc-echo.de/news/mit-bitcoin-verzockt-trump-media-muss-sich-erneut-geld-leihen-241812/",
-   "ad": false
-  },
-  {
-   "title": "Gerd Kommer: Warum der frühere Krypto-Skeptiker heute selbst Bitcoin besitzt",
-   "summary": "Solana und XRP kommen für Gerd Kommer nicht infrage. Warum dem Vermögensexperten zwei Kryptowährungen völlig reichen, erklärt er im Interview. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796119200,
-   "url": "https://www.btc-echo.de/news/gerd-kommer-kauft-jetzt-doch-bitcoin-241777/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin an kritischer Schwelle – ist der Boden erreicht?",
-   "summary": "Der Krypto-Markt kann sich leicht von seinen Verlusten erholen. Bitcoin-Anleger stehen derweil ordentlich unter Wasser. Ist der Boden allmählich erreicht? Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796108997,
-   "url": "https://www.btc-echo.de/news/bitcoin-an-kritischer-schwelle-ist-der-boden-erreicht-241801/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin angeblich von KI geknackt: Was ist an den Gerüchten dran?",
-   "summary": "Anthropics KI-Modell Claude soll angeblich gängige Verschlüsselungsverfahren geknackt haben. Die Folgen wären verheerend – nicht nur für Bitcoin. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796095800,
-   "url": "https://www.btc-echo.de/news/bitcoin-angeblich-von-ki-geknackt-was-ist-an-den-geruechten-dran-241797/",
-   "ad": false
-  },
-  {
-   "title": "23 % Kursverlust im November: Bitcoin beendet den schlechtesten Monat seit Sommer 2022",
-   "summary": "Bitcoin ist im November um mehr als 23 % gefallen, während die Spot-ETFs Rekordabflüsse verzeichneten. Ist nach acht roten Wochen in Folge eine Erholung in Sicht?",
-   "source": "Blocktrainer",
-   "ts": 1796086030,
-   "url": "https://www.blocktrainer.de/blog/bitcoin-beendet-schlechtesten-monat-seit-sommer-2022",
    "ad": false
   }
  ]

@@ -1,7 +1,23 @@
 {
- "updated": 1796166310,
+ "updated": 1796235062,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "metaplanet-uebertraegt-2100-bitcoi-03787",
+   "title": "Metaplanet bringt Superplanet mit 2.155 Bitcoin an die Nasdaq",
+   "summary": "Superplanet startet am 3. Dezember an der Nasdaq: Metaplanet überträgt 2.100 BTC und hält insgesamt 2.155 Bitcoin.",
+   "ts": 1796229180,
+   "url": "https://nerdminer.de/blogs/news/metaplanet-uebertraegt-2100-bitcoin-25-millionen-dollar-bargeld-superplanet-supa",
+   "author": "Yannic Fraebel"
+  },
+  {
+   "id": "bitcoin-fast-61000-rally-zinsen-10-2aba7",
+   "title": "Bitcoin hält bei $60.500 – 10-jährige Treasury Yields über 5%, Miner & Coinbase im Fokus",
+   "summary": "Bitcoin stabil bei rund $60.500, während 10-jährige Treasury Yields über 5% steigen. Miner, Coinbase und Tokenization sorgen für positiven Ausblick.",
+   "ts": 1796164618,
+   "url": "https://nerdminer.de/blogs/news/bitcoin-fast-61000-rally-zinsen-10jahr-ueber-5",
+   "author": "Micah Zimmerman Deutsche Übersetzung…"
+  },
   {
    "id": "bitcoin-erholung-verliert-schwung--f37ea",
    "title": "Bitcoin stagniert bei 61.000 Dollar: Nahost-Spannungen treiben Ölpreis",
@@ -225,22 +241,6 @@
    "ts": 1795423680,
    "url": "https://nerdminer.de/blogs/news/bill-ackman-fed-zinserhoehungen-rezession-3-prozent-inflationsziel",
    "author": "Yannic Fraebel"
-  },
-  {
-   "id": "bitcoin-unter-60000-ki-aktienausverkauf",
-   "title": "Bitcoin fällt erstmals seit Juli unter 60.000 US-Dollar – KI-Aktiencrash belastet Märkte",
-   "summary": "Bitcoin unter 60.000 US-Dollar: KI-Aktiencrash, ETF-Abflüsse und Zinsängste belasten den Kryptomarkt. Was steckt hinter dem Ausverkauf?",
-   "ts": 1795283164,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-unter-60000-ki-aktienausverkauf",
-   "author": "Yannic Fraebel"
-  },
-  {
-   "id": "bitcoin-rutsch-58300-november-verluste",
-   "title": "Bitcoin fällt auf $58.300 – Nasdaq stürzt 5%: Spot-Bitcoin-ETF, Liquidationen & Miner im Fokus",
-   "summary": "Bitcoin rund $58.300, Nasdaq -5%. Spot-Bitcoin-ETFs verzeichnen Milliardenabflüsse; Liquidationen & Miner belasten den Krypto-Markt.",
-   "ts": 1795220640,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-rutsch-58300-november-verluste",
-   "author": "Micah Zimmerman Deutsche Übersetzung…"
   }
  ]
 }
