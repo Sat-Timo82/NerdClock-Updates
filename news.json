@@ -1,8 +1,48 @@
 {
- "updated": 1796235062,
+ "updated": 1796327819,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Bitcoin-Kryptografie in Gefahr? Experte: \"Bedroht ist eher der Kurs\"",
+   "summary": "Könnte künstliche Intelligenz Bitcoins Kryptografie schon vor dem Durchbruch von Quantencomputern knacken? BTC-ECHO hat exklusiv mit Experten über die möglichen Risiken und den Handlungsbedarf gesprochen. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796320800,
+   "url": "https://www.btc-echo.de/news/bitcoin-kryptografie-in-gefahr-experte-bedroht-ist-eher-der-kurs-241978/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin fällt unter 53.000 US-Dollar: Strategy und Coinbase geben nach",
+   "summary": "Bitcoin rutscht nach der NSA-Warnung zu KI und Kryptografie unter den realisierten Preis. Warum ein Analyst die Reaktion für überzogen hält. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796316390,
+   "url": "https://www.btc-echo.de/news/bitcoin-faellt-unter-53-000-us-dollar-strategy-und-coinbase-geben-nach-241996/",
+   "ad": false
+  },
+  {
+   "title": "Angst vor KI-Durchbruch erschüttert den Krypto-Markt: Bitcoin fällt auf ein neues…",
+   "summary": "Bitcoin ist heute unter 51.000 US-Dollar gefallen. Sorgen vor einem KI-Durchbruch hinsichtlich Kryptografie erschüttern den ohnehin fragilen Markt.",
+   "source": "Blocktrainer",
+   "ts": 1796314867,
+   "url": "https://www.blocktrainer.de/blog/bitcoin-neues-tief",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin-Zug verpasst? Warum Anleger laut einem Experten noch nicht zu spät sind",
+   "summary": "Viele halten Bitcoin inzwischen für zu etabliert für die ganz großen Gewinne. Der Preis allein sagt aber wenig darüber aus, wie viel Spielraum noch bleibt. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796292000,
+   "url": "https://www.btc-echo.de/news/ist-der-beste-bitcoin-kaufzeitpunkt-schon-vorbei-241901/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin-Kurs bricht weiter ein: NSA und Tech-Giganten warnen vor KI-Durchbruch!",
+   "summary": "NSA und acht Tech-Giganten warnen vor neuen KI-Erkenntnissen zur Kryptografie. Der Bitcoin-Kurs bricht weiter ein. Doch wie groß ist die Gefahr wirklich?",
+   "source": "Blocktrainer",
+   "ts": 1796291730,
+   "url": "https://www.blocktrainer.de/blog/nsa-und-tech-giganten-warnen-vor-ki-durchbruch-bitcoin-stuerzt-weiter-ab",
+   "ad": false
+  },
   {
    "title": "Bitcoin bei der Sberbank: Russlands größte Bank eröffnet den Krypto-Handel",
    "summary": "Die Sberbank holt Bitcoin, Ethereum und USDT in ihre Banking-App. Für Russlands Privatanleger ist das der bislang einfachste Weg zu Krypto – doch die Sache hat einen Haken. Source: BTC-ECHO BTC-ECHO",
@@ -41,46 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1796198400,
    "url": "https://www.btc-echo.de/news/bitcoin-in-gefahr-was-der-quantenalgorithmus-von-claude-fuer-anleger-bedeutet-241871/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin unter 60.000 US-Dollar: Warum Trumps Iran-Absage jetzt die Anleger belastet",
-   "summary": "Donald Trump macht den Hoffnungen auf ein baldiges Ende des Iran-Krieges einen Strich durch die Rechnung. An den Aktien- und Krypto-Märkten wächst die Verunsicherung. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796194174,
-   "url": "https://www.btc-echo.de/news/bitcoin-unter-60-000-us-dollar-warum-trumps-iran-absage-jetzt-die-anleger-belastet-241863/",
-   "ad": false
-  },
-  {
-   "title": "Schlechtester Bitcoin-ETF-Monat der Geschichte: Das sind die Gründe",
-   "summary": "Die Bitcoin ETFs verzeichneten im November mit Rekordabflüssen von 6,2 Milliarden US-Dollar den schwächsten Monat seit ihrer Auflegung. Gelingt 2027 die Trendwende? Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796148000,
-   "url": "https://www.btc-echo.de/news/schlechtester-bitcoin-etf-monat-der-geschichte-das-sind-die-gruende-241810/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Millionär plant eigenes Steuerparadies in der Karibik",
-   "summary": "Olivier Janssens will auf Nevis eine Zone mit eigenen Gerichten und Krypto-Banken schaffen. Für die Insel geht es dabei um viel Geld. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796142588,
-   "url": "https://www.btc-echo.de/news/bitcoin-millionar-plant-eigenes-steuerparadies-241828/",
-   "ad": false
-  },
-  {
-   "title": "PQB: Quantensichere Bitcoin-Transaktionen ohne Soft Fork?",
-   "summary": "Quantenresistente Bitcoin-Transaktionen ohne Soft Fork: Fireblocks stellt mit PQB einen vielversprechenden neuen Forschungsansatz vor.",
-   "source": "Blocktrainer",
-   "ts": 1796141277,
-   "url": "https://www.blocktrainer.de/blog/pqb-quantensichere-bitcoin-transaktionen-ohne-soft-fork",
-   "ad": false
-  },
-  {
-   "title": "Anthropics KI-Durchbruch entpuppt sich als harmlos: Bitcoin nur indirekt betroffen.",
-   "summary": "Die mit Spannung erwarteten Forschungsergebnisse von Anthropic sind öffentlich. Warum die Aufregung um Bitcoins Sicherheit unbegründet war.",
-   "source": "Blocktrainer",
-   "ts": 1796138418,
-   "url": "https://www.blocktrainer.de/blog/anthropics-ki-durchbruch-entpuppt-sich-als-harmlos-viel-aufregung-um-nichts",
    "ad": false
   }
  ]

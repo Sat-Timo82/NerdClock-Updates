@@ -1,7 +1,31 @@
 {
- "updated": 1796235062,
+ "updated": 1796327819,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "bitcoin-sturz-naehert-zweijahrestief",
+   "title": "Bitcoin fällt 6 %: NSA-Warnung vor Quantenrisiken belastet den Krypto-Markt",
+   "summary": "Bitcoin fällt auf 56.169 US-Dollar. NSA-Warnungen zu Quantenrisiken, ETF-Abflüsse und schwache Marktstimmung erhöhen den Verkaufsdruck.",
+   "ts": 1796301419,
+   "url": "https://nerdminer.de/blogs/news/bitcoin-sturz-naehert-zweijahrestief",
+   "author": "Yannic Fraebel"
+  },
+  {
+   "id": "bitcoin-abverkauf-november-dollar--f40da",
+   "title": "Bitcoin-Ausblick von Fundstrat: Sean Farrell will nicht zu spät bearish werden",
+   "summary": "Sean Farrell erklärt den Bitcoin-Absturz im November, ETF-Abflüsse und mögliche Zinssignale – und ordnet Chancen und Risiken für BTC ein.",
+   "ts": 1796260745,
+   "url": "https://nerdminer.de/blogs/news/bitcoin-abverkauf-november-dollar-hochzins-etf-abfluesse",
+   "author": "Patrick Green Deutsche Übersetzung…"
+  },
+  {
+   "id": "wankums-quellenarchiv-zu-bitcoin-u-1fc94",
+   "title": "Bitcoin und Immobilien: Digital Real Estate startet kostenlose Online-Bibliothek",
+   "summary": "Leon A. Wankum veröffentlicht einen kostenlosen Online-Anhang zu Bitcoin und Immobilien – mit Quellen aus 20 Kapiteln, auf Deutsch und Englisch.",
+   "ts": 1796236740,
+   "url": "https://nerdminer.de/blogs/news/wankums-quellenarchiv-zu-bitcoin-und-immobilien",
+   "author": "Bitcoin Magazine Deutsche Übersetzung…"
+  },
   {
    "id": "metaplanet-uebertraegt-2100-bitcoi-03787",
    "title": "Metaplanet bringt Superplanet mit 2.155 Bitcoin an die Nasdaq",
@@ -9,6 +33,14 @@
    "ts": 1796229180,
    "url": "https://nerdminer.de/blogs/news/metaplanet-uebertraegt-2100-bitcoin-25-millionen-dollar-bargeld-superplanet-supa",
    "author": "Yannic Fraebel"
+  },
+  {
+   "id": "bitcoin-faellt-auf-tiefsten-monats-f4e29",
+   "title": "Bitcoin-Kurs unter 60.000 Dollar: Wetten auf Fed-Zinserhöhung nehmen zu",
+   "summary": "Bitcoin fällt unter 60.000 Dollar. Steigende Renditen, Fed-Zinserwartungen und Abflüsse aus Bitcoin-ETFs belasten den Kryptomarkt.",
+   "ts": 1796224741,
+   "url": "https://nerdminer.de/blogs/news/bitcoin-faellt-auf-tiefsten-monatsstand-seit-2022",
+   "author": "Micah Zimmerman Deutsche Übersetzung…"
   },
   {
    "id": "bitcoin-fast-61000-rally-zinsen-10-2aba7",
@@ -209,38 +241,6 @@
    "ts": 1795454520,
    "url": "https://nerdminer.de/blogs/news/bitcoin-anstieg-64000-nvidia-huang-kehrt-zurueck",
    "author": "Micah Zimmerman Deutsche Übersetzung…"
-  },
-  {
-   "id": "nvidia-aktien-huang-rueckkehr-stel-88048",
-   "title": "Nvidia-Rallye: Huang zurück – Aktien, Bitcoin und Crypto-Aktien ziehen an",
-   "summary": "Huang kehrt als Nvidia-CEO zurück – Aktien und Crypto-Aktien steigen, Bitcoin klettert Richtung $63k.",
-   "ts": 1795454520,
-   "url": "https://nerdminer.de/blogs/news/nvidia-aktien-huang-rueckkehr-stellt-1-billionen-marktwert-wieder-her",
-   "author": "Micah Zimmerman Deutsche Übersetzung…"
-  },
-  {
-   "id": "strategy-kauft-457-bitcoin-fuer-29-2eaa6",
-   "title": "Strategy kauft 457 Bitcoin, während STRC-Rückkäufe 211,8 Mio. US-Dollar erreichen",
-   "summary": "Strategy kauft 457 Bitcoin und stockt Rückkäufe von STRC-Aktien auf. Die BTC-Bestände steigen auf 851.305 Coins.",
-   "ts": 1795446965,
-   "url": "https://nerdminer.de/blogs/news/strategy-kauft-457-bitcoin-fuer-29-6-millionen",
-   "author": "Yannic Fraebel"
-  },
-  {
-   "id": "naechstes-bitcoin-halving-april-2028",
-   "title": "iShares: Bitcoin-Halving 2028 halbiert tägliche Ausgabe auf 225 BTC",
-   "summary": "Das Bitcoin-Halving im April 2028 senkt die tägliche BTC-Ausgabe auf 225 Coins und stellt Miner sowie Markt vor neue Herausforderungen.",
-   "ts": 1795423680,
-   "url": "https://nerdminer.de/blogs/news/naechstes-bitcoin-halving-april-2028",
-   "author": "Yannic Fraebel"
-  },
-  {
-   "id": "bill-ackman-fed-zinserhoehungen-re-9cb10",
-   "title": "Bill Ackman warnt: Weitere Fed-Zinserhöhungen könnten USA und Weltwirtschaft in die Rezession…",
-   "summary": "Bill Ackman warnt vor einer Rezession durch weitere Fed-Zinserhöhungen. Was Inflation, Geldpolitik und Bitcoin jetzt bedeuten.",
-   "ts": 1795423680,
-   "url": "https://nerdminer.de/blogs/news/bill-ackman-fed-zinserhoehungen-rezession-3-prozent-inflationsziel",
-   "author": "Yannic Fraebel"
   }
  ]
 }
