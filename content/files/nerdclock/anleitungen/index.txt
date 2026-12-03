@@ -1,4 +1,4 @@
-nerdclock_premium|NerdClock Premium|6|760|1075
+nerdclock_premium|NerdClock|6|280|280|assist
 nerdaxe|NerdAxe Gamma|9|280|280|assist
 nerdqaxe|NerdQAxe++|9|280|280|assist
 nerdaxe_ultra|NerdAxe Ultra|9|280|280|assist
