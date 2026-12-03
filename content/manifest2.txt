@@ -875,4 +875,4 @@
 1891	0b7a90f5abf94b215eb850ca32ff6ed028da9a49ddba2ff2405a05c0f67765fc	/.nerdclock/anleitungen/nerdclock_premium/t05.jpg	files/nerdclock/anleitungen/nerdclock_premium/t05.jpg
 1978	306736dc5e667af66597621d282f591f3ad1867da2146150cd58746f16904f4a	/.nerdclock/anleitungen/nerdclock_premium/t06.jpg	files/nerdclock/anleitungen/nerdclock_premium/t06.jpg
 23049	e11fabb048986e918108b8ecac456d510ed9103e9fac87b8a97f5525fac39729	/.nerdclock/anleitungen/nerdclock_premium/titel.jpg	files/nerdclock/anleitungen/nerdclock_premium/titel.jpg
-46	11705598df27432f4bba8ccbed49a483549f6f1170f8f7e84d7fe3001ce93c11	/.nerdclock/anleitungen/index.txt	files/nerdclock/anleitungen/index.txt
+873	3c5d9aceee6091149dfd44da4b463ce9538662317bb1b030ab759f2d7d29cc63	/.nerdclock/anleitungen/index.txt	files/nerdclock/anleitungen/index.txt
