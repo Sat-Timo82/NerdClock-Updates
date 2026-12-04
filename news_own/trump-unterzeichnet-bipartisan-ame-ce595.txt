@@ -1,0 +1,13 @@
+Bitcoin-Mining wird als "Computational Load Site" eingestuft
+
+US-Präsident Donald Trump hat am 3. Dezember den Bipartisan American Affordability and Jobs Act unterzeichnet. Das Gesetz nennt Krypto-Mining ausdrücklich neben KI-Training und anderen Data-Center-Aktivitäten als "computational load site". Diese Einrichtungen müssen künftig die vollständigen Kosten ihrer Stromversorgung und der zugehörigen Infrastruktur übernehmen, sodass die Ausgaben nicht auf Haushalte abgewälzt werden.
+
+Neue Regeln für Strom- und Übertragungskosten
+
+Die Federal Energy Regulatory Commission (FERC) hat bis zum 3. März 2027 Zeit, ihre Regeln zur Übertragungspreisgestaltung anzupassen. Berechtigte Großverbraucher zahlen bestehende Übertragungskosten sowie einen angemessenen Anteil an zusätzlichen Kosten, die sie verursachen. Welche Anlagen genau berechtigt sind und wie hoch die Tarife ausfallen, muss FERC noch festlegen.
+
+Schutz für Stromkunden und Ausbau des Stromnetzes
+
+Für Anlagen, die ab dem 3. Dezember angeschlossen werden, dürfen Versorger zusätzliche Einzelhandelskosten nicht auf andere Kunden übertragen. Vor dem Bau unterstützender Infrastruktur müssen sie außerdem finanzielle Sicherheiten erhalten. Das Gesetz schreibt zudem Trumps Ratepayer Protection Pledge fest, wonach Amazon, Google, Meta, Microsoft, OpenAI, Oracle und xAI neue Energie bereitstellen oder einkaufen und Netzausbauten für ihre Data Center finanzieren sollen. Der Kongress verabschiedete die Maßnahme überparteilich: Der Senat stimmte am 19. November mit 62 zu 33 Stimmen zu, das Repräsentantenhaus am 1. Dezember mit 249 zu 176.
+
+Dein Bitcoin-Miner für zu Hause

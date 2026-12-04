@@ -1,7 +1,23 @@
 {
- "updated": 1796327819,
+ "updated": 1796379252,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "trump-unterzeichnet-bipartisan-ame-ce595",
+   "title": "Trump-Gesetz: Bitcoin-Miner und Data Center müssen künftig Netzkosten vollständig tragen",
+   "summary": "Ein neues US-Gesetz verpflichtet Bitcoin-Miner und Data Center, Strom- und Infrastrukturkosten selbst zu tragen und schützt Haushalte vor Umlagen.",
+   "ts": 1796373660,
+   "url": "https://nerdminer.de/blogs/news/trump-unterzeichnet-bipartisan-american-affordability-and-jobs-act-krypto-mining-stromkosten",
+   "author": "Yannic Fraebel"
+  },
+  {
+   "id": "bitcoin-tiefstand-seit-august-2024-fd040",
+   "title": "Strive-Aktie stürzt 20 % ab: Krypto-Aktien unter Druck wegen Quantenangst",
+   "summary": "Bitcoin fällt auf rund 51.300 US-Dollar, während Strive und andere Krypto-Aktien nach Sorgen um Quantencomputer deutlich nachgeben.",
+   "ts": 1796332980,
+   "url": "https://nerdminer.de/blogs/news/bitcoin-tiefstand-seit-august-2024-quantenrisiko",
+   "author": "Micah Zimmerman Deutsche Übersetzung…"
+  },
   {
    "id": "bitcoin-sturz-naehert-zweijahrestief",
    "title": "Bitcoin fällt 6 %: NSA-Warnung vor Quantenrisiken belastet den Krypto-Markt",
@@ -224,22 +240,6 @@
    "summary": "Solo Miner mit ~11.1 TH/s findet Block 977,057 und sichert 3.1287 BTC via CKPool. Seltene Solo-Wins, 2% Fee, schwierige Mining-Bedingungen.",
    "ts": 1795466050,
    "url": "https://nerdminer.de/blogs/news/alleinminer-11-1-ths-bitcoin-block-977057-3-1287btc",
-   "author": "Micah Zimmerman Deutsche Übersetzung…"
-  },
-  {
-   "id": "american-bitcoin-150-millionen-fal-94c77",
-   "title": "American Bitcoin (ABTC) sichert $150M Bitcoin-Backed Credit Line von FalconX",
-   "summary": "ABTC sichert $150M Bitcoin-Backed Credit Line von FalconX – non-dilutive Liquidität mit 143% Collateral; Nachschuss- und Liquidationsrisiko.",
-   "ts": 1795454520,
-   "url": "https://nerdminer.de/blogs/news/american-bitcoin-150-millionen-falconx-bitcoin-kreditlinie",
-   "author": "Micah Zimmerman Deutsche Übersetzung…"
-  },
-  {
-   "id": "bitcoin-anstieg-64000-nvidia-huang-1ef66",
-   "title": "Bitcoin knackt $64k – Nvidia setzt CEO Jensen Huang wieder ein",
-   "summary": "Bitcoin steigt über $64k nach Rückkehr von Nvidia-CEO Jensen Huang; Coins, Miner und ETFs reagieren, Markt bleibt volatil.",
-   "ts": 1795454520,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-anstieg-64000-nvidia-huang-kehrt-zurueck",
    "author": "Micah Zimmerman Deutsche Übersetzung…"
   }
  ]

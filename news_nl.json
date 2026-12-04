@@ -1,86 +1,86 @@
 {
- "updated": 1796327819,
+ "updated": 1796379252,
  "mode": "stichworte",
  "lang": "nl",
  "items": [
   {
-   "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
-   "summary": "A cryptic tweet from Elon Musk followed warnings from the U.S. government and tech giants about cryptography. Here's what is known about the potential threat to Bitcoin and its security.",
-   "source": "Decrypt",
-   "ts": 1796326682,
-   "url": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
+   "title": "Elon Musk: Bitcoin Is 'Extremely Good Engineered Scarcity'",
+   "summary": "Elon Musk told Tesla shareholders yesterday that \"bitcoin's long-term future is good,\" calling it \"extremely good engineered scarcity\" hours after BTC crashed to a two-year low below $50,900. 'An Excellent Design,' Musk Praises Bitcoin The comments came during Tesla's 2026 annual shareholder meeting in Austin, Texas, as the…",
+   "source": "Bitcoin.com News",
+   "ts": 1796378116,
+   "url": "https://news.bitcoin.com/featured/elon-musk-bitcoin-long-term-future-good-engineered-scarcity-tesla/",
    "ad": false
   },
   {
-   "title": "Hedgeye CIO John McNamara: Bitcoin Market Bracing for Quantum Impact",
-   "summary": "Bitcoin Magazine Hedgeye CIO John McNamara: Bitcoin Market Bracing for Quantum Impact Bitcoin fell more than 10% overnight to its lowest level since August 2024. This post Hedgeye CIO John McNamara: Bitcoin Market Bracing for Quantum Impact first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "title": "Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin",
+   "summary": "Three Netherlands Bitcoin friendly spots I sought out in Amsterdam, from a cookie bar to a back clinic. This post Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin first appeared on Bitcoin Magazine and is written by Vagabond .",
    "source": "Bitcoin Magazine",
-   "ts": 1796324413,
-   "url": "https://bitcoinmagazine.com/videos/hedgeye-cio-john-mcnamara-bitcoin-market-bracing-for-quantum-impact",
+   "ts": 1796372400,
+   "url": "https://bitcoinmagazine.com/news/netherlands-bitcoin",
    "ad": false
   },
   {
-   "title": "Coinbase CEO Declares 'Code Red' as Bitcoin Industry Battles Quantum Fears",
-   "summary": "Coinbase declares Code Red as Bitgo CEO Mike Belshe and Mara Holdings address Bitcoin's cryptographic security and mounting quantum fears.",
+   "title": "Bitcoin Price Crash Triggers $2.81B Wipeout, a Top-10 Liquidation Day",
+   "summary": "More than $2.81 billion in leveraged crypto bets were wiped out in 24 hours as the bitcoin price crashed to $50,855, one of the 10 largest liquidation events in crypto history. One of the 10 Worst Days on Record The selloff that started with a U.S. government encryption warning turned into a full-blown leverage purge […]",
    "source": "Bitcoin.com News",
-   "ts": 1796323207,
-   "url": "https://news.bitcoin.com/featured/coinbase-ceo-declares-code-red-bitcoin-industry-battles-quantum-fears/",
+   "ts": 1796371198,
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-crash-2-81b-liquidations-top-10-event/",
    "ad": false
   },
   {
-   "title": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
-   "summary": "Early Bitcoin mining rewards worth $47 million moved Thursday, but Galaxy Research identified a common link among the wallets that has nothing to do with advances in AI.",
-   "source": "Decrypt",
-   "ts": 1796321094,
-   "url": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin's Ancient Whale Strikes Again as Another 450 BTC From 2009 Awakens",
-   "summary": "Another 450 bitcoin from 2009 wallets awakens after nearly 17 years, bringing the historic 24-hour tally to 900 BTC.",
-   "source": "Bitcoin.com News",
-   "ts": 1796320607,
-   "url": "https://news.bitcoin.com/crypto-news/bitcoin-ancient-whale-strikes-again-another-450-btc-2009-awakens/",
-   "ad": false
-  },
-  {
-   "title": "'No need to panic': CZ, Saylor and crypto leaders push back against post-quantum fears as…",
-   "summary": "Bitcoin fell 15% after an NSA post-quantum cryptography warning. Saylor, CZ, the Winklevoss twins say it's a call to prepare, not a breach.",
-   "source": "The Block",
-   "ts": 1796320590,
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
-   "summary": "Cryptographers and industry leaders emphasized that blockchain assets face no immediate threat, viewing Thursday's selloff as an overreaction.",
-   "source": "CoinDesk",
-   "ts": 1796317418,
-   "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
-   "summary": "Selling pressure on Bitcoin eased after Thursday's Wall Street open, allowing BTC/USD to return to $55,000 following a drop to 28-month lows.",
+   "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+   "summary": "Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares.",
    "source": "Cointelegraph",
-   "ts": 1796316883,
-   "url": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=",
+   "ts": 1796370752,
+   "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=",
    "ad": false
   },
   {
-   "title": "Cloudflare Speeds Up Quantum Deadline as Saylor Says Bitcoin Can Upgrade",
-   "summary": "Cloudflare pulled its post-quantum deadline forward two years as Michael Saylor said no practical attack on bitcoin's cryptography has been shown, while bitcoin's own fix remains in draft. This post Cloudflare Speeds Up Quantum Deadline as Saylor Says Bitcoin Can Upgrade first appeared on Bitcoin Magazine and is written by…",
+   "title": "Bitcoin vs Nvidia: Can BTC Win Back Investors in 2027?",
+   "summary": "Bitcoin has absorbed more of Nvidia's weakness than its strength. A closer look at earnings, market demand and relative returns reveals what BTC needs to outperform in 2027.",
+   "source": "Bitcoinist",
+   "ts": 1796364547,
+   "url": "https://bitcoinist.com/bitcoin-vs-nvidia-2027/",
+   "ad": false
+  },
+  {
+   "title": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
+   "summary": "In today's newsletter, JPMorgan sees bitcoin short covering after 'extreme' bearish positioning; crypto leaders address post-quantum fears; and more.",
+   "source": "The Block",
+   "ts": 1796364000,
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Whale Moves $25.5 Million to Binance With $14M in Paper Losses",
+   "summary": "A Bitcoin whale returned roughly 500 BTC to Binance after its reported position fell in value. Bitcoinist examines the wallet history, the potential sale loss and what the deposit can tell us about selling pressure.",
+   "source": "Bitcoinist",
+   "ts": 1796357984,
+   "url": "https://bitcoinist.com/bitcoin-whale-binance-loss/",
+   "ad": false
+  },
+  {
+   "title": "Coinbase's Quantum 'Code Red': Can It Protect 12% of Bitcoin's Supply?",
+   "summary": "Coinbase is accelerating its quantum security plans, but protecting the roughly 12% of Bitcoin it holds depends partly on upgrades beyond its control.",
+   "source": "Bitcoinist",
+   "ts": 1796355021,
+   "url": "https://bitcoinist.com/coinbase-quantum-code-red/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals",
+   "summary": "Nine Bitcoin developers, including Pieter Wuille and Matt Corallo, said post-quantum signatures are now their top priority and plan to draft proposals by the end of January 2027. This post Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals first appeared on Bitcoin Magazine and is written by…",
    "source": "Bitcoin Magazine",
-   "ts": 1796316649,
-   "url": "https://bitcoinmagazine.com/news/cloudflare-quantum-deadline-bitcoin",
+   "ts": 1796351991,
+   "url": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
    "ad": false
   },
   {
-   "title": "Strategy Shares Revisit Early 2024 Lows as Saylor Addresses Bitcoin Quantum Risks",
-   "summary": "Strategy shares hit their lowest levels since 2024 as quantum fears and MSCI's removal compound nearly $18 billion in bitcoin paper losses.",
+   "title": "Traditional Banking Faces Greater Quantum Risk Than Bitcoin: Tim Draper",
+   "summary": "Tim Draper argues that quantum technology will be used to protect bitcoin before it threatens the leading cryptocurrency by market cap, and that the traditional banking system faces greater encryption risks than the crypto economy. Backlash Over 'Vagueposting' and Market Volatility Venture capitalist Tim Draper has weighed in…",
    "source": "Bitcoin.com News",
-   "ts": 1796316295,
-   "url": "https://news.bitcoin.com/finance/strategy-shares-revisit-early-2024-lows-saylor-bitcoin-quantum-risks/",
+   "ts": 1796347802,
+   "url": "https://news.bitcoin.com/featured/tim-draper-traditional-banking-faces-greater-quantum-risk-bitcoin/",
    "ad": false
   }
  ]

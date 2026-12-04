@@ -1,22 +1,46 @@
 {
- "updated": 1796327819,
+ "updated": 1796379252,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Wettlauf gegen die Zeit? Bitcoin-Entwickler verkünden Fahrplan für Quanten-Offensive!",
+   "summary": "Bitcoin-Entwickler machen Quantensicherheit zur obersten Priorität. Bereits bis Ende Januar 2027 sollen konkrete Verbesserungsvorschläge vorliegen.",
+   "source": "Blocktrainer",
+   "ts": 1796378252,
+   "url": "https://www.blocktrainer.de/blog/wettlauf-gegen-die-zeit-bitcoin-entwickler-verkuenden-fahrplan-fuer-quanten-offensive",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin-Kurs unter 52.000 Dollar: Elon Musk zeigt sich gelassen",
+   "summary": "Bitcoin fällt nach der gestrigen KI-Warnung erstmals seit März 2023 auf den Realized Price. Wie Elon Musk und Binance-Gründer CZ die Gefahr einordnen. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796365870,
+   "url": "https://www.btc-echo.de/news/bitcoin-kurs-unter-52-000-dollar-elon-musk-zeigt-sich-gelassen-242014/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin-Kredit: Wie nah ist Trump Media an der Liquidation?",
+   "summary": "Trump Media hat für einen 200-Millionen-Kredit Bitcoin an Blockchain.com übertragen. Wie nah die Liquidationsschwelle nach dem aktuellen Ausverkauf wirklich ist. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796355000,
+   "url": "https://www.btc-echo.de/news/bitcoin-kredit-wie-nah-ist-trump-media-an-der-liquidation-242006/",
+   "ad": false
+  },
+  {
+   "title": "Abschaffung der Bitcoin-Haltefrist verschoben? Was sich für Anleger ab Januar dennoch ändert",
+   "summary": "Der Kabinettstermin zur Bitcoin-Haltefrist wackelt. Für Anleger klingt das nach einem Etappensieg. Ein Detail könnte Käufer ab Januar aber teuer zu stehen kommen. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796353200,
+   "url": "https://www.btc-echo.de/news/abschaffung-der-bitcoin-haltefrist-verschoben-was-sich-fuer-anleger-ab-januar-dennoch-aendert-241884/",
+   "ad": false
+  },
   {
    "title": "Bitcoin-Kryptografie in Gefahr? Experte: \"Bedroht ist eher der Kurs\"",
    "summary": "Könnte künstliche Intelligenz Bitcoins Kryptografie schon vor dem Durchbruch von Quantencomputern knacken? BTC-ECHO hat exklusiv mit Experten über die möglichen Risiken und den Handlungsbedarf gesprochen. Source: BTC-ECHO BTC-ECHO",
    "source": "BTC-ECHO",
    "ts": 1796320800,
    "url": "https://www.btc-echo.de/news/bitcoin-kryptografie-in-gefahr-experte-bedroht-ist-eher-der-kurs-241978/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin fällt unter 53.000 US-Dollar: Strategy und Coinbase geben nach",
-   "summary": "Bitcoin rutscht nach der NSA-Warnung zu KI und Kryptografie unter den realisierten Preis. Warum ein Analyst die Reaktion für überzogen hält. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796316390,
-   "url": "https://www.btc-echo.de/news/bitcoin-faellt-unter-53-000-us-dollar-strategy-und-coinbase-geben-nach-241996/",
    "ad": false
   },
   {
@@ -57,30 +81,6 @@
    "source": "Blocktrainer",
    "ts": 1796211789,
    "url": "https://www.blocktrainer.de/blog/bitcoin-etf-abfluesse-verlieren-institutionelle-investoren-wirklich-das-interesse",
-   "ad": false
-  },
-  {
-   "title": "Anspruch auf 39.069 verwaiste Wallets: Darf man verlorene Bitcoin für sich beanspruchen?",
-   "summary": "Ein anonymer Kläger beruft sich auf das Fundrecht und fordert Coins, die als verloren gelten. Darunter auch Bestände von Satoshi Nakamoto. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796205600,
-   "url": "https://www.btc-echo.de/news/kann-jeder-bitcoin-fuer-sich-beanspruchen-241830/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Miner wird zum KI-Riesen: Warum Anleger die Hut-8-Aktie jetzt feiern",
-   "summary": "Der KI-Boom beschert Hut 8 den nächsten Milliardenauftrag. Auch das von Eric Trump mitgegründete Mining-Unternehmen American Bitcoin könnte von der Neuausrichtung profitieren. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796205600,
-   "url": "https://www.btc-echo.de/news/bitcoin-miner-wird-zum-ki-riesen-warum-anleger-die-hut-8-aktie-jetzt-feiern-241877/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin in Gefahr? Was der Quantenalgorithmus von Claude für Anleger bedeutet",
-   "summary": "Die Sorge vor leistungsfähigen Quantencomputern beschäftigt Bitcoin-Entwickler schon seit Jahren. Neue Forschungsergebnisse des KI-Unternehmens Anthropic liefern nun weiteren Diskussionsstoff. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796198400,
-   "url": "https://www.btc-echo.de/news/bitcoin-in-gefahr-was-der-quantenalgorithmus-von-claude-fuer-anleger-bedeutet-241871/",
    "ad": false
   }
  ]
