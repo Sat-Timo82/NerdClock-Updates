@@ -1,0 +1,13 @@
+Bitcoin fällt auf niedrigsten Stand seit 2024
+
+Bitcoin fiel am Freitag auf 50.018 US-Dollar, nachdem ein starker Sell-off am Vortag den Kurs auf den niedrigsten Stand seit August 2024 gedrückt hatte. Laut Glassnode realisierten Anleger Rekordverluste von 4 Milliarden US-Dollar und übertrafen damit den bisherigen Höchstwert von 3,2 Milliarden US-Dollar aus dem Juni 2022. Die meisten Verluste entfielen auf Coins, die innerhalb der vergangenen zwei Jahre gekauft wurden, während die Liquidationen am Kryptomarkt mehr als 2,7 Milliarden US-Dollar erreichten.
+
+Marktdaten zeigen wachsenden Verkaufsdruck
+
+Bitcoin erreichte erstmals seit März 2023 seinen Realized Price. Gleichzeitig fiel die MVRV-Ratio auf den niedrigsten Stand seit Januar 2023. Der Kursrückgang folgte unter anderem auf Warnungen, wonach Fortschritte bei künstlicher Intelligenz langfristig bestehende kryptografische Systeme gefährden könnten. US-Behörden betonten jedoch, dass derzeit keine unmittelbare und weit verbreitete Gefahr bestehe und aktuelle Forschung die RSA-2048-Verschlüsselung nicht gebrochen habe.
+
+Bitcoin Core arbeitet an Quantum-Resistenz
+
+Neun Bitcoin-Core-Entwickler, darunter Pieter Wuille, Matt Corallo und Murch, erklärten die Post-Quantum-Sicherheit zur Priorität. Bis Ende Januar 2027 wollen sie einen quantenresistenten Signaturstandard, dessen Integration in Bitcoin Script sowie einen neuen Output-Typ vorschlagen. Die Entwickler betonen, dass eine Einführung eine öffentliche Prüfung und die Zustimmung der User erfordern würde. Nach der Ankündigung erholte sich Bitcoin kurzzeitig um rund 2.000 US-Dollar, lag aber weiterhin mehr als 60 Prozent unter dem Oktober-Hoch 2025 von über 126.000 US-Dollar.
+
+Dein Bitcoin-Miner für zu Hause

@@ -1,8 +1,56 @@
 {
- "updated": 1796379252,
+ "updated": 1796412330,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Bitcoin ETFs verlieren 715 Millionen US-Dollar an einem einzigen Tag",
+   "summary": "Der November war bereits der schwächste Monat in der Geschichte der US Bitcoin ETFs. Im Dezember geht es weiter, allerdings trifft es längst nicht alle Produkte gleichermaßen. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796409000,
+   "url": "https://www.btc-echo.de/news/bitcoin-etfs-verlieren-715-millionen-us-dollar-an-einem-einzigen-tag-242087/",
+   "ad": false
+  },
+  {
+   "title": "Bedrohung durch Quantencomputer: So wollen die Entwickler Bitcoin retten",
+   "summary": "Bitcoin bekommt bald neue Adressen gegen künftige Quantenangriffe. Wer seine Coins selbst verwahrt, muss dann aktiv werden. Alle Hintergründe erklärt. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796400000,
+   "url": "https://www.btc-echo.de/news/bedrohung-durch-quantencomputer-so-wollen-die-entwickler-bitcoin-retten-242037/",
+   "ad": false
+  },
+  {
+   "title": "Zcash trotzt dem Bitcoin-Crash: Diese Marken entscheiden jetzt beim ZEC-Kurs",
+   "summary": "Der Krypto-Markt leidet unter der Angst vor Quantencomputern, doch Zcash gehört zu den wenigen Gewinnern. Hinter dem Sprung steht ein Vorschlag der Entwickler, der im Netzwerk noch gar nicht angekommen ist. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796399180,
+   "url": "https://www.btc-echo.de/news/zcash-trotzt-dem-bitcoin-crash-diese-marken-entscheiden-jetzt-beim-zec-kurs-242028/",
+   "ad": false
+  },
+  {
+   "title": "Wette über 250 Millionen US-Dollar auf Bitcoins Verschlüsselung",
+   "summary": "Nach der Warnung der NSA und dem Kursrutsch am Krypto-Markt meldet sich ein anonymer Nutzer zu Wort und legt eine gewaltige Summe auf den Tisch. Seine Aufgabe hat allerdings einen Haken. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796396455,
+   "url": "https://www.btc-echo.de/news/wette-ueber-250-millionen-us-dollar-auf-bitcoins-verschluesselung-242038/",
+   "ad": false
+  },
+  {
+   "title": "Metaplanet stellt Bitcoin-Verkäufe in Aussicht und kassiert Akkumulationsziele",
+   "summary": "Metaplanet erwägt den Verkauf von 15 % seiner Bitcoin-Bestände, kassiert seine zeitlichen Akkumulationsziele und stellt die Offenlegung seiner Wallet-Adressen ein.",
+   "source": "Blocktrainer",
+   "ts": 1796388913,
+   "url": "https://www.blocktrainer.de/blog/metaplanet-stellt-bitcoin-verkaeufe-in-aussicht-und-kassiert-akkumulationsziele",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin-Miner im Visier: Trump feiert \"Millionen hochwertiger Jobs\"",
+   "summary": "Trump hat die Genehmigungsreform BAAJA unterzeichnet. Darum sollen Bitcoin-Miner und Rechenzentren künftig selbst für den Netzausbau zahlen. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796385240,
+   "url": "https://www.btc-echo.de/news/bitcoin-miner-im-visier-trump-feiert-millionen-hochwertiger-jobs-242022/",
+   "ad": false
+  },
   {
    "title": "Wettlauf gegen die Zeit? Bitcoin-Entwickler verkünden Fahrplan für Quanten-Offensive!",
    "summary": "Bitcoin-Entwickler machen Quantensicherheit zur obersten Priorität. Bereits bis Ende Januar 2027 sollen konkrete Verbesserungsvorschläge vorliegen.",
@@ -33,54 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1796353200,
    "url": "https://www.btc-echo.de/news/abschaffung-der-bitcoin-haltefrist-verschoben-was-sich-fuer-anleger-ab-januar-dennoch-aendert-241884/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Kryptografie in Gefahr? Experte: \"Bedroht ist eher der Kurs\"",
-   "summary": "Könnte künstliche Intelligenz Bitcoins Kryptografie schon vor dem Durchbruch von Quantencomputern knacken? BTC-ECHO hat exklusiv mit Experten über die möglichen Risiken und den Handlungsbedarf gesprochen. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796320800,
-   "url": "https://www.btc-echo.de/news/bitcoin-kryptografie-in-gefahr-experte-bedroht-ist-eher-der-kurs-241978/",
-   "ad": false
-  },
-  {
-   "title": "Angst vor KI-Durchbruch erschüttert den Krypto-Markt: Bitcoin fällt auf ein neues…",
-   "summary": "Bitcoin ist heute unter 51.000 US-Dollar gefallen. Sorgen vor einem KI-Durchbruch hinsichtlich Kryptografie erschüttern den ohnehin fragilen Markt.",
-   "source": "Blocktrainer",
-   "ts": 1796314867,
-   "url": "https://www.blocktrainer.de/blog/bitcoin-neues-tief",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Zug verpasst? Warum Anleger laut einem Experten noch nicht zu spät sind",
-   "summary": "Viele halten Bitcoin inzwischen für zu etabliert für die ganz großen Gewinne. Der Preis allein sagt aber wenig darüber aus, wie viel Spielraum noch bleibt. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796292000,
-   "url": "https://www.btc-echo.de/news/ist-der-beste-bitcoin-kaufzeitpunkt-schon-vorbei-241901/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Kurs bricht weiter ein: NSA und Tech-Giganten warnen vor KI-Durchbruch!",
-   "summary": "NSA und acht Tech-Giganten warnen vor neuen KI-Erkenntnissen zur Kryptografie. Der Bitcoin-Kurs bricht weiter ein. Doch wie groß ist die Gefahr wirklich?",
-   "source": "Blocktrainer",
-   "ts": 1796291730,
-   "url": "https://www.blocktrainer.de/blog/nsa-und-tech-giganten-warnen-vor-ki-durchbruch-bitcoin-stuerzt-weiter-ab",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin bei der Sberbank: Russlands größte Bank eröffnet den Krypto-Handel",
-   "summary": "Die Sberbank holt Bitcoin, Ethereum und USDT in ihre Banking-App. Für Russlands Privatanleger ist das der bislang einfachste Weg zu Krypto – doch die Sache hat einen Haken. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796227200,
-   "url": "https://www.btc-echo.de/news/bitcoin-bei-der-sberbank-krypto-start-in-russland-241888/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-ETF-Abflüsse: Verlieren institutionelle Investoren wirklich das Interesse?",
-   "summary": "Kehren institutionelle Anleger Bitcoin den Rücken? Eine Glassnode-Analyse liefert eine andere Erklärung für die hohen ETF-Abflüsse.",
-   "source": "Blocktrainer",
-   "ts": 1796211789,
-   "url": "https://www.blocktrainer.de/blog/bitcoin-etf-abfluesse-verlieren-institutionelle-investoren-wirklich-das-interesse",
    "ad": false
   }
  ]

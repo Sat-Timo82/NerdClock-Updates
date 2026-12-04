@@ -1,7 +1,23 @@
 {
- "updated": 1796379252,
+ "updated": 1796412330,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "bitcoin-abverkauf-rekordverluste",
+   "title": "Bitcoin testet 50.000 US-Dollar: Core-Entwickler planen Quantum-Schutz bis Januar 2027",
+   "summary": "Bitcoin fällt auf 50.018 US-Dollar, während Entwickler bis Januar 2027 einen quantensicheren Signaturstandard vorschlagen wollen.",
+   "ts": 1796397789,
+   "url": "https://nerdminer.de/blogs/news/bitcoin-abverkauf-rekordverluste",
+   "author": "Yannic Fraebel"
+  },
+  {
+   "id": "metaplanet-erlaubt-stufenweisen-ve-8c6b7",
+   "title": "Metaplanet erwägt Verkauf von 15 % seiner Bitcoin und streicht 100.000-BTC-Ziel",
+   "summary": "Metaplanet könnte bis zu 15 % seiner Bitcoin verkaufen und verabschiedet sich vom Ziel von 100.000 BTC bis Ende 2026.",
+   "ts": 1796385779,
+   "url": "https://nerdminer.de/blogs/news/metaplanet-erlaubt-stufenweisen-verkauf-von-15-prozent-bitcoin-bestand",
+   "author": "Yannic Fraebel"
+  },
   {
    "id": "trump-unterzeichnet-bipartisan-ame-ce595",
    "title": "Trump-Gesetz: Bitcoin-Miner und Data Center müssen künftig Netzkosten vollständig tragen",
@@ -224,22 +240,6 @@
    "summary": "Bitcoin fällt nahe $61.000 nach Huangs Rückkehr; heftige Liquidationen, Nvidia-Rally, Spot-Bitcoin-ETF-Abflüsse und Fed-Signale im Fokus.",
    "ts": 1795477802,
    "url": "https://nerdminer.de/blogs/news/bitcoin-kursspurts-nvidia-ceo-rueckkehr-liquidationen-762m",
-   "author": "Micah Zimmerman Deutsche Übersetzung…"
-  },
-  {
-   "id": "bitcoin-langfristige-anlage-utxo-asmus",
-   "title": "Loren Asmus (UTXO): Bitcoin jetzt attraktiver Entry Point für Langfristanleger",
-   "summary": "Loren Asmus (UTXO) sieht das Bitcoin-Protokoll intakt und aktuelle Kurse als attraktiven Entry Point für langfristige Anleger.",
-   "ts": 1795477802,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-langfristige-anlage-utxo-asmus",
-   "author": "Patrick Green Deutsche Übersetzung…"
-  },
-  {
-   "id": "alleinminer-11-1-ths-bitcoin-block-736d7",
-   "title": "Bitcoin Solo Miner erzielt 3,13 BTC Block Reward mit nur 11.1 TH/s – CKPool",
-   "summary": "Solo Miner mit ~11.1 TH/s findet Block 977,057 und sichert 3.1287 BTC via CKPool. Seltene Solo-Wins, 2% Fee, schwierige Mining-Bedingungen.",
-   "ts": 1795466050,
-   "url": "https://nerdminer.de/blogs/news/alleinminer-11-1-ths-bitcoin-block-977057-3-1287btc",
    "author": "Micah Zimmerman Deutsche Übersetzung…"
   }
  ]

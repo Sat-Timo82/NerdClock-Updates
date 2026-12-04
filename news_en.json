@@ -1,86 +1,86 @@
 {
- "updated": 1796379252,
+ "updated": 1796412330,
  "mode": "stichworte",
  "lang": "en",
  "items": [
   {
-   "title": "Elon Musk: Bitcoin Is 'Extremely Good Engineered Scarcity'",
-   "summary": "Elon Musk told Tesla shareholders yesterday that \"bitcoin's long-term future is good,\" calling it \"extremely good engineered scarcity\" hours after BTC crashed to a two-year low below $50,900. 'An Excellent Design,' Musk Praises Bitcoin The comments came during Tesla's 2026 annual shareholder meeting in Austin, Texas, as the…",
-   "source": "Bitcoin.com News",
-   "ts": 1796378116,
-   "url": "https://news.bitcoin.com/featured/elon-musk-bitcoin-long-term-future-good-engineered-scarcity-tesla/",
-   "ad": false
-  },
-  {
-   "title": "Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin",
-   "summary": "Three Netherlands Bitcoin friendly spots I sought out in Amsterdam, from a cookie bar to a back clinic. This post Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin first appeared on Bitcoin Magazine and is written by Vagabond .",
-   "source": "Bitcoin Magazine",
-   "ts": 1796372400,
-   "url": "https://bitcoinmagazine.com/news/netherlands-bitcoin",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Price Crash Triggers $2.81B Wipeout, a Top-10 Liquidation Day",
-   "summary": "More than $2.81 billion in leveraged crypto bets were wiped out in 24 hours as the bitcoin price crashed to $50,855, one of the 10 largest liquidation events in crypto history. One of the 10 Worst Days on Record The selloff that started with a U.S. government encryption warning turned into a full-blown leverage purge […]",
-   "source": "Bitcoin.com News",
-   "ts": 1796371198,
-   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-crash-2-81b-liquidations-top-10-event/",
-   "ad": false
-  },
-  {
-   "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
-   "summary": "Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares.",
-   "source": "Cointelegraph",
-   "ts": 1796370752,
-   "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin vs Nvidia: Can BTC Win Back Investors in 2027?",
-   "summary": "Bitcoin has absorbed more of Nvidia's weakness than its strength. A closer look at earnings, market demand and relative returns reveals what BTC needs to outperform in 2027.",
-   "source": "Bitcoinist",
-   "ts": 1796364547,
-   "url": "https://bitcoinist.com/bitcoin-vs-nvidia-2027/",
-   "ad": false
-  },
-  {
-   "title": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
-   "summary": "In today's newsletter, JPMorgan sees bitcoin short covering after 'extreme' bearish positioning; crypto leaders address post-quantum fears; and more.",
+   "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1…",
+   "summary": "Bitcoin fell below $49,000 for the first time since February 2024, hitting $48,900 as quantum fears, $970 million in liquidations.",
    "source": "The Block",
-   "ts": 1796364000,
-   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758",
+   "ts": 1796411759,
+   "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
    "ad": false
   },
   {
-   "title": "Bitcoin Whale Moves $25.5 Million to Binance With $14M in Paper Losses",
-   "summary": "A Bitcoin whale returned roughly 500 BTC to Binance after its reported position fell in value. Bitcoinist examines the wallet history, the potential sale loss and what the deposit can tell us about selling pressure.",
-   "source": "Bitcoinist",
-   "ts": 1796357984,
-   "url": "https://bitcoinist.com/bitcoin-whale-binance-loss/",
+   "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+   "summary": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.",
+   "source": "Decrypt",
+   "ts": 1796409899,
+   "url": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
    "ad": false
   },
   {
-   "title": "Coinbase's Quantum 'Code Red': Can It Protect 12% of Bitcoin's Supply?",
-   "summary": "Coinbase is accelerating its quantum security plans, but protecting the roughly 12% of Bitcoin it holds depends partly on upgrades beyond its control.",
-   "source": "Bitcoinist",
-   "ts": 1796355021,
-   "url": "https://bitcoinist.com/coinbase-quantum-code-red/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals",
-   "summary": "Nine Bitcoin developers, including Pieter Wuille and Matt Corallo, said post-quantum signatures are now their top priority and plan to draft proposals by the end of January 2027. This post Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals first appeared on Bitcoin Magazine and is written by…",
-   "source": "Bitcoin Magazine",
-   "ts": 1796351991,
-   "url": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
-   "ad": false
-  },
-  {
-   "title": "Traditional Banking Faces Greater Quantum Risk Than Bitcoin: Tim Draper",
-   "summary": "Tim Draper argues that quantum technology will be used to protect bitcoin before it threatens the leading cryptocurrency by market cap, and that the traditional banking system faces greater encryption risks than the crypto economy. Backlash Over 'Vagueposting' and Market Volatility Venture capitalist Tim Draper has weighed in…",
+   "title": "Hoskinson Doubles Down, Says Devs Can't Stop Theft of Satoshi's Bitcoin",
+   "summary": "Cardano founder Charles Hoskinson doubled down on his stance regarding the eventual theft of Satoshi Nakamoto's bitcoin, even as a group of bitcoin developers announced that they were making post-quantum signatures their top priority. Charles Hoskinson: Post-Quantum Cryptography Cannot Secure Satoshi's Coins The issue of…",
    "source": "Bitcoin.com News",
-   "ts": 1796347802,
-   "url": "https://news.bitcoin.com/featured/tim-draper-traditional-banking-faces-greater-quantum-risk-bitcoin/",
+   "ts": 1796409491,
+   "url": "https://news.bitcoin.com/security/hoskinson-doubles-down-devs-cant-stop-theft-satoshi-bitcoin/",
+   "ad": false
+  },
+  {
+   "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+   "summary": "Standard Chartered has halved its bitcoin price forecasts for 2027 through 2030, citing advances in AI and quantum computing.",
+   "source": "The Block",
+   "ts": 1796408531,
+   "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+   "ad": false
+  },
+  {
+   "title": "Cryptographer Adam Back Speaks on Bitcoin's Post-Quantum Plan",
+   "summary": "Bitcoin Magazine Cryptographer Adam Back Speaks on Bitcoin's Post-Quantum Plan Bitcoin isn't behind on quantum, says Adam Back: \"So it means that Bitcoin is actually kind of at the forefront. This post Cryptographer Adam Back Speaks on Bitcoin's Post-Quantum Plan first appeared on Bitcoin Magazine and is written by Patrick…",
+   "source": "Bitcoin Magazine",
+   "ts": 1796408528,
+   "url": "https://bitcoinmagazine.com/videos/cryptographer-adam-back-speaks-on-bitcoins-post-quantum-plan",
+   "ad": false
+  },
+  {
+   "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+   "summary": "Tesla CEO Elon Musk defended Bitcoin's long-term prospects after warnings about AI's ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two years.",
+   "source": "Decrypt",
+   "ts": 1796408147,
+   "url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Price Tests $50K as Analysts Say Markets Are Misreading Quantum Threats",
+   "summary": "Bitcoin dropped to a more than two-year low near $50,000 early Friday as fears over the network's security continue to fuel uncertainty. The coin sits just above a $1 trillion market cap. Crypto Liquidations Cool From Thursday's Peak Bitcoin sank further on Friday to hit a more than two-year low price as concerns over quantum…",
+   "source": "Bitcoin.com News",
+   "ts": 1796405845,
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-tests-50k-analysts-warn-markets-misreading-quantum-threats/",
+   "ad": false
+  },
+  {
+   "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
+   "summary": "The billionaire investor says crypto never delivered the apps he expected, but he's keeping a smaller stake in case he's wrong.",
+   "source": "Decrypt",
+   "ts": 1796405763,
+   "url": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
+   "ad": false
+  },
+  {
+   "title": "Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi",
+   "summary": "Gridless, Btrust, the 256 Foundation and Block's Proto team are launching an open-source bitcoin mining lab in Nairobi, with benches, grants for engineers and test sites at rural Gridless mines. This post Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi first appeared on Bitcoin Magazine and is…",
+   "source": "Bitcoin Magazine",
+   "ts": 1796405400,
+   "url": "https://bitcoinmagazine.com/news/open-source-bitcoin-mining-lab-nairobi",
+   "ad": false
+  },
+  {
+   "title": "Strategy (MSTR), Strive (ASST) Slide Again As Bitcoin Flirts with Below $50,000",
+   "summary": "Crypto stocks fell for a second day as Strategy hit a fresh low, Strive extended its plunge and an AI selloff dragged down bitcoin miners. This post Strategy (MSTR), Strive (ASST) Slide Again As Bitcoin Flirts with Below $50,000 first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+   "source": "Bitcoin Magazine",
+   "ts": 1796404716,
+   "url": "https://bitcoinmagazine.com/markets/crypto-stocks-strategy-strive-slide",
    "ad": false
   }
  ]
