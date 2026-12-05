@@ -1,8 +1,72 @@
 {
- "updated": 1796466932,
+ "updated": 1796497038,
  "mode": "stichworte",
  "lang": "en",
  "items": [
+  {
+   "title": "OpenAI Denies Martin Shkreli Claim of Bitcoin-Breaking Math",
+   "summary": "Shkreli, known as Pharma Bro, openly claimed that OpenAI had disclosed P=BGP to the intelligence community and that the algorithm behind this result would improve in the short term. Nonetheless, OpenAI's scientist Dan Roberts denied these allegations shortly after. Martin Shkreli Cryptographic breakthrough Claims…",
+   "source": "Bitcoin.com News",
+   "ts": 1796491833,
+   "url": "https://news.bitcoin.com/security/openai-denies-martin-shkreli-claim-of-bitcoin-breaking-math/",
+   "ad": false
+  },
+  {
+   "title": "Strategy Is Sitting on $26.8B Bitcoin Loss as MSTR Sinks Below $65",
+   "summary": "Michael Saylor's Strategy is now down about $26.8 billion on its 852,500 BTC, while its stock closed at $64.40, its lowest finish in 34 months. The Biggest Paper Loss in Corporate Bitcoin The largest corporate bitcoin holder in the world seems to be taking the biggest hit amid this ongoing financial bloodbath. To this point, […]",
+   "source": "Bitcoin.com News",
+   "ts": 1796488259,
+   "url": "https://news.bitcoin.com/featured/saylor-strategy-26-8b-bitcoin-loss-mstr-below-70/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin's False Satoshi Movement Scare Unravels as Arkham Debunks Hack Claims",
+   "summary": "A 50 bitcoin (BTC) transfer from a December 2009 block reward ignited speculation on Saturday that Satoshi Nakamoto had broken nearly 17 years of silence. Blockchain intelligence firm Arkham subsequently dismissed reports of a security breach, while independent researchers challenged the wallet's attribution. Ancient Bitcoin…",
+   "source": "Bitcoin.com News",
+   "ts": 1796486416,
+   "url": "https://news.bitcoin.com/featured/bitcoins-false-satoshi-movement-scare-unravels-as-arkham-debunks-hack-claims/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Whale Who Bought Near $15K Dumps 502 BTC at the Crash Low",
+   "summary": "A bitcoin holder who bought 502 BTC near the 2022 bottom watched a $55 million gain shrink, then sent the entire stack to Binance on Friday as BTC fell near $40,000. Bought the Bottom, Sold the Next One Onchain analysts reported that the holder bought 502 BTC ($7.74M) at a cost of $15,404 over 3 […]",
+   "source": "Bitcoin.com News",
+   "ts": 1796483737,
+   "url": "https://news.bitcoin.com/crypto-news/bitcoin-whale-bought-15k-dumps-502-btc-binance-crash/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Price Nears $40K as Crypto Liquidations Swell to $4.34 Billion",
+   "summary": "Bitcoin's punishing sell-off intensified Saturday, Dec. 5, 2026, as the leading cryptocurrency sank to an intraday low of $40,782 per unit on Bitstamp. Across the broader crypto derivatives market, $4.34 billion in leveraged positions were liquidated within 24 hours, leaving nearly 600,000 traders caught in the wreckage…",
+   "source": "Bitcoin.com News",
+   "ts": 1796479521,
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/",
+   "ad": false
+  },
+  {
+   "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+   "summary": "Developers are fast-tracking post-quantum upgrades after this week's warnings–but some smaller networks already offer protection.",
+   "source": "Decrypt",
+   "ts": 1796479264,
+   "url": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+   "ad": false
+  },
+  {
+   "title": "Ancient Bitcoin Whale Moves 9,000 BTC Worth $385M as Awakening Expands",
+   "summary": "Bitcoin's extraordinary wave of ancient coin movements expanded Saturday, Dec. 5, with 180 block rewards from 2009 and 2010 now accounting for 9,000 BTC worth $385.2 million. Among them, 62 addresses have historical ties to the famous 2020 message rejecting Craig Wright's Satoshi Nakamoto claims. Editor's note: This analysis…",
+   "source": "Bitcoin.com News",
+   "ts": 1796477148,
+   "url": "https://news.bitcoin.com/crypto-news/ancient-bitcoin-whale-moves-9000-btc-worth-385m-as-awakening-expands/",
+   "ad": false
+  },
+  {
+   "title": "Peter Schiff Eyes $19K Bitcoin as Polymarket Favors a $40K Dip",
+   "summary": "Peter Schiff says bitcoin could fall to about $19,000 if this bear market matches its past ones, as prediction markets now price a dip to $40,000 as more likely than not. Schiff's Math Says $19,000 or Lower Gold advocate and longtime bitcoin critic Peter Schiff used Friday's crash to put numbers on a bear case, […]",
+   "source": "Bitcoin.com News",
+   "ts": 1796472052,
+   "url": "https://news.bitcoin.com/price-predictions/peter-schiff-19k-bitcoin-polymarket-40k-dip-odds/",
+   "ad": false
+  },
   {
    "title": "Bitcoin Price At $44.5K Breaks 16-Year Floor; Fear Index Hits Record 2",
    "summary": "Bitcoin closed below its CVDD bottom model for the first time on record on Friday, while its Fear and Greed Index fell to an all-time low of 2. A Floor That Held Through FTX and COVID Just Broke Bitcoin has had worse prices than $45,000, but it has never been this far under its own […]",
@@ -17,70 +81,6 @@
    "source": "The Block",
    "ts": 1796445060,
    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
-   "ad": false
-  },
-  {
-   "title": "What if Satoshi Nakamoto Moves His Bitcoin? 8 AI Models Predict the Fallout",
-   "summary": "This week, bitcoin's price buckled, retreating massively in U.S. dollar value over the timeframe. Amid the punishing market action, dozens of block rewards from 2009 emerged from dormancy for the first time since their original issuance to legacy addresses. Although none of these early mining proceeds belonged to Satoshi…",
-   "source": "Bitcoin.com News",
-   "ts": 1796441454,
-   "url": "https://news.bitcoin.com/featured/what-if-satoshi-nakamoto-moves-his-bitcoin-8-ai-models-predict-the-fallout/",
-   "ad": false
-  },
-  {
-   "title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder",
-   "summary": "Twenty One Capital bought 100.98 bitcoin for $5 million on Friday, its second buy in two days, lifting its stack to about 44,035 BTC and past Metaplanet. This post Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
-   "source": "Bitcoin Magazine",
-   "ts": 1796437800,
-   "url": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-second-bitcoin",
-   "ad": false
-  },
-  {
-   "title": "Adam Back Says Bitcoin's Quantum Response Is 'Under Control' After Selloff",
-   "summary": "Blockstream CEO Adam Back told Bitcoin Magazine TV the rumors behind bitcoin's quantum selloff are overblown and that a post-quantum plan is on track for January. This post Adam Back Says Bitcoin's Quantum Response Is 'Under Control' After Selloff first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
-   "source": "Bitcoin Magazine",
-   "ts": 1796436000,
-   "url": "https://bitcoinmagazine.com/news/adam-back-bitcoin-quantum-under-control",
-   "ad": false
-  },
-  {
-   "title": "Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call",
-   "summary": "Trump Media sent $25 million to Blockchain.com to meet a margin call on its $200 million bitcoin-backed loan, days after borrowing against its BTC. This post Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
-   "source": "Bitcoin Magazine",
-   "ts": 1796435400,
-   "url": "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour",
-   "summary": "The bitcoin price plunged about 13% in roughly 35 minutes on Friday evening, briefly falling toward $42,000 as a liquidation cascade hit a market already reeling from quantum fears. This post Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
-   "source": "Bitcoin Magazine",
-   "ts": 1796434191,
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000",
-   "ad": false
-  },
-  {
-   "title": "Metaplanet Sets 15% Bitcoin Sale Guideline, Drops 100K BTC Target",
-   "summary": "Metaplanet has authorized potential bitcoin sales using a roughly 15% guideline and withdrawn its year-end accumulation target. Separate reporting changes will recalculate shareholders' bitcoin exposure following its Superplanet investment. Buybacks Gain a New Funding Source Metaplanet's next effort to increase bitcoin per…",
-   "source": "Bitcoin.com News",
-   "ts": 1796432115,
-   "url": "https://news.bitcoin.com/finance/metaplanet-sets-15-bitcoin-sale-guideline-drops-100k-btc-target/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets",
-   "summary": "Bitcoin's punishing December sell-off intensified Friday evening, Dec. 4, as the leading digital asset plunged to an intraday low of $41,666. The dramatic downturn triggered a multibillion-dollar liquidation cascade, with nearly half a million derivatives traders caught in the market's accelerating descent. Bitcoin's December…",
-   "source": "Bitcoin.com News",
-   "ts": 1796428474,
-   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-sinks-to-41666-as-3-62b-in-liquidations-shake-markets/",
-   "ad": false
-  },
-  {
-   "title": "Euro Users See Smaller Bitcoin Losses Than Americans, Thanks to USD",
-   "summary": "The strength of a local currency continues to make bitcoin price swings feel different across countries. Euro users saw smaller losses as bitcoin kept falling to new lows, while South Koreans took an even bigger hit than Americans. Bitcoin.com News examined CoinGecko data for several currencies and found that bitcoin's price…",
-   "source": "Bitcoin.com News",
-   "ts": 1796426713,
-   "url": "https://news.bitcoin.com/opinion-and-analysis/euro-users-smaller-bitcoin-losses-americans-thanks-usd/",
    "ad": false
   }
  ]
