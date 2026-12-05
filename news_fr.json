@@ -1,86 +1,86 @@
 {
- "updated": 1796412330,
+ "updated": 1796436218,
  "mode": "stichworte",
  "lang": "fr",
  "items": [
   {
-   "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1…",
-   "summary": "Bitcoin fell below $49,000 for the first time since February 2024, hitting $48,900 as quantum fears, $970 million in liquidations.",
-   "source": "The Block",
-   "ts": 1796411759,
-   "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
+   "title": "Adam Back Says Bitcoin's Quantum Response Is 'Under Control' After Selloff",
+   "summary": "Blockstream CEO Adam Back told Bitcoin Magazine TV the rumors behind bitcoin's quantum selloff are overblown and that a post-quantum plan is on track for January. This post Adam Back Says Bitcoin's Quantum Response Is 'Under Control' After Selloff first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+   "source": "Bitcoin Magazine",
+   "ts": 1796436000,
+   "url": "https://bitcoinmagazine.com/news/adam-back-bitcoin-quantum-under-control",
    "ad": false
   },
   {
-   "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
-   "summary": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.",
-   "source": "Decrypt",
-   "ts": 1796409899,
-   "url": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
+   "title": "Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call",
+   "summary": "Trump Media sent $25 million to Blockchain.com to meet a margin call on its $200 million bitcoin-backed loan, days after borrowing against its BTC. This post Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+   "source": "Bitcoin Magazine",
+   "ts": 1796435400,
+   "url": "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan",
    "ad": false
   },
   {
-   "title": "Hoskinson Doubles Down, Says Devs Can't Stop Theft of Satoshi's Bitcoin",
-   "summary": "Cardano founder Charles Hoskinson doubled down on his stance regarding the eventual theft of Satoshi Nakamoto's bitcoin, even as a group of bitcoin developers announced that they were making post-quantum signatures their top priority. Charles Hoskinson: Post-Quantum Cryptography Cannot Secure Satoshi's Coins The issue of…",
+   "title": "Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour",
+   "summary": "The bitcoin price plunged about 13% in roughly 35 minutes on Friday evening, briefly falling toward $42,000 as a liquidation cascade hit a market already reeling from quantum fears. This post Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+   "source": "Bitcoin Magazine",
+   "ts": 1796434191,
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000",
+   "ad": false
+  },
+  {
+   "title": "Metaplanet Sets 15% Bitcoin Sale Guideline, Drops 100K BTC Target",
+   "summary": "Metaplanet has authorized potential bitcoin sales using a roughly 15% guideline and withdrawn its year-end accumulation target. Separate reporting changes will recalculate shareholders' bitcoin exposure following its Superplanet investment. Buybacks Gain a New Funding Source Metaplanet's next effort to increase bitcoin per…",
    "source": "Bitcoin.com News",
-   "ts": 1796409491,
-   "url": "https://news.bitcoin.com/security/hoskinson-doubles-down-devs-cant-stop-theft-satoshi-bitcoin/",
+   "ts": 1796432115,
+   "url": "https://news.bitcoin.com/finance/metaplanet-sets-15-bitcoin-sale-guideline-drops-100k-btc-target/",
    "ad": false
   },
   {
-   "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
-   "summary": "Standard Chartered has halved its bitcoin price forecasts for 2027 through 2030, citing advances in AI and quantum computing.",
-   "source": "The Block",
-   "ts": 1796408531,
-   "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
-   "ad": false
-  },
-  {
-   "title": "Cryptographer Adam Back Speaks on Bitcoin's Post-Quantum Plan",
-   "summary": "Bitcoin Magazine Cryptographer Adam Back Speaks on Bitcoin's Post-Quantum Plan Bitcoin isn't behind on quantum, says Adam Back: \"So it means that Bitcoin is actually kind of at the forefront. This post Cryptographer Adam Back Speaks on Bitcoin's Post-Quantum Plan first appeared on Bitcoin Magazine and is written by Patrick…",
-   "source": "Bitcoin Magazine",
-   "ts": 1796408528,
-   "url": "https://bitcoinmagazine.com/videos/cryptographer-adam-back-speaks-on-bitcoins-post-quantum-plan",
-   "ad": false
-  },
-  {
-   "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-   "summary": "Tesla CEO Elon Musk defended Bitcoin's long-term prospects after warnings about AI's ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two years.",
-   "source": "Decrypt",
-   "ts": 1796408147,
-   "url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Price Tests $50K as Analysts Say Markets Are Misreading Quantum Threats",
-   "summary": "Bitcoin dropped to a more than two-year low near $50,000 early Friday as fears over the network's security continue to fuel uncertainty. The coin sits just above a $1 trillion market cap. Crypto Liquidations Cool From Thursday's Peak Bitcoin sank further on Friday to hit a more than two-year low price as concerns over quantum…",
+   "title": "Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets",
+   "summary": "Bitcoin's punishing December sell-off intensified Friday evening, Dec. 4, as the leading digital asset plunged to an intraday low of $41,666. The dramatic downturn triggered a multibillion-dollar liquidation cascade, with nearly half a million derivatives traders caught in the market's accelerating descent. Bitcoin's December…",
    "source": "Bitcoin.com News",
-   "ts": 1796405845,
-   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-tests-50k-analysts-warn-markets-misreading-quantum-threats/",
+   "ts": 1796428474,
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-sinks-to-41666-as-3-62b-in-liquidations-shake-markets/",
    "ad": false
   },
   {
-   "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
-   "summary": "The billionaire investor says crypto never delivered the apps he expected, but he's keeping a smaller stake in case he's wrong.",
+   "title": "Euro Users See Smaller Bitcoin Losses Than Americans, Thanks to USD",
+   "summary": "The strength of a local currency continues to make bitcoin price swings feel different across countries. Euro users saw smaller losses as bitcoin kept falling to new lows, while South Koreans took an even bigger hit than Americans. Bitcoin.com News examined CoinGecko data for several currencies and found that bitcoin's price…",
+   "source": "Bitcoin.com News",
+   "ts": 1796426713,
+   "url": "https://news.bitcoin.com/opinion-and-analysis/euro-users-smaller-bitcoin-losses-americans-thanks-usd/",
+   "ad": false
+  },
+  {
+   "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to…",
+   "summary": "Twenty One has acquired 521.14 BTC across four purchases since mid-November.",
+   "source": "The Block",
+   "ts": 1796424641,
+   "url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+   "ad": false
+  },
+  {
+   "title": "Strategy's MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+   "summary": "Strategy shares (MSTR) closed at $64.40 on Friday, down nearly 20% this week, as bitcoin fell below $49,000.",
+   "source": "The Block",
+   "ts": 1796422411,
+   "url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+   "ad": false
+  },
+  {
+   "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+   "summary": "The Bitcoin index specified in Trump Media's loan agreement fell below an independently estimated liquidation range.",
    "source": "Decrypt",
-   "ts": 1796405763,
-   "url": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
+   "ts": 1796421962,
+   "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
    "ad": false
   },
   {
-   "title": "Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi",
-   "summary": "Gridless, Btrust, the 256 Foundation and Block's Proto team are launching an open-source bitcoin mining lab in Nairobi, with benches, grants for engineers and test sites at rural Gridless mines. This post Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi first appeared on Bitcoin Magazine and is…",
+   "title": "UTXO Management Just Locked Bitcoin in a Post-Quantum Vault",
+   "summary": "Bitcoin Magazine UTXO Management Just Locked Bitcoin in a Post-Quantum Vault UTXO Management locked Bitcoin in a post-quantum vault on mainnet and got it back out. This post UTXO Management Just Locked Bitcoin in a Post-Quantum Vault first appeared on Bitcoin Magazine and is written by Patrick Green .",
    "source": "Bitcoin Magazine",
-   "ts": 1796405400,
-   "url": "https://bitcoinmagazine.com/news/open-source-bitcoin-mining-lab-nairobi",
-   "ad": false
-  },
-  {
-   "title": "Strategy (MSTR), Strive (ASST) Slide Again As Bitcoin Flirts with Below $50,000",
-   "summary": "Crypto stocks fell for a second day as Strategy hit a fresh low, Strive extended its plunge and an AI selloff dragged down bitcoin miners. This post Strategy (MSTR), Strive (ASST) Slide Again As Bitcoin Flirts with Below $50,000 first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
-   "source": "Bitcoin Magazine",
-   "ts": 1796404716,
-   "url": "https://bitcoinmagazine.com/markets/crypto-stocks-strategy-strive-slide",
+   "ts": 1796421606,
+   "url": "https://bitcoinmagazine.com/videos/utxo-management-just-locked-bitcoin-in-a-post-quantum-vault",
    "ad": false
   }
  ]

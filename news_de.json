@@ -1,8 +1,16 @@
 {
- "updated": 1796412330,
+ "updated": 1796436218,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Niedrigstes Niveau seit Februar 2024: Bitcoin fällt unter 48.000 US-Dollar",
+   "summary": "Bitcoin ist heute unter 48.000 US-Dollar und damit auf das tiefste Niveau seit Februar 2024 gefallen. Nicht nur die Sorge rund um die Kryptografie belastet den Kurs.",
+   "source": "Blocktrainer",
+   "ts": 1796418553,
+   "url": "https://www.blocktrainer.de/blog/niedrigstes-niveau-seit-februar-2024-bitcoin-faellt-unter-48000-us-dollar",
+   "ad": false
+  },
   {
    "title": "Bitcoin ETFs verlieren 715 Millionen US-Dollar an einem einzigen Tag",
    "summary": "Der November war bereits der schwächste Monat in der Geschichte der US Bitcoin ETFs. Im Dezember geht es weiter, allerdings trifft es längst nicht alle Produkte gleichermaßen. Source: BTC-ECHO BTC-ECHO",
@@ -73,14 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1796355000,
    "url": "https://www.btc-echo.de/news/bitcoin-kredit-wie-nah-ist-trump-media-an-der-liquidation-242006/",
-   "ad": false
-  },
-  {
-   "title": "Abschaffung der Bitcoin-Haltefrist verschoben? Was sich für Anleger ab Januar dennoch ändert",
-   "summary": "Der Kabinettstermin zur Bitcoin-Haltefrist wackelt. Für Anleger klingt das nach einem Etappensieg. Ein Detail könnte Käufer ab Januar aber teuer zu stehen kommen. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796353200,
-   "url": "https://www.btc-echo.de/news/abschaffung-der-bitcoin-haltefrist-verschoben-was-sich-fuer-anleger-ab-januar-dennoch-aendert-241884/",
    "ad": false
   }
  ]
