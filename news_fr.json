@@ -1,8 +1,40 @@
 {
- "updated": 1796436218,
+ "updated": 1796466932,
  "mode": "stichworte",
  "lang": "fr",
  "items": [
+  {
+   "title": "Bitcoin Price At $44.5K Breaks 16-Year Floor; Fear Index Hits Record 2",
+   "summary": "Bitcoin closed below its CVDD bottom model for the first time on record on Friday, while its Fear and Greed Index fell to an all-time low of 2. A Floor That Held Through FTX and COVID Just Broke Bitcoin has had worse prices than $45,000, but it has never been this far under its own […]",
+   "source": "Bitcoin.com News",
+   "ts": 1796457620,
+   "url": "https://news.bitcoin.com/crypto-news/bitcoin-price-cvdd-record-fear-greed-index-2-rsi/",
+   "ad": false
+  },
+  {
+   "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and…",
+   "summary": "In today's newsletter, Standard Chartered cuts bitcoin price targets through 2030; Metaplanet could sell bitcoin worth over $320 million; and more.",
+   "source": "The Block",
+   "ts": 1796445060,
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
+   "ad": false
+  },
+  {
+   "title": "What if Satoshi Nakamoto Moves His Bitcoin? 8 AI Models Predict the Fallout",
+   "summary": "This week, bitcoin's price buckled, retreating massively in U.S. dollar value over the timeframe. Amid the punishing market action, dozens of block rewards from 2009 emerged from dormancy for the first time since their original issuance to legacy addresses. Although none of these early mining proceeds belonged to Satoshi…",
+   "source": "Bitcoin.com News",
+   "ts": 1796441454,
+   "url": "https://news.bitcoin.com/featured/what-if-satoshi-nakamoto-moves-his-bitcoin-8-ai-models-predict-the-fallout/",
+   "ad": false
+  },
+  {
+   "title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder",
+   "summary": "Twenty One Capital bought 100.98 bitcoin for $5 million on Friday, its second buy in two days, lifting its stack to about 44,035 BTC and past Metaplanet. This post Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+   "source": "Bitcoin Magazine",
+   "ts": 1796437800,
+   "url": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-second-bitcoin",
+   "ad": false
+  },
   {
    "title": "Adam Back Says Bitcoin's Quantum Response Is 'Under Control' After Selloff",
    "summary": "Blockstream CEO Adam Back told Bitcoin Magazine TV the rumors behind bitcoin's quantum selloff are overblown and that a post-quantum plan is on track for January. This post Adam Back Says Bitcoin's Quantum Response Is 'Under Control' After Selloff first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
@@ -49,38 +81,6 @@
    "source": "Bitcoin.com News",
    "ts": 1796426713,
    "url": "https://news.bitcoin.com/opinion-and-analysis/euro-users-smaller-bitcoin-losses-americans-thanks-usd/",
-   "ad": false
-  },
-  {
-   "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to…",
-   "summary": "Twenty One has acquired 521.14 BTC across four purchases since mid-November.",
-   "source": "The Block",
-   "ts": 1796424641,
-   "url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
-   "ad": false
-  },
-  {
-   "title": "Strategy's MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
-   "summary": "Strategy shares (MSTR) closed at $64.40 on Friday, down nearly 20% this week, as bitcoin fell below $49,000.",
-   "source": "The Block",
-   "ts": 1796422411,
-   "url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
-   "ad": false
-  },
-  {
-   "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
-   "summary": "The Bitcoin index specified in Trump Media's loan agreement fell below an independently estimated liquidation range.",
-   "source": "Decrypt",
-   "ts": 1796421962,
-   "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
-   "ad": false
-  },
-  {
-   "title": "UTXO Management Just Locked Bitcoin in a Post-Quantum Vault",
-   "summary": "Bitcoin Magazine UTXO Management Just Locked Bitcoin in a Post-Quantum Vault UTXO Management locked Bitcoin in a post-quantum vault on mainnet and got it back out. This post UTXO Management Just Locked Bitcoin in a Post-Quantum Vault first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "source": "Bitcoin Magazine",
-   "ts": 1796421606,
-   "url": "https://bitcoinmagazine.com/videos/utxo-management-just-locked-bitcoin-in-a-post-quantum-vault",
    "ad": false
   }
  ]

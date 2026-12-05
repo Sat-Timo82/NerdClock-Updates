@@ -1,8 +1,24 @@
 {
- "updated": 1796436218,
+ "updated": 1796466932,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Gerd Kommer: \"Bei Bitcoin müssen wir von einer Sicherheitstragödie sprechen\"",
+   "summary": "Gerd Kommer hält eigene Bitcoin-Wallets für riskanter als ETPs. Im Interview erklärt er, warum \"Not your keys\" für ihn Marketing ist. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796464800,
+   "url": "https://www.btc-echo.de/news/gerd-kommer-im-interview-241987/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin stürzt ab: Warum der Krypto-Markt so massiv einbricht",
+   "summary": "Der Krypto-Markt gerät heftig unter die Räder. Bitcoin ist auf den niedrigsten Stand seit über zwei Jahren gefallen – und noch scheint der Abverkauf nicht vorbei. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796463029,
+   "url": "https://www.btc-echo.de/news/bitcoin-stuerzt-ab-warum-der-krypto-markt-so-massiv-einbricht-242103/",
+   "ad": false
+  },
   {
    "title": "Niedrigstes Niveau seit Februar 2024: Bitcoin fällt unter 48.000 US-Dollar",
    "summary": "Bitcoin ist heute unter 48.000 US-Dollar und damit auf das tiefste Niveau seit Februar 2024 gefallen. Nicht nur die Sorge rund um die Kryptografie belastet den Kurs.",
@@ -65,22 +81,6 @@
    "source": "Blocktrainer",
    "ts": 1796378252,
    "url": "https://www.blocktrainer.de/blog/wettlauf-gegen-die-zeit-bitcoin-entwickler-verkuenden-fahrplan-fuer-quanten-offensive",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Kurs unter 52.000 Dollar: Elon Musk zeigt sich gelassen",
-   "summary": "Bitcoin fällt nach der gestrigen KI-Warnung erstmals seit März 2023 auf den Realized Price. Wie Elon Musk und Binance-Gründer CZ die Gefahr einordnen. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796365870,
-   "url": "https://www.btc-echo.de/news/bitcoin-kurs-unter-52-000-dollar-elon-musk-zeigt-sich-gelassen-242014/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Kredit: Wie nah ist Trump Media an der Liquidation?",
-   "summary": "Trump Media hat für einen 200-Millionen-Kredit Bitcoin an Blockchain.com übertragen. Wie nah die Liquidationsschwelle nach dem aktuellen Ausverkauf wirklich ist. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796355000,
-   "url": "https://www.btc-echo.de/news/bitcoin-kredit-wie-nah-ist-trump-media-an-der-liquidation-242006/",
    "ad": false
   }
  ]
