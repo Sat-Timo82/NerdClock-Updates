@@ -1,6 +1,6 @@
 {
   "name": "NerdClock Mini",
-  "version": "3.1.60",
+  "version": "3.1.61",
   "new_install_prompt_erase": true,
   "builds": [
     {
