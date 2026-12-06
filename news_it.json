@@ -1,8 +1,72 @@
 {
- "updated": 1796546867,
+ "updated": 1796579340,
  "mode": "stichworte",
  "lang": "it",
  "items": [
+  {
+   "title": "Bitcoin's Mayer Multiple Revisits 2022 Terra-Luna Crisis Levels",
+   "summary": "Bitcoin's Mayer Multiple registered 0.607 on Sunday morning, placing the cryptocurrency deep within historically undervalued territory. The reading mirrors conditions witnessed during the aftermath of the 2022 Terra collapse, with bitcoin's price trading more than 39% below its 200-day moving average. Bitcoin's Mayer Multiple…",
+   "source": "Bitcoin.com News",
+   "ts": 1796576103,
+   "url": "https://news.bitcoin.com/featured/bitcoins-mayer-multiple-revisits-2022-terra-luna-crisis-levels/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000",
+   "summary": "The bitcoin price held above $46,000 Sunday morning, about 13% above Saturday's low near $40,880, after a short squeeze pushed it near $47,250 and quantum panic cooled. This post Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000 first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+   "source": "Bitcoin Magazine",
+   "ts": 1796573383,
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
+   "ad": false
+  },
+  {
+   "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today–With a Laptop",
+   "summary": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade.",
+   "source": "Decrypt",
+   "ts": 1796572863,
+   "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Quantum Defense Takes Shape as Major Miners Confirm Test Transfers",
+   "summary": "Espresso Systems has demonstrated experimental quantum-resistant bitcoin transactions on mainnet without modifying Bitcoin's consensus rules, reporting that a cryptographic puzzle required to authorize one type of protected transaction took just 17 seconds to solve using an ordinary Apple laptop. Espresso Tests…",
+   "source": "Bitcoin.com News",
+   "ts": 1796571013,
+   "url": "https://news.bitcoin.com/technology/bitcoin-quantum-defense-takes-shape-as-major-miners-confirm-test-transfers/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Price Roars Back 14.7% but Bears Refuse to Surrender",
+   "summary": "Bitcoin's price stands at $46,769 on Dec. 6, following a sharp 14.7% recovery from a recent low of $40,782, as renewed buying activity on Sunday offers some respite from an extended period of aggressive selling. Despite the double-digit rebound, bitcoin's broader technical configuration remains decidedly bearish, with deeply…",
+   "source": "Bitcoin.com News",
+   "ts": 1796563819,
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-roars-back-14-7-but-bears-refuse-to-surrender/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin's Liquidation Wave, Coinbase's Code Red, and More – Weekly Recap",
+   "summary": "As AI and quantum fears spread, bitcoin fell to $50,855 and more than $2.81 billion in leveraged crypto bets were wiped out in 24 hours. Strategy shares hit their lowest level since early 2024, while some quantum-resistant tokens posted triple-digit weekly gains. Coinbase CEO Brian Armstrong declared a \"Code Red\" to speed up…",
+   "source": "Bitcoin.com News",
+   "ts": 1796556645,
+   "url": "https://news.bitcoin.com/featured/bitcoins-liquidation-wave-coinbases-code-red-and-more-weekly-recap/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Whale Alert: $152.5 Million Leaves BitGo After 28% Drop",
+   "summary": "Three addresses received 3,500 BTC from BitGo, according to Lookonchain. Their transaction histories offer a closer look at whether the $152.5 million movement represents fresh buying.",
+   "source": "Bitcoinist",
+   "ts": 1796549442,
+   "url": "https://bitcoinist.com/bitcoin-whale-bitgo-152-million/",
+   "ad": false
+  },
+  {
+   "title": "John Deaton Says Bitcoin ETF Buyers Can Sue Over Crypto FUD",
+   "summary": "John Deaton, former founder of Crypto Law U.S., advised bitcoin exchange-traded fund investors who lost money due to rumors about a possible meeting between security agencies and tech companies when cryptographic vulnerabilities were shared that they might be entitled to damages from companies spreading false statements…",
+   "source": "Bitcoin.com News",
+   "ts": 1796549427,
+   "url": "https://news.bitcoin.com/regulation-and-legal/john-deaton-says-bitcoin-etf-buyers-can-sue-over-crypto-fud/",
+   "ad": false
+  },
   {
    "title": "Miner Weekly: Congress Wants AI Data Centers and Bitcoin Miners to Pay Up",
    "summary": "Congress wants to make it easier to build a power line in America. It also wants to settle an argument that starts long before the first pole goes up. If an AI campus or a bitcoin mine is the reason the line needs building, how much of the bill should land on everyone else? This […]",
@@ -17,70 +81,6 @@
    "source": "Bitcoinist",
    "ts": 1796539175,
    "url": "https://bitcoinist.com/strategy-bitcoin-loss-mstr-stock/",
-   "ad": false
-  },
-  {
-   "title": "'A Storm Is Coming' as Bitcoiners Debate Quantum Migration Costs",
-   "summary": "Bitcoin's prospective migration to quantum-resistant cryptography is igniting a technical debate over block space, transaction fees, and network capacity, with researchers estimating that most of the digital asset's economic value could be secured within days, while a complete migration could take years. Bitcoin Researchers…",
-   "source": "Bitcoin.com News",
-   "ts": 1796535038,
-   "url": "https://news.bitcoin.com/featured/a-storm-is-coming-as-bitcoiners-debate-quantum-migration-costs/",
-   "ad": false
-  },
-  {
-   "title": "River Moves $1.4 Billion in Bitcoin as Whale Transfers Flood Trackers",
-   "summary": "River moved 32,231.62 bitcoin, worth approximately $1.4 billion, into a new custody system Saturday, Dec. 5, completing a yearlong infrastructure project as cryptographic security fears gripped markets. The transfer anchors a broader burst of whale activity with enormous totals. River Moves Its $1.4 Billion Vault as Security…",
-   "source": "Bitcoin.com News",
-   "ts": 1796520630,
-   "url": "https://news.bitcoin.com/featured/river-moves-1-4-billion-in-bitcoin-as-whale-transfers-flood-trackers/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Miners Face Their Bleakest Revenue Era in History",
-   "summary": "With bitcoin's price tumbling more than 42% over the past month, miners are grappling with some of the lowest revenues in the industry's history. An elevated mining difficulty of approximately 145.09 trillion, following a recent 7.6% increase, is further compressing bitcoin earnings per unit of hashrate during the first week…",
-   "source": "Bitcoin.com News",
-   "ts": 1796512509,
-   "url": "https://news.bitcoin.com/mining/bitcoin-miners-face-their-bleakest-revenue-era-in-history/",
-   "ad": false
-  },
-  {
-   "title": "Looksmaxxing Star Clavicular Blasts Bitcoin as Broken Math",
-   "summary": "Clavicular stressed that there will be a mad dash from algo to algo as Bitcoin moves to remain secure, without any assurances that it will. He also labeled it as a \"not serious asset,\" calling on crypto investors to cash out as it still holds some of its value. Clavicular Blasts Bitcoin Midst Crypto Scare: […]",
-   "source": "Bitcoin.com News",
-   "ts": 1796505326,
-   "url": "https://news.bitcoin.com/crypto-news/looksmaxxing-star-clavicular-blasts-bitcoin-as-broken-math/",
-   "ad": false
-  },
-  {
-   "title": "Freeze Satoshi's 1.1 Million BTC? Bitcoin's Most Explosive Debate Intensifies",
-   "summary": "A fierce debate over whether Bitcoin developers should freeze Satoshi Nakamoto's estimated 1.1 million BTC intensified this week as prominent developers, executives, and investors clashed over quantum computing threats, property rights, and the fate of the cryptocurrency's most mysterious fortune. Bitcoiners Clash Over the…",
-   "source": "Bitcoin.com News",
-   "ts": 1796499037,
-   "url": "https://news.bitcoin.com/featured/freeze-satoshis-1-1-million-btc-bitcoins-most-explosive-debate-intensifies/",
-   "ad": false
-  },
-  {
-   "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
-   "summary": "Experts have attributed most of the transfers to a single early miner and not Bitcoin's mysterious creator Satoshi Nakamoto.",
-   "source": "The Block",
-   "ts": 1796498781,
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
-   "ad": false
-  },
-  {
-   "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and…",
-   "summary": "In today's newsletter, Standard Chartered cuts bitcoin price targets through 2030; Metaplanet could sell bitcoin worth over $320 million; and more.",
-   "source": "The Block",
-   "ts": 1796445060,
-   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
-   "ad": false
-  },
-  {
-   "title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder",
-   "summary": "Twenty One Capital bought 100.98 bitcoin for $5 million on Friday, its second buy in two days, lifting its stack to about 44,035 BTC and past Metaplanet. This post Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
-   "source": "Bitcoin Magazine",
-   "ts": 1796437800,
-   "url": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-second-bitcoin",
    "ad": false
   }
  ]

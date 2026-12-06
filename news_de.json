@@ -1,8 +1,32 @@
 {
- "updated": 1796546867,
+ "updated": 1796579340,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Nicht nur \"P = NP\": Diese mathematischen Probleme könnten Bitcoins Kryptografie gefährden",
+   "summary": "Welche weiteren offenen mathematischen Probleme neben \"P = NP\" gibt es eigentlich, deren Lösung für die heutige Kryptografie oder sogar für die als quantenresistent geltenden Verfahren problematisch werden könnte?",
+   "source": "Blocktrainer",
+   "ts": 1796570555,
+   "url": "https://www.blocktrainer.de/blog/diese-mathematischen-probleme-koennten-bitcoin-und-die-moderne-kryptografie-gefaehrden",
+   "ad": false
+  },
+  {
+   "title": "Elon Musk äußert sich zur Sicherheit von Bitcoin",
+   "summary": "Die Angst vor einem KI-Durchbruch hinterließ ein Beben am Krypto-Markt. Ausgerechnet Elon Musk, der diese zuvor selbst angestachelt hatte, gibt nun Entwarnung. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796565600,
+   "url": "https://www.btc-echo.de/news/elon-musk-aeussert-sich-zur-sicherheit-von-bitcoin-242132/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin soll quantensicher werden: Neuer Ansatz \"PSQB\" überzeugt im Praxistest!",
+   "summary": "Bitcoin soll fit für das Quantenzeitalter werden. Neue Forschungsergebnisse zeigen, welche Möglichkeiten bereits heute bestehen.",
+   "source": "Blocktrainer",
+   "ts": 1796556653,
+   "url": "https://www.blocktrainer.de/blog/bitcoin-soll-quantensicher-werden-neuer-ansatz-psqb-ueberzeugt-im-praxistest",
+   "ad": false
+  },
   {
    "title": "Krypto-News: Historischer Bitcoin-Crash – war es das?",
    "summary": "Der Bitcoin-Kurs fällt unter 43.000 US-Dollar, KI- und Quanten-Ängste erschüttern den Markt in seinen Grundfesten und die Haltefrist könnte rückwirkend abgeschafft werden – die Krypto-News der Woche. Source: BTC-ECHO BTC-ECHO",
@@ -57,30 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1796468658,
    "url": "https://www.btc-echo.de/news/bitcoin-absturz-trump-media-muss-25-millionen-dollar-nachschiessen-242110/",
-   "ad": false
-  },
-  {
-   "title": "Gerd Kommer: \"Bei Bitcoin müssen wir von einer Sicherheitstragödie sprechen\"",
-   "summary": "Gerd Kommer hält eigene Bitcoin-Wallets für riskanter als ETPs. Im Interview erklärt er, warum \"Not your keys\" für ihn Marketing ist. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796464800,
-   "url": "https://www.btc-echo.de/news/gerd-kommer-im-interview-241987/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin stürzt ab: Warum der Krypto-Markt so massiv einbricht",
-   "summary": "Der Krypto-Markt gerät heftig unter die Räder. Bitcoin ist auf den niedrigsten Stand seit über zwei Jahren gefallen – und noch scheint der Abverkauf nicht vorbei. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796463029,
-   "url": "https://www.btc-echo.de/news/bitcoin-stuerzt-ab-warum-der-krypto-markt-so-massiv-einbricht-242103/",
-   "ad": false
-  },
-  {
-   "title": "Niedrigstes Niveau seit Februar 2024: Bitcoin fällt unter 48.000 US-Dollar",
-   "summary": "Bitcoin ist heute unter 48.000 US-Dollar und damit auf das tiefste Niveau seit Februar 2024 gefallen. Nicht nur die Sorge rund um die Kryptografie belastet den Kurs.",
-   "source": "Blocktrainer",
-   "ts": 1796418553,
-   "url": "https://www.blocktrainer.de/blog/niedrigstes-niveau-seit-februar-2024-bitcoin-faellt-unter-48000-us-dollar",
    "ad": false
   }
  ]

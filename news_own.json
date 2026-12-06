@@ -1,5 +1,5 @@
 {
- "updated": 1796546867,
+ "updated": 1796579340,
  "source": "Nerdminer.de",
  "items": [
   {
@@ -57,6 +57,22 @@
    "ts": 1796332980,
    "url": "https://nerdminer.de/blogs/news/bitcoin-tiefstand-seit-august-2024-quantenrisiko",
    "author": "Micah Zimmerman Deutsche Übersetzung…"
+  },
+  {
+   "id": "alte-mining-belohnungen-bewegen-80-b2482",
+   "title": "Uralte Bitcoin-Wallets bewegen 800 BTC – steckt Quantenangst dahinter?",
+   "summary": "16 seit 2009 ruhende Bitcoin-Adressen verschieben 800 BTC. Was über die Wallets, Quantenrisiken und den Kursrückgang bekannt ist.",
+   "ts": 1796320981,
+   "url": "https://nerdminer.de/blogs/news/alte-mining-belohnungen-bewegen-800-bitcoin",
+   "author": "Micah Zimmerman Deutsche Übersetzung…"
+  },
+  {
+   "id": "stacks-anleihe-4-sammelt-1045-btc--d07cd",
+   "title": "Stacks Bond 4 mit 1.045 BTC gefüllt – 21Shares und Bullish sind wieder dabei",
+   "summary": "Stacks Bond 4 erreicht 1.045 BTC. Erfahre mehr über Bitcoin-Rendite, die bisherigen Onchain-Auszahlungen und den Einstieg von 21Shares und Bullish.",
+   "ts": 1796320981,
+   "url": "https://nerdminer.de/blogs/news/stacks-anleihe-4-sammelt-1045-btc-ein-staking-summe-2780",
+   "author": "Bitcoin Magazine Deutsche Übersetzung…"
   },
   {
    "id": "bitcoin-sturz-naehert-zweijahrestief",
@@ -224,22 +240,6 @@
    "summary": "Bitcoin verliert über 4 Prozent. Geplante US-Zölle, ETF-Abflüsse und Zinssorgen erhöhen den Druck auf Krypto- und Aktienmärkte.",
    "ts": 1795623191,
    "url": "https://nerdminer.de/blogs/news/bitcoin-faellt-us-zollvorschlaege",
-   "author": "Yannic Fraebel"
-  },
-  {
-   "id": "stacks-anleihe4-3-prozent-rendite--db665",
-   "title": "Stacks startet Bond 4: 1.050 BTC StakingKapazität & 3% ZielYield",
-   "summary": "Stacks startet Bond 4 mit 1.050 BTC StakingKapazität und 3% ZielYield in BTC. Institutionelles Staking via BitGo, STXPairing und Proof of Transfer.",
-   "ts": 1795547886,
-   "url": "https://nerdminer.de/blogs/news/stacks-anleihe4-3-prozent-rendite-1050-btc",
-   "author": "Bitcoin Magazine Deutsche Übersetzung…"
-  },
-  {
-   "id": "bitcoin-ueberverkauft-ki-risiken-l-63a84",
-   "title": "Bitcoin laut Grayscale überverkauft – KI-Risiken belasten den Ausblick",
-   "summary": "Grayscale sieht Bitcoin nach dem Ausverkauf als überverkauft. Solide Blockchain-Fundamentaldaten stehen wachsenden KI-Risiken gegenüber.",
-   "ts": 1795540443,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-ueberverkauft-ki-risiken-laengster-flachster-baerenmarkt",
    "author": "Yannic Fraebel"
   }
  ]

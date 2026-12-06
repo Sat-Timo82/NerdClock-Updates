@@ -1,0 +1,13 @@
+800 BTC aus frühen Mining-Jahren bewegt
+
+16 Bitcoin-Adressen, die seit Ende 2009 oder Anfang 2010 inaktiv waren, haben insgesamt 800 BTC verschoben – zum damaligen Zeitpunkt rund 41,7 Millionen US-Dollar wert. Jede Adresse enthielt eine unberührte Mining-Belohnung von 50 BTC. Die Coins gingen an neuere SegWit-Adressen, bei denen der Public Key erst beim Ausgeben der Mittel sichtbar wird.
+
+Unbekannte Wallet-Inhaber und Spekulationen
+
+Wer hinter den Transfers steckt, ist nicht bekannt. Forschende gehen davon aus, dass die Coins nicht von Satoshi Nakamoto stammen; öffentliche Belege für einen Diebstahl gibt es ebenfalls nicht. Die Bewegungen fielen mit wachsender Sorge über KI-Fortschritte und künftige Quantencomputer zusammen. US-Behörden sehen jedoch keine unmittelbare, weitreichende Bedrohung: Einen Quantencomputer, der Bitcoins Kryptografie brechen kann, gibt es derzeit nicht.
+
+Bitcoin-Kurs unter Druck
+
+Der Bitcoin-Kurs fiel auf etwa 52.100 US-Dollar und damit auf den niedrigsten Stand seit August 2024. Am selben Morgen bewegte auch eine weitere Wallet Mittel: Sie hielt 799 BTC und war seit 2016 inaktiv gewesen.
+
+Dein Bitcoin-Miner für zu Hause
