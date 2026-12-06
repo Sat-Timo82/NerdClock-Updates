@@ -1,8 +1,40 @@
 {
- "updated": 1796518544,
+ "updated": 1796546867,
  "mode": "stichworte",
  "lang": "fr",
  "items": [
+  {
+   "title": "Miner Weekly: Congress Wants AI Data Centers and Bitcoin Miners to Pay Up",
+   "summary": "Congress wants to make it easier to build a power line in America. It also wants to settle an argument that starts long before the first pole goes up. If an AI campus or a bitcoin mine is the reason the line needs building, how much of the bill should land on everyone else? This […]",
+   "source": "Bitcoin.com News",
+   "ts": 1796545802,
+   "url": "https://news.bitcoin.com/mining/miner-weekly-congress-wants-ai-data-centers-and-bitcoin-miners-to-pay-up/",
+   "ad": false
+  },
+  {
+   "title": "Strategy's Bitcoin Loss Hits $27.5 Billion, MSTR Closes Below $65",
+   "summary": "Michael Saylor's Strategy is sitting on roughly $27.5 billion in unrealized Bitcoin losses. Its latest disclosures show how it is managing cash and preferred stock payments.",
+   "source": "Bitcoinist",
+   "ts": 1796539175,
+   "url": "https://bitcoinist.com/strategy-bitcoin-loss-mstr-stock/",
+   "ad": false
+  },
+  {
+   "title": "'A Storm Is Coming' as Bitcoiners Debate Quantum Migration Costs",
+   "summary": "Bitcoin's prospective migration to quantum-resistant cryptography is igniting a technical debate over block space, transaction fees, and network capacity, with researchers estimating that most of the digital asset's economic value could be secured within days, while a complete migration could take years. Bitcoin Researchers…",
+   "source": "Bitcoin.com News",
+   "ts": 1796535038,
+   "url": "https://news.bitcoin.com/featured/a-storm-is-coming-as-bitcoiners-debate-quantum-migration-costs/",
+   "ad": false
+  },
+  {
+   "title": "River Moves $1.4 Billion in Bitcoin as Whale Transfers Flood Trackers",
+   "summary": "River moved 32,231.62 bitcoin, worth approximately $1.4 billion, into a new custody system Saturday, Dec. 5, completing a yearlong infrastructure project as cryptographic security fears gripped markets. The transfer anchors a broader burst of whale activity with enormous totals. River Moves Its $1.4 Billion Vault as Security…",
+   "source": "Bitcoin.com News",
+   "ts": 1796520630,
+   "url": "https://news.bitcoin.com/featured/river-moves-1-4-billion-in-bitcoin-as-whale-transfers-flood-trackers/",
+   "ad": false
+  },
   {
    "title": "Bitcoin Miners Face Their Bleakest Revenue Era in History",
    "summary": "With bitcoin's price tumbling more than 42% over the past month, miners are grappling with some of the lowest revenues in the industry's history. An elevated mining difficulty of approximately 145.09 trillion, following a recent 7.6% increase, is further compressing bitcoin earnings per unit of hashrate during the first week…",
@@ -36,51 +68,19 @@
    "ad": false
   },
   {
-   "title": "OpenAI Denies Martin Shkreli Claim of Bitcoin-Breaking Math",
-   "summary": "Shkreli, known as Pharma Bro, openly claimed that OpenAI had disclosed P=BGP to the intelligence community and that the algorithm behind this result would improve in the short term. Nonetheless, OpenAI's scientist Dan Roberts denied these allegations shortly after. Martin Shkreli Cryptographic breakthrough Claims…",
-   "source": "Bitcoin.com News",
-   "ts": 1796491833,
-   "url": "https://news.bitcoin.com/security/openai-denies-martin-shkreli-claim-of-bitcoin-breaking-math/",
+   "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and…",
+   "summary": "In today's newsletter, Standard Chartered cuts bitcoin price targets through 2030; Metaplanet could sell bitcoin worth over $320 million; and more.",
+   "source": "The Block",
+   "ts": 1796445060,
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
    "ad": false
   },
   {
-   "title": "Strategy Is Sitting on $26.8B Bitcoin Loss as MSTR Sinks Below $65",
-   "summary": "Michael Saylor's Strategy is now down about $26.8 billion on its 852,500 BTC, while its stock closed at $64.40, its lowest finish in 34 months. The Biggest Paper Loss in Corporate Bitcoin The largest corporate bitcoin holder in the world seems to be taking the biggest hit amid this ongoing financial bloodbath. To this point, […]",
-   "source": "Bitcoin.com News",
-   "ts": 1796488259,
-   "url": "https://news.bitcoin.com/featured/saylor-strategy-26-8b-bitcoin-loss-mstr-below-70/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin's False Satoshi Movement Scare Unravels as Arkham Debunks Hack Claims",
-   "summary": "A 50 bitcoin (BTC) transfer from a December 2009 block reward ignited speculation on Saturday that Satoshi Nakamoto had broken nearly 17 years of silence. Blockchain intelligence firm Arkham subsequently dismissed reports of a security breach, while independent researchers challenged the wallet's attribution. Ancient Bitcoin…",
-   "source": "Bitcoin.com News",
-   "ts": 1796486416,
-   "url": "https://news.bitcoin.com/featured/bitcoins-false-satoshi-movement-scare-unravels-as-arkham-debunks-hack-claims/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Whale Who Bought Near $15K Dumps 502 BTC at the Crash Low",
-   "summary": "A bitcoin holder who bought 502 BTC near the 2022 bottom watched a $55 million gain shrink, then sent the entire stack to Binance on Friday as BTC fell near $40,000. Bought the Bottom, Sold the Next One Onchain analysts reported that the holder bought 502 BTC ($7.74M) at a cost of $15,404 over 3 […]",
-   "source": "Bitcoin.com News",
-   "ts": 1796483737,
-   "url": "https://news.bitcoin.com/crypto-news/bitcoin-whale-bought-15k-dumps-502-btc-binance-crash/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Price Nears $40K as Crypto Liquidations Swell to $4.34 Billion",
-   "summary": "Bitcoin's punishing sell-off intensified Saturday, Dec. 5, 2026, as the leading cryptocurrency sank to an intraday low of $40,782 per unit on Bitstamp. Across the broader crypto derivatives market, $4.34 billion in leveraged positions were liquidated within 24 hours, leaving nearly 600,000 traders caught in the wreckage…",
-   "source": "Bitcoin.com News",
-   "ts": 1796479521,
-   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/",
-   "ad": false
-  },
-  {
-   "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
-   "summary": "Developers are fast-tracking post-quantum upgrades after this week's warnings–but some smaller networks already offer protection.",
-   "source": "Decrypt",
-   "ts": 1796479264,
-   "url": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+   "title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder",
+   "summary": "Twenty One Capital bought 100.98 bitcoin for $5 million on Friday, its second buy in two days, lifting its stack to about 44,035 BTC and past Metaplanet. This post Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+   "source": "Bitcoin Magazine",
+   "ts": 1796437800,
+   "url": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-second-bitcoin",
    "ad": false
   }
  ]

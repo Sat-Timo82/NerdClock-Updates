@@ -1,8 +1,16 @@
 {
- "updated": 1796518544,
+ "updated": 1796546867,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Krypto-News: Historischer Bitcoin-Crash – war es das?",
+   "summary": "Der Bitcoin-Kurs fällt unter 43.000 US-Dollar, KI- und Quanten-Ängste erschüttern den Markt in seinen Grundfesten und die Haltefrist könnte rückwirkend abgeschafft werden – die Krypto-News der Woche. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796526000,
+   "url": "https://www.btc-echo.de/news/krypto-news-historischer-bitcoin-crash-war-es-das-242104/",
+   "ad": false
+  },
   {
    "title": "OpenAI und Anthropic bestätigen Schwachstellen: Was bedeutet das für Bitcoin?",
    "summary": "OpenAI und Anthropic bestätigen die Entdeckung mathematischer Schwachstellen in der Kryptografie. Was bedeutet das für Bitcoin?",
@@ -73,14 +81,6 @@
    "source": "Blocktrainer",
    "ts": 1796418553,
    "url": "https://www.blocktrainer.de/blog/niedrigstes-niveau-seit-februar-2024-bitcoin-faellt-unter-48000-us-dollar",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin ETFs verlieren 715 Millionen US-Dollar an einem einzigen Tag",
-   "summary": "Der November war bereits der schwächste Monat in der Geschichte der US Bitcoin ETFs. Im Dezember geht es weiter, allerdings trifft es längst nicht alle Produkte gleichermaßen. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796409000,
-   "url": "https://www.btc-echo.de/news/bitcoin-etfs-verlieren-715-millionen-us-dollar-an-einem-einzigen-tag-242087/",
    "ad": false
   }
  ]
