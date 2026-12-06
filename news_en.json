@@ -1,8 +1,40 @@
 {
- "updated": 1796497038,
+ "updated": 1796518544,
  "mode": "stichworte",
  "lang": "en",
  "items": [
+  {
+   "title": "Bitcoin Miners Face Their Bleakest Revenue Era in History",
+   "summary": "With bitcoin's price tumbling more than 42% over the past month, miners are grappling with some of the lowest revenues in the industry's history. An elevated mining difficulty of approximately 145.09 trillion, following a recent 7.6% increase, is further compressing bitcoin earnings per unit of hashrate during the first week…",
+   "source": "Bitcoin.com News",
+   "ts": 1796512509,
+   "url": "https://news.bitcoin.com/mining/bitcoin-miners-face-their-bleakest-revenue-era-in-history/",
+   "ad": false
+  },
+  {
+   "title": "Looksmaxxing Star Clavicular Blasts Bitcoin as Broken Math",
+   "summary": "Clavicular stressed that there will be a mad dash from algo to algo as Bitcoin moves to remain secure, without any assurances that it will. He also labeled it as a \"not serious asset,\" calling on crypto investors to cash out as it still holds some of its value. Clavicular Blasts Bitcoin Midst Crypto Scare: […]",
+   "source": "Bitcoin.com News",
+   "ts": 1796505326,
+   "url": "https://news.bitcoin.com/crypto-news/looksmaxxing-star-clavicular-blasts-bitcoin-as-broken-math/",
+   "ad": false
+  },
+  {
+   "title": "Freeze Satoshi's 1.1 Million BTC? Bitcoin's Most Explosive Debate Intensifies",
+   "summary": "A fierce debate over whether Bitcoin developers should freeze Satoshi Nakamoto's estimated 1.1 million BTC intensified this week as prominent developers, executives, and investors clashed over quantum computing threats, property rights, and the fate of the cryptocurrency's most mysterious fortune. Bitcoiners Clash Over the…",
+   "source": "Bitcoin.com News",
+   "ts": 1796499037,
+   "url": "https://news.bitcoin.com/featured/freeze-satoshis-1-1-million-btc-bitcoins-most-explosive-debate-intensifies/",
+   "ad": false
+  },
+  {
+   "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+   "summary": "Experts have attributed most of the transfers to a single early miner and not Bitcoin's mysterious creator Satoshi Nakamoto.",
+   "source": "The Block",
+   "ts": 1796498781,
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+   "ad": false
+  },
   {
    "title": "OpenAI Denies Martin Shkreli Claim of Bitcoin-Breaking Math",
    "summary": "Shkreli, known as Pharma Bro, openly claimed that OpenAI had disclosed P=BGP to the intelligence community and that the algorithm behind this result would improve in the short term. Nonetheless, OpenAI's scientist Dan Roberts denied these allegations shortly after. Martin Shkreli Cryptographic breakthrough Claims…",
@@ -49,38 +81,6 @@
    "source": "Decrypt",
    "ts": 1796479264,
    "url": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
-   "ad": false
-  },
-  {
-   "title": "Ancient Bitcoin Whale Moves 9,000 BTC Worth $385M as Awakening Expands",
-   "summary": "Bitcoin's extraordinary wave of ancient coin movements expanded Saturday, Dec. 5, with 180 block rewards from 2009 and 2010 now accounting for 9,000 BTC worth $385.2 million. Among them, 62 addresses have historical ties to the famous 2020 message rejecting Craig Wright's Satoshi Nakamoto claims. Editor's note: This analysis…",
-   "source": "Bitcoin.com News",
-   "ts": 1796477148,
-   "url": "https://news.bitcoin.com/crypto-news/ancient-bitcoin-whale-moves-9000-btc-worth-385m-as-awakening-expands/",
-   "ad": false
-  },
-  {
-   "title": "Peter Schiff Eyes $19K Bitcoin as Polymarket Favors a $40K Dip",
-   "summary": "Peter Schiff says bitcoin could fall to about $19,000 if this bear market matches its past ones, as prediction markets now price a dip to $40,000 as more likely than not. Schiff's Math Says $19,000 or Lower Gold advocate and longtime bitcoin critic Peter Schiff used Friday's crash to put numbers on a bear case, […]",
-   "source": "Bitcoin.com News",
-   "ts": 1796472052,
-   "url": "https://news.bitcoin.com/price-predictions/peter-schiff-19k-bitcoin-polymarket-40k-dip-odds/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Price At $44.5K Breaks 16-Year Floor; Fear Index Hits Record 2",
-   "summary": "Bitcoin closed below its CVDD bottom model for the first time on record on Friday, while its Fear and Greed Index fell to an all-time low of 2. A Floor That Held Through FTX and COVID Just Broke Bitcoin has had worse prices than $45,000, but it has never been this far under its own […]",
-   "source": "Bitcoin.com News",
-   "ts": 1796457620,
-   "url": "https://news.bitcoin.com/crypto-news/bitcoin-price-cvdd-record-fear-greed-index-2-rsi/",
-   "ad": false
-  },
-  {
-   "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and…",
-   "summary": "In today's newsletter, Standard Chartered cuts bitcoin price targets through 2030; Metaplanet could sell bitcoin worth over $320 million; and more.",
-   "source": "The Block",
-   "ts": 1796445060,
-   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
    "ad": false
   }
  ]

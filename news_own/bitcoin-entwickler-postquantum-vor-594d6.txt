@@ -1,0 +1,13 @@
+Bitcoin-Entwickler setzen auf Post-Quantum-Sicherheit
+
+Neun Bitcoin-Entwickler, darunter Matt Corallo und Pieter Wuille, wollen bis Ende Januar 2027 Vorschläge für einen besseren Schutz gegen Quantencomputer ausarbeiten. In einer am 3. Dezember veröffentlichten Erklärung bezeichneten sie Post-Quantum-Signaturen als eine der wichtigsten Prioritäten für Bitcoin. Die Initiative baut auf bestehenden Entwürfen und bisherigen Diskussionen über ein Upgrade des Netzwerks auf.
+
+Neue Signaturen und Transaktionsformate geplant
+
+Die Vorschläge sollen ein Post-Quantum-Signatursystem einführen, dieses in Bitcoin Script integrieren und mindestens einen neuen Output-Typ für Transaktionen ergänzen. Einen konkreten Aktivierungstermin oder ein bestimmtes kryptografisches Verfahren legen die Entwickler nicht fest. Alle Änderungen sollen öffentlich geprüft werden, bevor Bitcoin-Nutzer letztlich über eine mögliche Einführung entscheiden.
+
+Keine akute Gefahr, aber steigender Handlungsdruck
+
+Als Anlass nannten die Entwickler jüngste Warnungen der US-Regierung über Fortschritte beim Lösen mathematischer Probleme, die für die Kryptografie relevant sind. Konkrete Angriffe oder geheime Informationen seien ihnen nicht bekannt, zudem gebe es keine unmittelbare Bedrohung für das Bitcoin-Netzwerk. Der Bitcoin-Kurs fiel im Zuge der Warnungen innerhalb von 24 Stunden zeitweise um rund 10 Prozent, erholte sich nach der Ankündigung jedoch um etwa 2.000 US-Dollar und notierte bei rund 53.450 US-Dollar.
+
+Dein Bitcoin-Miner für zu Hause

@@ -1,7 +1,31 @@
 {
- "updated": 1796497038,
+ "updated": 1796518544,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "trump-media-technology-group-ueber-d0901",
+   "title": "Trump Media zahlt 25 Mio. US-Dollar Margin Call, während Bitcoin unter 44.000 Dollar fällt",
+   "summary": "Trump Media begleicht einen Margin Call über 25 Mio. US-Dollar, nachdem Bitcoin unter 44.000 Dollar gefallen ist.",
+   "ts": 1796494387,
+   "url": "https://nerdminer.de/blogs/news/trump-media-technology-group-ueberweist-blockchain-com-margin-call-bitcoin-kredit",
+   "author": "Yannic Fraebel"
+  },
+  {
+   "id": "bitcoin-entwickler-postquantum-vor-594d6",
+   "title": "Neun Bitcoin-Entwickler planen bis Januar Vorschläge für Post-Quantum-Sicherheit",
+   "summary": "Neun Bitcoin-Entwickler wollen bis Januar 2027 Vorschläge für Post-Quantum-Signaturen vorlegen. Was bedeutet das für BTC und das Netzwerk?",
+   "ts": 1796494387,
+   "url": "https://nerdminer.de/blogs/news/bitcoin-entwickler-postquantum-vorschlaege-januar-2027",
+   "author": "Yannic Fraebel"
+  },
+  {
+   "id": "bitcoin-rueckgang-postquanten-kryp-78613",
+   "title": "Bitcoin nähert sich 50.000 Dollar: Strategy und Strive rutschen weiter ab",
+   "summary": "Bitcoin fällt nahe 50.000 Dollar. Strategy und Strive erreichen neue Tiefs, während Sorgen um Kryptografie und ein breiter Börsenrückgang belasten.",
+   "ts": 1796417459,
+   "url": "https://nerdminer.de/blogs/news/bitcoin-rueckgang-postquanten-kryptografie",
+   "author": "Micah Zimmerman Deutsche Übersetzung…"
+  },
   {
    "id": "bitcoin-abverkauf-rekordverluste",
    "title": "Bitcoin testet 50.000 US-Dollar: Core-Entwickler planen Quantum-Schutz bis Januar 2027",
@@ -217,30 +241,6 @@
    "ts": 1795540443,
    "url": "https://nerdminer.de/blogs/news/bitcoin-ueberverkauft-ki-risiken-laengster-flachster-baerenmarkt",
    "author": "Yannic Fraebel"
-  },
-  {
-   "id": "bitcoin-rutscht-auf-60000",
-   "title": "Bitcoin rutscht auf $60.000 – Rekord-November-Outflows bei Spot-ETFs (IBIT, FBTC)",
-   "summary": "Bitcoin fällt auf rund $60.000, während Spot-ETF-Outflows im November $4,71 Mrd. erreichen; IBIT dominiert Abflüsse, Markt und Zinssorgen belasten.",
-   "ts": 1795536128,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-rutscht-auf-60000",
-   "author": "Micah Zimmerman Deutsche Übersetzung…"
-  },
-  {
-   "id": "bitcoin-unter-60000-etf-abflusse",
-   "title": "Bitcoin fällt unter 60.000 Dollar: Gold verzeichnet stärksten Ausverkauf seit 44 Jahren",
-   "summary": "Bitcoin rutscht unter 60.000 Dollar, während Gold die längste Verlustserie seit 1970 verzeichnet. Gründe sind Liquidität, Zinsen und ETF-Abflüsse.",
-   "ts": 1795528685,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-unter-60000-etf-abflusse",
-   "author": "Yannic Fraebel"
-  },
-  {
-   "id": "bitcoin-kursspurts-nvidia-ceo-ruec-49916",
-   "title": "Bitcoin fällt nahe $61.000 – Huangs Rückkehr treibt Nvidia, löst Liquidationen aus",
-   "summary": "Bitcoin fällt nahe $61.000 nach Huangs Rückkehr; heftige Liquidationen, Nvidia-Rally, Spot-Bitcoin-ETF-Abflüsse und Fed-Signale im Fokus.",
-   "ts": 1795477802,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-kursspurts-nvidia-ceo-rueckkehr-liquidationen-762m",
-   "author": "Micah Zimmerman Deutsche Übersetzung…"
   }
  ]
 }
