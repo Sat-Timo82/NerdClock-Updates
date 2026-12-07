@@ -1,8 +1,40 @@
 {
- "updated": 1796602084,
+ "updated": 1796633637,
  "mode": "stichworte",
  "lang": "es",
  "items": [
+  {
+   "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+   "summary": "US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion.",
+   "source": "Cointelegraph",
+   "ts": 1796632822,
+   "url": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Long Term Holder Losses Rise 47%, Exchange Deposit Losses Fall 60%",
+   "summary": "Bitcoin's long-term holders recorded $2.12 billion in estimated losses, but separate exchange data offers a different picture of the selling pressure.",
+   "source": "Bitcoinist",
+   "ts": 1796625843,
+   "url": "https://bitcoinist.com/bitcoin-long-term-holder-losses-exchange-deposits/",
+   "ad": false
+  },
+  {
+   "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+   "summary": "The figure was surpassed only by the $2.6 billion in net outflows registered in the final week of February 2025.",
+   "source": "The Block",
+   "ts": 1796623911,
+   "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+   "ad": false
+  },
+  {
+   "title": "Crypto Volatility Index Drops From 143. Bitcoin ETF Options Face a Test",
+   "summary": "Crypto volatility has eased from its peak, but options still price large moves. Monday's US session offers a separate test through BlackRock's Bitcoin ETF options.",
+   "source": "Bitcoinist",
+   "ts": 1796616839,
+   "url": "https://bitcoinist.com/crypto-volatility-index-143-etf-options/",
+   "ad": false
+  },
   {
    "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
    "summary": "Saylor says Bitcoin's cryptography remains secure against quantum threats and backs an optional \"Quantum Transition,\" while hinting at more BTC buys.",
@@ -49,38 +81,6 @@
    "source": "Bitcoin Magazine",
    "ts": 1796580000,
    "url": "https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin's Mayer Multiple Revisits 2022 Terra-Luna Crisis Levels",
-   "summary": "Bitcoin's Mayer Multiple registered 0.607 on Sunday morning, placing the cryptocurrency deep within historically undervalued territory. The reading mirrors conditions witnessed during the aftermath of the 2022 Terra collapse, with bitcoin's price trading more than 39% below its 200-day moving average. Bitcoin's Mayer Multiple…",
-   "source": "Bitcoin.com News",
-   "ts": 1796576103,
-   "url": "https://news.bitcoin.com/featured/bitcoins-mayer-multiple-revisits-2022-terra-luna-crisis-levels/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000",
-   "summary": "The bitcoin price held above $46,000 Sunday morning, about 13% above Saturday's low near $40,880, after a short squeeze pushed it near $47,250 and quantum panic cooled. This post Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000 first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
-   "source": "Bitcoin Magazine",
-   "ts": 1796573383,
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
-   "ad": false
-  },
-  {
-   "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today–With a Laptop",
-   "summary": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade.",
-   "source": "Decrypt",
-   "ts": 1796572863,
-   "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Quantum Defense Takes Shape as Major Miners Confirm Test Transfers",
-   "summary": "Espresso Systems has demonstrated experimental quantum-resistant bitcoin transactions on mainnet without modifying Bitcoin's consensus rules, reporting that a cryptographic puzzle required to authorize one type of protected transaction took just 17 seconds to solve using an ordinary Apple laptop. Espresso Tests…",
-   "source": "Bitcoin.com News",
-   "ts": 1796571013,
-   "url": "https://news.bitcoin.com/technology/bitcoin-quantum-defense-takes-shape-as-major-miners-confirm-test-transfers/",
    "ad": false
   }
  ]

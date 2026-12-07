@@ -1,8 +1,24 @@
 {
- "updated": 1796602084,
+ "updated": 1796633637,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Bitcoin erholt sich nach historischem Crash: Jetzt entscheidet die Fed",
+   "summary": "Entwarnung aus dem Silicon Valley und ein Short Squeeze treiben den Bitcoin-Kurs an. Doch zur Wochenmitte wartet schon die nächste Hürde. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796630790,
+   "url": "https://www.btc-echo.de/news/bitcoin-erholt-sich-nach-historischem-crash-jetzt-entscheidet-die-fed-242141/",
+   "ad": false
+  },
+  {
+   "title": "Was für Bitcoin und Krypto diese Woche wichtig wird",
+   "summary": "Der Zinsentscheid der US-Notenbank Fed sowie die US-Verbraucherpreise könnten die Kursentwicklung von Bitcoin (BTC) maßgeblich beeinflussen. Was diese Woche wichtig wird. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796612400,
+   "url": "https://www.btc-echo.de/news/was-wird-fuer-bitcoin-und-krypto-diese-woche-wichtig-72-242023/",
+   "ad": false
+  },
   {
    "title": "Wird Bitcoin die KI-Gefahr überstehen? Das sagt die BTC-ECHO Redaktion",
    "summary": "Die Angst vor möglichen KI-Angriffen lässt den Bitcoin-Kurs zeitweise unter 43.000 US-Dollar fallen. Wie real das Krypto-Bedrohungsszenario wirklich ist und was die BTC-ECHO Redaktion jetzt empfiehlt. Source: BTC-ECHO BTC-ECHO",
@@ -52,14 +68,6 @@
    "ad": false
   },
   {
-   "title": "Krypto versus Quantencomputer: Diese Coins sind Bitcoin einen Schritt voraus",
-   "summary": "Quantenresistente Signaturen sind bei manchen Kryptowährungen bereits Realität. Das bedeutet jedoch nicht, dass die gesamten Netzwerke vor möglichen Quantenangriffen geschützt sind. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796486400,
-   "url": "https://www.btc-echo.de/news/krypto-versus-quantencomputer-diese-coins-sind-bitcoin-einen-schritt-voraus-242082/",
-   "ad": false
-  },
-  {
    "title": "Falscher Alarm: Satoshi Nakamoto hat seine Bitcoin nicht verkauft",
    "summary": "Eine Wallet aus den frühen Bitcoin-Tagen ist wieder aktiv geworden. Sofort wurde spekuliert: War das ein Lebenszeichen von Satoshi Nakamoto? Source: BTC-ECHO BTC-ECHO",
    "source": "BTC-ECHO",
@@ -73,14 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1796480721,
    "url": "https://www.btc-echo.de/news/michael-saylor-sitzt-auf-25-milliarden-us-dollar-an-bitcoin-verlusten-242116/",
-   "ad": false
-  },
-  {
-   "title": "Gerüchte um bewegte Satoshi-Coins und P = BQP: Bitcoin im absoluten Stresstest",
-   "summary": "Die Schreckensmeldungen rund um Bitcoin reißen nicht ab. Zunächst wurde angeblich P = BQP bewiesen, dann vermeintliche Satoshi-Coins bewegt. Der Kurs fällt weiter.",
-   "source": "Blocktrainer",
-   "ts": 1796479088,
-   "url": "https://www.blocktrainer.de/blog/geruechte-um-satoshi-coins-und-p-bqp-bitcoin-im-absoluten-stresstest",
    "ad": false
   }
  ]
