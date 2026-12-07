@@ -1,8 +1,56 @@
 {
- "updated": 1796579340,
+ "updated": 1796602084,
  "mode": "stichworte",
  "lang": "fr",
  "items": [
+  {
+   "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+   "summary": "Saylor says Bitcoin's cryptography remains secure against quantum threats and backs an optional \"Quantum Transition,\" while hinting at more BTC buys.",
+   "source": "The Block",
+   "ts": 1796596741,
+   "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+   "ad": false
+  },
+  {
+   "title": "Satoshi-Era Bitcoin Whale Moves 14,050 BTC Worth Nearly $648 Million",
+   "summary": "Bitcoin's historic awakening of dormant mining fortunes expanded Sunday, Dec. 6, with 281 block rewards from 2009 and 2010 accounting for 14,050 BTC worth $647.8 million moved since Dec. 3, as connections to a six-year-old cryptographic repudiation of Craig Wright continue to multiply. Editor's note: This analysis reflects…",
+   "source": "Bitcoin.com News",
+   "ts": 1796596246,
+   "url": "https://news.bitcoin.com/featured/satoshi-era-bitcoin-whale-moves-14050-btc-worth-nearly-648-million/",
+   "ad": false
+  },
+  {
+   "title": "Crypto Market Sheds 20% in a Week Despite Bitcoin's Sunday Rebound",
+   "summary": "Bitcoin reversed a sharp sell-off, jumping nearly 10% from $42,500 to consolidate above $46,400, after developers showed progress in addressing quantum computing threats. Bitcoin Bounces Back, Remains Deep in the Red On Sunday, bitcoin began reversing a severe sell-off that had erased nearly a third of its value in just one…",
+   "source": "Bitcoin.com News",
+   "ts": 1796588120,
+   "url": "https://news.bitcoin.com/market-updates/crypto-market-sheds-20-in-a-week-despite-bitcoins-sunday-rebound/",
+   "ad": false
+  },
+  {
+   "title": "Saylor Signals Another Bitcoin Buy and Clarifies Coin Freeze Stance",
+   "summary": "Strategy Executive Chairman Michael Saylor returned Sunday with his customary bitcoin accumulation teaser as the company's unrealized losses approached $24.8 billion, while separately clarifying that he does not endorse freezing coins or implementing any specific quantum-resistant changes to the Bitcoin protocol. Saylor Drops…",
+   "source": "Bitcoin.com News",
+   "ts": 1796583608,
+   "url": "https://news.bitcoin.com/crypto-news/saylor-signals-another-bitcoin-buy-and-clarifies-coin-freeze-stance/",
+   "ad": false
+  },
+  {
+   "title": "Hut 8 Bitcoin Wallets Show $214 Million in Transfers Over Two Days",
+   "summary": "Hut 8's Bitcoin wallets show $214 million in reported transfers, including activity involving FalconX. Its past share buybacks offer a clue, but new sales remain unconfirmed.",
+   "source": "Bitcoinist",
+   "ts": 1796580557,
+   "url": "https://bitcoinist.com/hut-8-bitcoin-transfers/",
+   "ad": false
+  },
+  {
+   "title": "'Rich Dad Poor Dad' Author Robert Kiyosaki Dumps Bitcoin Over AI Fears",
+   "summary": "The \"Rich Dad Poor Dad\" author said he sold all his crypto after being told AI could hack it, weeks after saying he was waiting to buy more bitcoin. This post 'Rich Dad Poor Dad' Author Robert Kiyosaki Dumps Bitcoin Over AI Fears first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+   "source": "Bitcoin Magazine",
+   "ts": 1796580000,
+   "url": "https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai",
+   "ad": false
+  },
   {
    "title": "Bitcoin's Mayer Multiple Revisits 2022 Terra-Luna Crisis Levels",
    "summary": "Bitcoin's Mayer Multiple registered 0.607 on Sunday morning, placing the cryptocurrency deep within historically undervalued territory. The reading mirrors conditions witnessed during the aftermath of the 2022 Terra collapse, with bitcoin's price trading more than 39% below its 200-day moving average. Bitcoin's Mayer Multiple…",
@@ -33,54 +81,6 @@
    "source": "Bitcoin.com News",
    "ts": 1796571013,
    "url": "https://news.bitcoin.com/technology/bitcoin-quantum-defense-takes-shape-as-major-miners-confirm-test-transfers/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Price Roars Back 14.7% but Bears Refuse to Surrender",
-   "summary": "Bitcoin's price stands at $46,769 on Dec. 6, following a sharp 14.7% recovery from a recent low of $40,782, as renewed buying activity on Sunday offers some respite from an extended period of aggressive selling. Despite the double-digit rebound, bitcoin's broader technical configuration remains decidedly bearish, with deeply…",
-   "source": "Bitcoin.com News",
-   "ts": 1796563819,
-   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-roars-back-14-7-but-bears-refuse-to-surrender/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin's Liquidation Wave, Coinbase's Code Red, and More – Weekly Recap",
-   "summary": "As AI and quantum fears spread, bitcoin fell to $50,855 and more than $2.81 billion in leveraged crypto bets were wiped out in 24 hours. Strategy shares hit their lowest level since early 2024, while some quantum-resistant tokens posted triple-digit weekly gains. Coinbase CEO Brian Armstrong declared a \"Code Red\" to speed up…",
-   "source": "Bitcoin.com News",
-   "ts": 1796556645,
-   "url": "https://news.bitcoin.com/featured/bitcoins-liquidation-wave-coinbases-code-red-and-more-weekly-recap/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Whale Alert: $152.5 Million Leaves BitGo After 28% Drop",
-   "summary": "Three addresses received 3,500 BTC from BitGo, according to Lookonchain. Their transaction histories offer a closer look at whether the $152.5 million movement represents fresh buying.",
-   "source": "Bitcoinist",
-   "ts": 1796549442,
-   "url": "https://bitcoinist.com/bitcoin-whale-bitgo-152-million/",
-   "ad": false
-  },
-  {
-   "title": "John Deaton Says Bitcoin ETF Buyers Can Sue Over Crypto FUD",
-   "summary": "John Deaton, former founder of Crypto Law U.S., advised bitcoin exchange-traded fund investors who lost money due to rumors about a possible meeting between security agencies and tech companies when cryptographic vulnerabilities were shared that they might be entitled to damages from companies spreading false statements…",
-   "source": "Bitcoin.com News",
-   "ts": 1796549427,
-   "url": "https://news.bitcoin.com/regulation-and-legal/john-deaton-says-bitcoin-etf-buyers-can-sue-over-crypto-fud/",
-   "ad": false
-  },
-  {
-   "title": "Miner Weekly: Congress Wants AI Data Centers and Bitcoin Miners to Pay Up",
-   "summary": "Congress wants to make it easier to build a power line in America. It also wants to settle an argument that starts long before the first pole goes up. If an AI campus or a bitcoin mine is the reason the line needs building, how much of the bill should land on everyone else? This […]",
-   "source": "Bitcoin.com News",
-   "ts": 1796545802,
-   "url": "https://news.bitcoin.com/mining/miner-weekly-congress-wants-ai-data-centers-and-bitcoin-miners-to-pay-up/",
-   "ad": false
-  },
-  {
-   "title": "Strategy's Bitcoin Loss Hits $27.5 Billion, MSTR Closes Below $65",
-   "summary": "Michael Saylor's Strategy is sitting on roughly $27.5 billion in unrealized Bitcoin losses. Its latest disclosures show how it is managing cash and preferred stock payments.",
-   "source": "Bitcoinist",
-   "ts": 1796539175,
-   "url": "https://bitcoinist.com/strategy-bitcoin-loss-mstr-stock/",
    "ad": false
   }
  ]

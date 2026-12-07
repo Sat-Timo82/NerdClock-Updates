@@ -1,8 +1,16 @@
 {
- "updated": 1796579340,
+ "updated": 1796602084,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Wird Bitcoin die KI-Gefahr überstehen? Das sagt die BTC-ECHO Redaktion",
+   "summary": "Die Angst vor möglichen KI-Angriffen lässt den Bitcoin-Kurs zeitweise unter 43.000 US-Dollar fallen. Wie real das Krypto-Bedrohungsszenario wirklich ist und was die BTC-ECHO Redaktion jetzt empfiehlt. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796580000,
+   "url": "https://www.btc-echo.de/news/wird-bitcoin-die-ki-gefahr-ueberstehen-242031/",
+   "ad": false
+  },
   {
    "title": "Nicht nur \"P = NP\": Diese mathematischen Probleme könnten Bitcoins Kryptografie gefährden",
    "summary": "Welche weiteren offenen mathematischen Probleme neben \"P = NP\" gibt es eigentlich, deren Lösung für die heutige Kryptografie oder sogar für die als quantenresistent geltenden Verfahren problematisch werden könnte?",
@@ -73,14 +81,6 @@
    "source": "Blocktrainer",
    "ts": 1796479088,
    "url": "https://www.blocktrainer.de/blog/geruechte-um-satoshi-coins-und-p-bqp-bitcoin-im-absoluten-stresstest",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Absturz: Trump Media muss 25 Millionen Dollar nachschießen",
-   "summary": "Trump Media hat einen Margin Call für einen mit Bitcoin besicherten Kredit erhalten. Das Unternehmen soll 25 Millionen US-Dollar nachgeschossen haben. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796468658,
-   "url": "https://www.btc-echo.de/news/bitcoin-absturz-trump-media-muss-25-millionen-dollar-nachschiessen-242110/",
    "ad": false
   }
  ]
