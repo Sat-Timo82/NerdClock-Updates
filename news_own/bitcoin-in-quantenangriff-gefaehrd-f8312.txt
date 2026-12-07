@@ -1,0 +1,13 @@
+Weniger Bitcoin durch Quantum-Angriffe gefährdet
+
+Die Menge an Bitcoin in Adressen, die potenziell für Quantum-Angriffe anfällig sind, ist innerhalb einer Woche um 3,7 Prozent auf weniger als 7 Millionen BTC gesunken. Das entspricht weniger als einem Drittel des maximalen Bitcoin-Angebots von 21 Millionen Coins.
+
+Binance verschiebt 340.525 BTC
+
+Binance trug maßgeblich zum Rückgang bei und transferierte 340.525,76 BTC im Wert von rund 15 Milliarden US-Dollar aus neun älteren Cold-Storage-Adressen in acht neue gehashte SegWit-Adressen. Die Public Keys der neuen Adressen wurden bislang nicht offengelegt. Eine der früheren Adressen enthielt rund 248.597 BTC, während die größte neue Adresse 66.000 BTC hält. Binance kündigte an, seine Proof of Reserves nach Abschluss der Transfers zu aktualisieren.
+
+Früher Miner bewegt alte Bitcoin-Rewards
+
+Unterdessen wurden bislang unberührte Block-Rewards aus der Zeit von Dezember 2009 bis Januar 2010 bewegt. Seit dem 2. Dezember wechselten 308 Block-Rewards mit insgesamt 15.400 BTC im Wert von etwa 714 Millionen US-Dollar den Besitzer. Galaxy Research schätzt, dass letztlich rund 21.000 BTC, möglicherweise sogar 23.000 BTC, betroffen sein könnten. Das Unternehmen hält es für unwahrscheinlich, dass der Miner Satoshi Nakamoto ist. Separat meldete CryptoQuant Transfers von 11.485 BTC mit einem Alter von mehr als 15 Jahren sowie 38.955 BTC, die mindestens sieben Jahre alt waren. Nur 2 Prozent davon gingen an Börsen.
+
+Dein Bitcoin-Miner für zu Hause

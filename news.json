@@ -1,8 +1,56 @@
 {
- "updated": 1796633637,
+ "updated": 1796683568,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "\"Bitcoin war schon immer ein Risiko-Asset\": Arthur Hayes über Crash-Gefahr, KI und Hebel",
+   "summary": "Warum fällt Bitcoin, wenn die Märkte wackeln? Arthur Hayes hat eine unbequeme Antwort. Im Interview mit BTC-ECHO erklärt der BitMEX-Mitgründer außerdem, wohin die Liquidität geflossen ist und was Anleger jetzt vermeiden sollten. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796666400,
+   "url": "https://www.btc-echo.de/news/arthur-hayes-was-der-bitcoin-crash-bedeutet-242164/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin aus der Satoshi-Ära: 648 Millionen US-Dollar in Bewegung",
+   "summary": "Seit Tagen wandern Mining-Belohnungen aus den ersten beiden Bitcoin-Jahren auf neue Adressen. Was steckt dahinter? Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796659200,
+   "url": "https://www.btc-echo.de/news/bitcoin-aus-der-satoshi-aera-648-millionen-us-dollar-in-bewegung-242163/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin-Schock: 15,7 Milliarden US-Dollar an realisierten Verlusten innerhalb von drei Tagen",
+   "summary": "Bitcoin-Halter haben innerhalb von drei Tagen 15,7 Milliarden US-Dollar an Verlusten realisiert. Bitwise sieht jetzt Anzeichen für eine Erschöpfung der Verkäufer.",
+   "source": "Blocktrainer",
+   "ts": 1796655071,
+   "url": "https://www.blocktrainer.de/blog/bitcoin-schock-157-milliarden-us-dollar-an-realisierten-verlusten-innerhalb-von-drei-tagen",
+   "ad": false
+  },
+  {
+   "title": "24 Milliarden im Minus mit Bitcoin: Wofür Michael Saylor sein Geld jetzt ausgibt",
+   "summary": "Die frisch gekauften Münzen stehen schon wieder im Minus und der Gesamtbestand sogar rund 38 Prozent unter dem Einstandspreis. Michael Saylor kauft trotzdem weiter zu, wenn auch anders als gewohnt. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796651947,
+   "url": "https://www.btc-echo.de/news/24-milliarden-im-minus-mit-bitcoin-wofuer-michael-saylor-sein-geld-jetzt-ausgibt-242191/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin in Gefahr? US-Geheimdienst NSA will KI-Forschung einschränken",
+   "summary": "Forscher könnten bald eine staatliche Freigabe brauchen, um Verschlüsselung zu testen. Google hat seine Arbeit bereits auf Eis gelegt. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796635812,
+   "url": "https://www.btc-echo.de/news/bitcoin-in-gefahr-us-geheimdienst-nsa-will-ki-forschung-einschraenken-242157/",
+   "ad": false
+  },
+  {
+   "title": "Satoshis Bitcoin einfrieren? So denkt die Community laut einer ersten Umfrage darüber!",
+   "summary": "Soll man Satoshis Bitcoin einfrieren, um sie vor Quantencomputern zu schützen? Eine erste Umfrage zeigt, wie die Bitcoin-Community über eine Sperre denkt.",
+   "source": "Blocktrainer",
+   "ts": 1796634653,
+   "url": "https://www.blocktrainer.de/blog/satoshis-bitcoin-einfrieren-so-denkt-die-community-laut-einer-ersten-umfrage-darueber",
+   "ad": false
+  },
   {
    "title": "Bitcoin erholt sich nach historischem Crash: Jetzt entscheidet die Fed",
    "summary": "Entwarnung aus dem Silicon Valley und ein Short Squeeze treiben den Bitcoin-Kurs an. Doch zur Wochenmitte wartet schon die nächste Hürde. Source: BTC-ECHO BTC-ECHO",
@@ -33,54 +81,6 @@
    "source": "Blocktrainer",
    "ts": 1796570555,
    "url": "https://www.blocktrainer.de/blog/diese-mathematischen-probleme-koennten-bitcoin-und-die-moderne-kryptografie-gefaehrden",
-   "ad": false
-  },
-  {
-   "title": "Elon Musk äußert sich zur Sicherheit von Bitcoin",
-   "summary": "Die Angst vor einem KI-Durchbruch hinterließ ein Beben am Krypto-Markt. Ausgerechnet Elon Musk, der diese zuvor selbst angestachelt hatte, gibt nun Entwarnung. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796565600,
-   "url": "https://www.btc-echo.de/news/elon-musk-aeussert-sich-zur-sicherheit-von-bitcoin-242132/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin soll quantensicher werden: Neuer Ansatz \"PSQB\" überzeugt im Praxistest!",
-   "summary": "Bitcoin soll fit für das Quantenzeitalter werden. Neue Forschungsergebnisse zeigen, welche Möglichkeiten bereits heute bestehen.",
-   "source": "Blocktrainer",
-   "ts": 1796556653,
-   "url": "https://www.blocktrainer.de/blog/bitcoin-soll-quantensicher-werden-neuer-ansatz-psqb-ueberzeugt-im-praxistest",
-   "ad": false
-  },
-  {
-   "title": "Krypto-News: Historischer Bitcoin-Crash – war es das?",
-   "summary": "Der Bitcoin-Kurs fällt unter 43.000 US-Dollar, KI- und Quanten-Ängste erschüttern den Markt in seinen Grundfesten und die Haltefrist könnte rückwirkend abgeschafft werden – die Krypto-News der Woche. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796526000,
-   "url": "https://www.btc-echo.de/news/krypto-news-historischer-bitcoin-crash-war-es-das-242104/",
-   "ad": false
-  },
-  {
-   "title": "OpenAI und Anthropic bestätigen Schwachstellen: Was bedeutet das für Bitcoin?",
-   "summary": "OpenAI und Anthropic bestätigen die Entdeckung mathematischer Schwachstellen in der Kryptografie. Was bedeutet das für Bitcoin?",
-   "source": "Blocktrainer",
-   "ts": 1796494266,
-   "url": "https://www.blocktrainer.de/blog/openai-und-anthropic-brechen-ihr-schweigen-ki-entdeckt-mathematische-schwachstellen",
-   "ad": false
-  },
-  {
-   "title": "Falscher Alarm: Satoshi Nakamoto hat seine Bitcoin nicht verkauft",
-   "summary": "Eine Wallet aus den frühen Bitcoin-Tagen ist wieder aktiv geworden. Sofort wurde spekuliert: War das ein Lebenszeichen von Satoshi Nakamoto? Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796485126,
-   "url": "https://www.btc-echo.de/news/falscher-alarm-satoshi-nakamoto-hat-seine-bitcoin-nicht-verkauft-242118/",
-   "ad": false
-  },
-  {
-   "title": "Michael Saylor sitzt auf 25 Milliarden US-Dollar an Bitcoin-Verlusten",
-   "summary": "Die Strategy-Aktie ist auf den niedrigsten Stand seit Februar 2024 gefallen. Die Buchverluste auf die Bitcoin-Bestände steigen derweil in schwindelerregende Höhen. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796480721,
-   "url": "https://www.btc-echo.de/news/michael-saylor-sitzt-auf-25-milliarden-us-dollar-an-bitcoin-verlusten-242116/",
    "ad": false
   }
  ]

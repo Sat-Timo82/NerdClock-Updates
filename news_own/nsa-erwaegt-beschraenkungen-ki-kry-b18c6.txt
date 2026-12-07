@@ -1,0 +1,13 @@
+NSA erwägt strengere Kontrolle von KI-Kryptografie
+
+Die US-National Security Agency (NSA) prüft weitreichende Einschränkungen für die Kryptografie-Forschung von KI-Unternehmen. Mögliche Regeln könnten Sicherheitsfreigaben für sensible Projekte, Begrenzungen bei der Suche nach Schwachstellen in Verschlüsselungsalgorithmen und einen frühen NSA-Zugang zu wichtigen Forschungsergebnissen vorsehen.
+
+Google, OpenAI und Anthropic pausieren Forschung
+
+Google, OpenAI und Anthropic haben ihre KI-gestützte Kryptografie-Forschung auf Bitte der NSA vorübergehend ausgesetzt. Google stoppte den Großteil seiner Arbeiten im November, während Anthropic seit Oktober pausiert. Eine verpflichtende Sicherheitsfreigabe wäre die weitreichendste US-Einschränkung für Kryptografie-Technologie seit den 1990er-Jahren.
+
+Folgen für Bitcoin und die nationale Sicherheit
+
+Die Debatte folgt auf Warnungen der NSA und der Industrie, wonach wichtige kryptografische Protokolle möglicherweise schwächer sind als bisher angenommen. Da Bitcoin auf Kryptografie angewiesen ist, fiel der Kurs deutlich. OpenAI-Chef Sam Altman bezeichnete die Forschung zum Brechen von Codes als Frage der nationalen Sicherheit, während Kritiker wie Christopher Soghoian vor Wettbewerbsnachteilen für US-Unternehmen warnen. Eine Forschungspause könnte zudem den technologischen Vorsprung der USA gegenüber China weiter verkürzen.
+
+Dein Bitcoin-Miner für zu Hause

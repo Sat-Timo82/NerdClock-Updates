@@ -1,7 +1,39 @@
 {
- "updated": 1796633637,
+ "updated": 1796683568,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "alte-bitcoin-bestande-im-visier-vo-2c9c7",
+   "title": "Bitcoin vor dem Quantenrisiko: \"Hourglass\" soll Satoshi-Ära-Coins schützen",
+   "summary": "Wie der Hourglass-Vorschlag alte Bitcoin-Coins vor Quantenangriffen schützen und ihren Verkauf bremsen soll – ohne sie dauerhaft einzufrieren.",
+   "ts": 1796671266,
+   "url": "https://nerdminer.de/blogs/news/alte-bitcoin-bestande-im-visier-von-quantencomputern",
+   "author": "Mike Casey Deutsche Übersetzung…"
+  },
+  {
+   "id": "nsa-erwaegt-beschraenkungen-ki-kry-b18c6",
+   "title": "NSA prüft Sicherheitsfreigaben für KI-Forschung zum Brechen von Verschlüsselung",
+   "summary": "Die NSA erwägt strenge Regeln für KI-gestützte Kryptografie-Forschung. Das könnte Bitcoin, US-Tech-Konzerne und die Cybersicherheit verändern.",
+   "ts": 1796663822,
+   "url": "https://nerdminer.de/blogs/news/nsa-erwaegt-beschraenkungen-ki-kryptografie-forschung",
+   "author": "Yannic Fraebel"
+  },
+  {
+   "id": "strategy-kauft-500-bitcoin-strc-ru-8b51f",
+   "title": "Strategy kauft Bitcoin für 48.270 US-Dollar – günstigster Einstieg seit 2024",
+   "summary": "Strategy kauft 500 Bitcoin zum niedrigsten Preis seit 2024, während das Unternehmen Milliarden in STRC-Vorzugsaktien investiert.",
+   "ts": 1796663822,
+   "url": "https://nerdminer.de/blogs/news/strategy-kauft-500-bitcoin-strc-rueckkauf",
+   "author": "Yannic Fraebel"
+  },
+  {
+   "id": "bitcoin-in-quantenangriff-gefaehrd-f8312",
+   "title": "Binance verschiebt 15 Mrd. US-Dollar und reduziert quantengefährdetes Bitcoin",
+   "summary": "Binance verschiebt 340.526 BTC in neue SegWit-Adressen. Gleichzeitig bewegt ein früher Miner alte Bitcoin-Rewards im Wert von 714 Mio. US-Dollar.",
+   "ts": 1796651819,
+   "url": "https://nerdminer.de/blogs/news/bitcoin-in-quantenangriff-gefaehrdeten-adressen-sinkt-binance-verschiebt",
+   "author": "Yannic Fraebel"
+  },
   {
    "id": "trump-media-technology-group-ueber-d0901",
    "title": "Trump Media zahlt 25 Mio. US-Dollar Margin Call, während Bitcoin unter 44.000 Dollar fällt",
@@ -209,38 +241,6 @@
    "ts": 1795796107,
    "url": "https://nerdminer.de/blogs/news/bitcoin-preis-61300-woechentlicher-gewinn-kurzdeckung",
    "author": "Micah Zimmerman Deutsche Übersetzung…"
-  },
-  {
-   "id": "finanzausschuss-des-reprasentanten-1ebcd",
-   "title": "Bitcoin-Reserve-Gesetz mit 20-jährigem Verkaufsverbot vor US-Hausabstimmung",
-   "summary": "Ein US-Gesetz soll eine Strategic Bitcoin Reserve schaffen und den Verkauf staatlicher Bitcoin für 20 Jahre verbieten.",
-   "ts": 1795682228,
-   "url": "https://nerdminer.de/blogs/news/finanzausschuss-des-reprasentantenhauses-meldet-hr-8957-american-reserve-modernization-act-2026",
-   "author": "Yannic Fraebel"
-  },
-  {
-   "id": "bitcoin-langzeitlagerung-uebertrif-fbe1b",
-   "title": "Bitcoin im Deep Storage: Mehr Coins werden gehodlt als Miner täglich minen",
-   "summary": "Mehr Bitcoin landen im Deep Storage als neu geminted werden: 630 vs. 450 BTC/Tag. 3,6 Mio. BTC im 10JahresClub – Folgen bis Halving 2028?",
-   "ts": 1795666034,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-langzeitlagerung-uebertrifft-schuerfen",
-   "author": "Patrick Green Deutsche Übersetzung…"
-  },
-  {
-   "id": "cleanspark-verkauft-mehr-bitcoin-a-c9286",
-   "title": "CleanSpark erwägt Verkauf von mehr Bitcoin als gemined – Bilanzrisiko nach $987M Verlust",
-   "summary": "CleanSpark prüft Verkauf von mehr Bitcoin als gemined, um Bilanzrisiko nach $987M Verlust zu senken. Folgen für Mining, Hashrate und Data-Center.",
-   "ts": 1795630637,
-   "url": "https://nerdminer.de/blogs/news/cleanspark-verkauft-mehr-bitcoin-als-geschuerft-risiko-senken",
-   "author": "Micah Zimmerman Deutsche Übersetzung…"
-  },
-  {
-   "id": "bitcoin-faellt-us-zollvorschlaege",
-   "title": "Bitcoin fällt auf 57.500 US-Dollar: Geplante US-Zölle belasten Märkte",
-   "summary": "Bitcoin verliert über 4 Prozent. Geplante US-Zölle, ETF-Abflüsse und Zinssorgen erhöhen den Druck auf Krypto- und Aktienmärkte.",
-   "ts": 1795623191,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-faellt-us-zollvorschlaege",
-   "author": "Yannic Fraebel"
   }
  ]
 }

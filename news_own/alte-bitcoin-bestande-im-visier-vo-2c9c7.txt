@@ -1,0 +1,13 @@
+Warum alte Bitcoin-Coins gefährdet sein könnten
+
+Rund 1,72 Millionen Bitcoin liegen in alten Pay-to-Public-Key-Ausgängen (P2PK), die ihren Public Key offenlegen und seit Jahren nicht bewegt wurden. Sollten Quantencomputer Bitcoins Signaturverfahren eines Tages brechen, könnten diese Coins gestohlen werden. Eine schnelle Bewegung am Markt könnte starke Verwerfungen auslösen; ein Teil der Coins gilt zudem als möglicherweise verloren oder könnte Satoshi Nakamoto gehören.
+
+Einfrieren oder weiterhin ausgeben lassen?
+
+In der Bitcoin-Community stehen sich zwei Positionen gegenüber: Die Coins sollen spendbar bleiben, auch wenn dadurch ein Diebstahl möglich wird, oder sie sollen eingefroren werden, damit ein Quantenangreifer sie nicht verkaufen kann. Ein Freeze würde allerdings auch die ursprünglichen Besitzer dauerhaft aussperren, denn sie könnten ihr Eigentum nicht besser nachweisen als ein Angreifer.
+
+Hourglass als Kompromiss per Soft Fork
+
+Der Vorschlag "Hourglass" will die Ausgabegeschwindigkeit dieser Coins durch einen Soft Fork begrenzen, ohne sie dauerhaft unspendbar zu machen. Eine Variante erlaubt pro Block nur einen P2PK-Spend; eine spätere Version würde zusätzlich die Menge begrenzen, die aus dem ursprünglichen Output abfließen darf. Bei einem Limit von 1 Bitcoin pro Block könnte es mehr als 32 Jahre dauern, alle betroffenen Coins zu bewegen. So soll der Vorschlag Marktschocks abmildern, ursprünglichen Besitzern einen Ausweg lassen und Bitcoin Zeit zur Vorbereitung auf Quantenrisiken geben. Konkurrieren mehrere Angreifer um die Coins, könnten sie außerdem die an Miner gezahlten Transaktionsgebühren in die Höhe treiben.
+
+Dein Bitcoin-Miner für zu Hause
