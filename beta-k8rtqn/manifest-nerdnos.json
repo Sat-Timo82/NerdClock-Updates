@@ -2,5 +2,9 @@
   "name": "NerdNOS (WantClue)",
   "version": "2.0.5",
   "new_install_prompt_erase": true,
-  "builds": [ { "chipFamily": "ESP32-S3", "parts": [ { "path": "nerdnos.bin", "offset": 65536 } ] } ]
+  "builds": [ { "chipFamily": "ESP32-S3", "parts": [
+    { "path": "nerdnos-bootloader.bin", "offset": 0 },
+    { "path": "nerdnos-partitions.bin", "offset": 32768 },
+    { "path": "nerdnos.bin", "offset": 65536 }
+  ] } ]
 }
