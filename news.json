@@ -1,8 +1,32 @@
 {
- "updated": 1796683568,
+ "updated": 1796717318,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Bitcoin ETFs locken wieder Käufer an: Nvidia-Aktie stürzt weiter ab",
+   "summary": "Institutionelle Investoren nutzen die Angst am Krypto-Markt zum Einstieg. Bei Nvidia ein Bilanzproblem dagegen für erneute Unruhe. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796715025,
+   "url": "https://www.btc-echo.de/news/bitcoin-etfs-locken-wieder-kaeufer-an-nvidia-aktie-stuerzt-weiter-ab-242204/",
+   "ad": false
+  },
+  {
+   "title": "Gibt es für Bitcoin doch noch Hoffnung? Das spricht gegen die Quanten-Panik",
+   "summary": "Der Markt preist das Quantenrisiko ein, als stünde der Angriff bevor. Dabei liegen inzwischen Zahlen vor, die beziffern, wie groß die Angriffsfläche bei Bitcoin wirklich ist. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796698800,
+   "url": "https://www.btc-echo.de/news/gibt-es-fuer-bitcoin-doch-noch-hoffnung-das-spricht-gegen-die-quanten-panik-242166/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin-Entwickler liefern: Erster konkreter Entwurf für ein umfassendes Kryptografie-Upgrade!",
+   "summary": "Bitcoin-Entwickler liefern erste Ergebnisse und präsentieren einen ersten konkreten Entwurf für ein Kryptografie-Upgrade. Mit P-521, SHRINCS & Notfallmechanismus.",
+   "source": "Blocktrainer",
+   "ts": 1796688847,
+   "url": "https://www.blocktrainer.de/blog/erster-konkreter-entwurf-fuer-ein-umfassendes-kryptografie-upgrade",
+   "ad": false
+  },
   {
    "title": "\"Bitcoin war schon immer ein Risiko-Asset\": Arthur Hayes über Crash-Gefahr, KI und Hebel",
    "summary": "Warum fällt Bitcoin, wenn die Märkte wackeln? Arthur Hayes hat eine unbequeme Antwort. Im Interview mit BTC-ECHO erklärt der BitMEX-Mitgründer außerdem, wohin die Liquidität geflossen ist und was Anleger jetzt vermeiden sollten. Source: BTC-ECHO BTC-ECHO",
@@ -57,30 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1796630790,
    "url": "https://www.btc-echo.de/news/bitcoin-erholt-sich-nach-historischem-crash-jetzt-entscheidet-die-fed-242141/",
-   "ad": false
-  },
-  {
-   "title": "Was für Bitcoin und Krypto diese Woche wichtig wird",
-   "summary": "Der Zinsentscheid der US-Notenbank Fed sowie die US-Verbraucherpreise könnten die Kursentwicklung von Bitcoin (BTC) maßgeblich beeinflussen. Was diese Woche wichtig wird. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796612400,
-   "url": "https://www.btc-echo.de/news/was-wird-fuer-bitcoin-und-krypto-diese-woche-wichtig-72-242023/",
-   "ad": false
-  },
-  {
-   "title": "Wird Bitcoin die KI-Gefahr überstehen? Das sagt die BTC-ECHO Redaktion",
-   "summary": "Die Angst vor möglichen KI-Angriffen lässt den Bitcoin-Kurs zeitweise unter 43.000 US-Dollar fallen. Wie real das Krypto-Bedrohungsszenario wirklich ist und was die BTC-ECHO Redaktion jetzt empfiehlt. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796580000,
-   "url": "https://www.btc-echo.de/news/wird-bitcoin-die-ki-gefahr-ueberstehen-242031/",
-   "ad": false
-  },
-  {
-   "title": "Nicht nur \"P = NP\": Diese mathematischen Probleme könnten Bitcoins Kryptografie gefährden",
-   "summary": "Welche weiteren offenen mathematischen Probleme neben \"P = NP\" gibt es eigentlich, deren Lösung für die heutige Kryptografie oder sogar für die als quantenresistent geltenden Verfahren problematisch werden könnte?",
-   "source": "Blocktrainer",
-   "ts": 1796570555,
-   "url": "https://www.blocktrainer.de/blog/diese-mathematischen-probleme-koennten-bitcoin-und-die-moderne-kryptografie-gefaehrden",
    "ad": false
   }
  ]

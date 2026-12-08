@@ -1,7 +1,15 @@
 {
- "updated": 1796683568,
+ "updated": 1796717318,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "bitcoin-vorsorge-gegen-quantencomp-fd878",
+   "title": "Rob Hamilton: Warum das Einfrieren von Satoshis Bitcoin ein Fehler wäre",
+   "summary": "Rob Hamilton fordert ein Post-Quantum-Upgrade für Bitcoin – lehnt aber das Einfrieren von Satoshis Coins ab. Warum Adress-Wiederverwendung riskant ist.",
+   "ts": 1796683379,
+   "url": "https://nerdminer.de/blogs/news/bitcoin-vorsorge-gegen-quantencomputer-upgrade-bis-juni",
+   "author": "Patrick Green Deutsche Übersetzung…"
+  },
   {
    "id": "alte-bitcoin-bestande-im-visier-vo-2c9c7",
    "title": "Bitcoin vor dem Quantenrisiko: \"Hourglass\" soll Satoshi-Ära-Coins schützen",
@@ -233,14 +241,6 @@
    "ts": 1795800428,
    "url": "https://nerdminer.de/blogs/news/abraxas-capital-zieht-21520-bitcoin-von-krypto-borsen-ab",
    "author": "Yannic Fraebel"
-  },
-  {
-   "id": "bitcoin-preis-61300-woechentlicher-e8a32",
-   "title": "Bitcoin bei ~61.300 USD: Tech-Rally hebt Preis trotz Spot-Bitcoin-ETF-Abflüssen",
-   "summary": "Bitcoin bei ~61.300 USD: Tech-Rally treibt Kurs, doch starke Spot-Bitcoin-ETF-Abflüsse und hoher Mining-Druck bleiben Risiken.",
-   "ts": 1795796107,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-preis-61300-woechentlicher-gewinn-kurzdeckung",
-   "author": "Micah Zimmerman Deutsche Übersetzung…"
   }
  ]
 }

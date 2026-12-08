@@ -1,86 +1,86 @@
 {
- "updated": 1796683568,
+ "updated": 1796717318,
  "mode": "stichworte",
  "lang": "fr",
  "items": [
+  {
+   "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+   "summary": "Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027.",
+   "source": "Cointelegraph",
+   "ts": 1796715829,
+   "url": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_in",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
+   "summary": "Analysts say the miner moved the bitcoin from legacy addresses to new ones to protect holdings against quantum threats.",
+   "source": "The Block",
+   "ts": 1796715505,
+   "url": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
+   "ad": false
+  },
+  {
+   "title": "Ten Bitcoin Developers Unveil Plan to Retire Bitcoin's Curve Design",
+   "summary": "Ten Bitcoin developers including Pieter Wuille propose a SHRINCS and P-521 output to move Bitcoin off secp256k1. Here's how it works.",
+   "source": "Bitcoin.com News",
+   "ts": 1796715000,
+   "url": "https://news.bitcoin.com/featured/ten-bitcoin-developers-unveil-plan-to-retire-bitcoins-curve-design/",
+   "ad": false
+  },
+  {
+   "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+   "summary": "BlackRock's Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses.",
+   "source": "Cointelegraph",
+   "ts": 1796709430,
+   "url": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=",
+   "ad": false
+  },
+  {
+   "title": "Musk says bitcoin holders needn't panic over quantum threats, BlackRock and others back…",
+   "summary": "In today's newsletter, Elon Musk says Bitcoin has 'plenty of time' to address cryptographic threats; BlackRock, Coinbase and Strategy back Bitcoin's quantum security push; and more.",
+   "source": "The Block",
+   "ts": 1796708400,
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoin",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin's cryptography",
+   "summary": "The proposal would introduce two new signature schemes and introduce a \"tripwire\" that disables one of them should its related elliptic curve also be broken.",
+   "source": "Cointelegraph",
+   "ts": 1796705855,
+   "url": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss_tag_bitcoin",
+   "ad": false
+  },
+  {
+   "title": "OKX Founder Rejects Turning Satoshi's Bitcoin Into Mining Rewards",
+   "summary": "OKX founder Star Xu opposes redistributing Bitcoin attributed to Satoshi Nakamoto to miners, raising a bigger question about ownership and Bitcoin's quantum upgrade.",
+   "source": "Bitcoinist",
+   "ts": 1796702849,
+   "url": "https://bitcoinist.com/satoshi-bitcoin-mining-rewards-okx/",
+   "ad": false
+  },
+  {
+   "title": "Polymarket Trader Loses $1.18M Betting Bitcoin Would Stay Above $45K",
+   "summary": "A Polymarket trader lost $1.18M betting bitcoin would not hit $45K, then sold a $40K bet near the bottom for a further $257K loss.",
+   "source": "Bitcoin.com News",
+   "ts": 1796702400,
+   "url": "https://news.bitcoin.com/price-predictions/polymarket-trader-loses-1-18m-betting-bitcoin-would-stay-above-45k/",
+   "ad": false
+  },
+  {
+   "title": "The Stupidest Bitcoin Sell-Off Is a Dire Warning to the Whole World",
+   "summary": "Bitcoin's sell-off exposes how rumors, fear, and information overload can destabilize markets and threaten global trust.",
+   "source": "Bitcoin.com News",
+   "ts": 1796684400,
+   "url": "https://news.bitcoin.com/opinion-and-analysis/stupidest-bitcoin-sell-off-dire-warning-whole-world/",
+   "ad": false
+  },
   {
    "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
    "summary": "An early miner could move more than $1 billion in Bitcoin, according to Galaxy, as separate research shows only 9.7% of recently reactivated dormant coins reached identified cryptocurrency exchange wallets.",
    "source": "Decrypt",
    "ts": 1796682663,
    "url": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin treasury firms split on strategy amid market downturn",
-   "summary": "Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.",
-   "source": "Cointelegraph",
-   "ts": 1796681901,
-   "url": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_p",
-   "ad": false
-  },
-  {
-   "title": "Peter Tchir: Strategy's STRC Showing Stress After Quantum Selloff",
-   "summary": "Bitcoin Magazine Peter Tchir: Strategy's STRC Showing Stress After Quantum Selloff After Bitcoin's biggest liquidation on record, Peter Tchir of Academy Securities says digital asset treasury companies are \"a bit of a problem\" because they're leveraged to the trade. This post Peter Tchir: Strategy's STRC Showing Stress After…",
-   "source": "Bitcoin Magazine",
-   "ts": 1796679023,
-   "url": "https://bitcoinmagazine.com/videos/peter-tchir-strategys-strc-showing-stress-after-quantum-selloff",
-   "ad": false
-  },
-  {
-   "title": "Blackrock, Coinbase and Strategy Unite Behind Bitcoin Quantum Security Push",
-   "summary": "Blackrock, Coinbase, and Strategy back Bitcoin developers' post-quantum security initiative as draft proposals are expected in January 2027.",
-   "source": "Bitcoin.com News",
-   "ts": 1796679000,
-   "url": "https://news.bitcoin.com/finance/blackrock-coinbase-strategy-unite-behind-bitcoin-quantum-security-push/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-   "summary": "Heavy ETF outflows and weak demand cloud Bitcoin's recovery as investors await the Fed's final interest rate decision of the year.",
-   "source": "Cointelegraph",
-   "ts": 1796678508,
-   "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_ca",
-   "ad": false
-  },
-  {
-   "title": "Coinbase Gives $1 Million to Localhost Research for Quantum-Resistant Bitcoin Signatures",
-   "summary": "Coinbase (COIN) announced Monday that it will provide $1 million in funding and engineering support to Localhost Research, a nonprofit focused on developing quantum-resistant digital signatures for Bitcoin. This post Coinbase Gives $1 Million to Localhost Research for Quantum-Resistant Bitcoin Signatures first appeared on…",
-   "source": "Bitcoin Magazine",
-   "ts": 1796677816,
-   "url": "https://bitcoinmagazine.com/news/coinbase-gives-million-quantum-resistant",
-   "ad": false
-  },
-  {
-   "title": "$2 Billion in Dormant Bitcoin Woke Up Since Dec. 3–Only 9.7% Hit Exchanges",
-   "summary": "Kairos Research finds only 9.7% of 43,079 reactivated dormant BTC reached exchanges, as 17-year-old 50 BTC wallets keep waking.",
-   "source": "Bitcoin.com News",
-   "ts": 1796677200,
-   "url": "https://news.bitcoin.com/exchanges/2b-dormant-bitcoin-woke-up-since-dec-3-only-9-7-hit-exchanges/",
-   "ad": false
-  },
-  {
-   "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-   "summary": "Binance has moved more than 340,000 BTC into fresh addresses and pledged at least $10 million to help the crypto industry prepare for future threats from AI and quantum computing.",
-   "source": "Decrypt",
-   "ts": 1796675621,
-   "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
-   "ad": false
-  },
-  {
-   "title": "Elon Musk: Bitcoin Has 'Plenty of Time' to Beat AI Code Threat",
-   "summary": "Elon Musk says Bitcoin can beat AI cryptography risks \"by adding more bits\" as the asset rebounds.",
-   "source": "Bitcoin.com News",
-   "ts": 1796675400,
-   "url": "https://news.bitcoin.com/security/elon-musk-bitcoin-plenty-time-beat-ai-code-threat/",
-   "ad": false
-  },
-  {
-   "title": "Rob Hamilton: Why Freezing Satoshi's Coins Would be a Mistake",
-   "summary": "Bitcoin Magazine Rob Hamilton: Why Freezing Satoshi's Coins Would be a Mistake AnchorWatch CEO Rob Hamilton joins BMTV to game out how Bitcoin's post-quantum upgrade could unfold, from the \"fog of war\" around recent NSA and frontier AI lab warnings to the mining-economics game theory of attackers forming a cartel to bribe…",
-   "source": "Bitcoin Magazine",
-   "ts": 1796674501,
-   "url": "https://bitcoinmagazine.com/videos/rob-hamilton-why-freezing-satoshis-coins-would-be-a-mistake",
    "ad": false
   }
  ]

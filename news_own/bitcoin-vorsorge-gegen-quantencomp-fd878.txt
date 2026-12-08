@@ -1,0 +1,15 @@
+Bitcoin auf Quantencomputer vorbereiten
+
+Rob Hamilton hält Bitcoin derzeit für sicher, warnt aber vor Fortschritten bei Quantencomputern und Kryptografie. Ein Post-Quantum-Upgrade habe deshalb Priorität; entsprechende Software könnte seiner Einschätzung nach bereits vor Juni bereitstehen. Die Veröffentlichung des Upgrades und die Entscheidung über seine Aktivierung seien jedoch zwei getrennte Schritte.
+
+Warum Satoshis Coins unangetastet bleiben sollten
+
+Zu den diskutierten Vorschlägen zählen hashbasierte Signaturen und größere Schlüssel. Hamilton spricht sich dagegen aus, Satoshi Nakamotos Coins einzufrieren oder die Regeln anderweitig zu ihrem Schutz zu ändern. Die Coins sollten unangetastet bleiben, und moralische sowie rechtliche Prinzipien sollten kurzfristigen Kursinteressen vorgehen.
+
+Hamilton warnt zudem vor dem Risiko, dass mehrere Parteien offengelegte Schlüssel knacken, sich zu einem Kartell zusammenschließen und Miner bestechen könnten, um sich die Gelder anzueignen.
+
+Bitcoin-Adressen nicht wiederverwenden
+
+Als unmittelbare Vorsichtsmaßnahme sollten Bitcoin-Halter und Institutionen Adressen nicht wiederverwenden. Eine erneute Nutzung kann öffentliche Schlüssel offenlegen und damit das Risiko erhöhen.
+
+Dein Bitcoin-Miner für zu Hause
