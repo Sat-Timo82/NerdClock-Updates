@@ -1,8 +1,24 @@
 {
- "updated": 1796717318,
+ "updated": 1796762979,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Neue Details zur Gefahr für Bitcoin: Elliptische Kurven betroffen und Schwachstelle seit…",
+   "summary": "Neue Insiderberichte liefern Details zur Schwachstelle in der elliptischen Kurvenkryptografie, die bereits seit Oktober bekannt sein soll. Wie sicher ist Bitcoin?",
+   "source": "Blocktrainer",
+   "ts": 1796733770,
+   "url": "https://www.blocktrainer.de/blog/neue-details-zur-gefahr-fuer-bitcoin-elliptische-kurven-betroffen-und-schwachstelle-seit-oktober-bekannt",
+   "ad": false
+  },
+  {
+   "title": "Elon Musks Megafusion mit Tesla und SpaceX geplatzt: Was passiert mit 30.221 Bitcoin?",
+   "summary": "Der Zusammenschluss von Tesla und SpaceX hätte der größte Deal der Börsengeschichte werden können. Warum die Anleger unterschiedlich auf das Scheitern reagieren. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796724000,
+   "url": "https://www.btc-echo.de/news/elon-musks-megafusion-mit-tesla-und-spacex-geplatzt-was-passiert-mit-30-221-bitcoin-242208/",
+   "ad": false
+  },
   {
    "title": "Bitcoin ETFs locken wieder Käufer an: Nvidia-Aktie stürzt weiter ab",
    "summary": "Institutionelle Investoren nutzen die Angst am Krypto-Markt zum Einstieg. Bei Nvidia ein Bilanzproblem dagegen für erneute Unruhe. Source: BTC-ECHO BTC-ECHO",
@@ -65,22 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1796635812,
    "url": "https://www.btc-echo.de/news/bitcoin-in-gefahr-us-geheimdienst-nsa-will-ki-forschung-einschraenken-242157/",
-   "ad": false
-  },
-  {
-   "title": "Satoshis Bitcoin einfrieren? So denkt die Community laut einer ersten Umfrage darüber!",
-   "summary": "Soll man Satoshis Bitcoin einfrieren, um sie vor Quantencomputern zu schützen? Eine erste Umfrage zeigt, wie die Bitcoin-Community über eine Sperre denkt.",
-   "source": "Blocktrainer",
-   "ts": 1796634653,
-   "url": "https://www.blocktrainer.de/blog/satoshis-bitcoin-einfrieren-so-denkt-die-community-laut-einer-ersten-umfrage-darueber",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin erholt sich nach historischem Crash: Jetzt entscheidet die Fed",
-   "summary": "Entwarnung aus dem Silicon Valley und ein Short Squeeze treiben den Bitcoin-Kurs an. Doch zur Wochenmitte wartet schon die nächste Hürde. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796630790,
-   "url": "https://www.btc-echo.de/news/bitcoin-erholt-sich-nach-historischem-crash-jetzt-entscheidet-die-fed-242141/",
    "ad": false
   }
  ]

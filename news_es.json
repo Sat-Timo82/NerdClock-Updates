@@ -1,86 +1,86 @@
 {
- "updated": 1796717318,
+ "updated": 1796762979,
  "mode": "stichworte",
  "lang": "es",
  "items": [
   {
-   "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
-   "summary": "Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027.",
-   "source": "Cointelegraph",
-   "ts": 1796715829,
-   "url": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_in",
+   "title": "Jordi Visser: Bitcoin Isn't Going to Zero, but Quantum Fear Will Hit Banks",
+   "summary": "Visser-Labs founder Jordi Visser told Bitcoin Magazine TV that the Bitcoin community's response to the quantum threat has been \"shocking to me in terms of a good outcome,\" and that banks will have a much harder time adapting than bitcoin. This post Jordi Visser: Bitcoin Isn't Going to Zero, but Quantum Fear Will Hit Banks…",
+   "source": "Bitcoin Magazine",
+   "ts": 1796762791,
+   "url": "https://bitcoinmagazine.com/news/jordi-visser-bitcoin-isnt-going-to-zero",
    "ad": false
   },
   {
-   "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
-   "summary": "Analysts say the miner moved the bitcoin from legacy addresses to new ones to protect holdings against quantum threats.",
-   "source": "The Block",
-   "ts": 1796715505,
-   "url": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
-   "ad": false
-  },
-  {
-   "title": "Ten Bitcoin Developers Unveil Plan to Retire Bitcoin's Curve Design",
-   "summary": "Ten Bitcoin developers including Pieter Wuille propose a SHRINCS and P-521 output to move Bitcoin off secp256k1. Here's how it works.",
-   "source": "Bitcoin.com News",
-   "ts": 1796715000,
-   "url": "https://news.bitcoin.com/featured/ten-bitcoin-developers-unveil-plan-to-retire-bitcoins-curve-design/",
-   "ad": false
-  },
-  {
-   "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-   "summary": "BlackRock's Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses.",
-   "source": "Cointelegraph",
-   "ts": 1796709430,
-   "url": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=",
-   "ad": false
-  },
-  {
-   "title": "Musk says bitcoin holders needn't panic over quantum threats, BlackRock and others back…",
-   "summary": "In today's newsletter, Elon Musk says Bitcoin has 'plenty of time' to address cryptographic threats; BlackRock, Coinbase and Strategy back Bitcoin's quantum security push; and more.",
-   "source": "The Block",
-   "ts": 1796708400,
-   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoin",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin's cryptography",
-   "summary": "The proposal would introduce two new signature schemes and introduce a \"tripwire\" that disables one of them should its related elliptic curve also be broken.",
-   "source": "Cointelegraph",
-   "ts": 1796705855,
-   "url": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss_tag_bitcoin",
-   "ad": false
-  },
-  {
-   "title": "OKX Founder Rejects Turning Satoshi's Bitcoin Into Mining Rewards",
-   "summary": "OKX founder Star Xu opposes redistributing Bitcoin attributed to Satoshi Nakamoto to miners, raising a bigger question about ownership and Bitcoin's quantum upgrade.",
-   "source": "Bitcoinist",
-   "ts": 1796702849,
-   "url": "https://bitcoinist.com/satoshi-bitcoin-mining-rewards-okx/",
-   "ad": false
-  },
-  {
-   "title": "Polymarket Trader Loses $1.18M Betting Bitcoin Would Stay Above $45K",
-   "summary": "A Polymarket trader lost $1.18M betting bitcoin would not hit $45K, then sold a $40K bet near the bottom for a further $257K loss.",
-   "source": "Bitcoin.com News",
-   "ts": 1796702400,
-   "url": "https://news.bitcoin.com/price-predictions/polymarket-trader-loses-1-18m-betting-bitcoin-would-stay-above-45k/",
-   "ad": false
-  },
-  {
-   "title": "The Stupidest Bitcoin Sell-Off Is a Dire Warning to the Whole World",
-   "summary": "Bitcoin's sell-off exposes how rumors, fear, and information overload can destabilize markets and threaten global trust.",
-   "source": "Bitcoin.com News",
-   "ts": 1796684400,
-   "url": "https://news.bitcoin.com/opinion-and-analysis/stupidest-bitcoin-sell-off-dire-warning-whole-world/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
-   "summary": "An early miner could move more than $1 billion in Bitcoin, according to Galaxy, as separate research shows only 9.7% of recently reactivated dormant coins reached identified cryptocurrency exchange wallets.",
+   "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
+   "summary": "A group of developers wants to give Bitcoin wallets a backup way to spend coins if their proposed new security system eventually fails. Existing holdings are a separate problem, though.",
    "source": "Decrypt",
-   "ts": 1796682663,
-   "url": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+   "ts": 1796762162,
+   "url": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin ETFs Are Back in the Green With a $340 Million Boost From Fidelity",
+   "summary": "Bitcoin ETFs recorded $214 million in net inflows, led by Fidelity. Continued withdrawals from BlackRock and Ethereum funds raise doubts about the strength of the recovery.",
+   "source": "Bitcoinist",
+   "ts": 1796759225,
+   "url": "https://bitcoinist.com/bitcoin-etfs-214-million-inflows/",
+   "ad": false
+  },
+  {
+   "title": "Microsoft Floats Limits on AI That Can Break Encryption as Bitcoin Security Fears Mount",
+   "summary": "Microsoft is advocating government intervention and accelerated adoption of post-quantum cryptography following AI breakthroughs that rattled cryptocurrency markets.",
+   "source": "Bitcoin.com News",
+   "ts": 1796758200,
+   "url": "https://news.bitcoin.com/security/microsoft-floats-limits-ai-break-encryption-bitcoin-security-fears-mount/",
+   "ad": false
+  },
+  {
+   "title": "Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin's Post-Quantum Replacements",
+   "summary": "Anthropic has restricted Claude's cryptographic attack research amid growing AI-driven cybersecurity and post-quantum encryption concerns. This post Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin's Post-Quantum Replacements first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+   "source": "Bitcoin Magazine",
+   "ts": 1796757916,
+   "url": "https://bitcoinmagazine.com/news/anthropic-bans-claude-from-cryptography",
+   "ad": false
+  },
+  {
+   "title": "SEC Crypto Rules Set to Change How Wall Street Safeguards Your Bitcoin",
+   "summary": "The SEC has proposed new crypto custody and capital requirements that could change how traditional brokers handle Bitcoin and protect investors.",
+   "source": "Bitcoinist",
+   "ts": 1796755344,
+   "url": "https://bitcoinist.com/sec-crypto-rules-broker-dealers/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Price Battles $48K Resistance as Quantum Fears Give Way to Fed Jitters",
+   "summary": "Bitcoin faces resistance near $48,000 as traders brace for a Fed rate hike, despite easing quantum fears and $214 million in spot ETF inflows.",
+   "source": "Bitcoin.com News",
+   "ts": 1796751501,
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-battles-48k-resistance-as-quantum-fears-give-way-to-fed-jitters/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin consolidates near $47K as traders await Fed's tone on rates",
+   "summary": "Thin crypto liquidity could amplify volatility as traders await the Fed's rate decision and guidance, Talos warned.",
+   "source": "Cointelegraph",
+   "ts": 1796749319,
+   "url": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_par",
+   "ad": false
+  },
+  {
+   "title": "Satoshi's Bitcoin Remains Untouched as Forgery and Betting Disputes Erupt",
+   "summary": "Mononaut exposes a fabricated Satoshi bitcoin transaction as Polymarket faces a $20.88 million dispute over ancient bitcoin movements.",
+   "source": "Bitcoin.com News",
+   "ts": 1796747721,
+   "url": "https://news.bitcoin.com/featured/satoshis-bitcoin-remains-untouched-forgery-betting-disputes-erupt/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
+   "summary": "Bitcoin holders are sitting on record paper losses as the cryptocurrency trades below its 200-week exponential moving average for the second time this year, following a failed summer recovery attempt.",
+   "source": "Decrypt",
+   "ts": 1796746639,
+   "url": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
    "ad": false
   }
  ]
