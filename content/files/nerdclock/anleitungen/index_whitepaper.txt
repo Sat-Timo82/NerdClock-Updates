@@ -1,0 +1,6 @@
+whitepaper_de|Bitcoin Whitepaper|11|760|1265
+whitepaper_en|Bitcoin Whitepaper|9|760|1189
+whitepaper_fr|Bitcoin Whitepaper|11|760|1127
+whitepaper_es|Bitcoin Whitepaper|9|760|1223
+whitepaper_nl|Bitcoin Whitepaper|9|760|1065
+whitepaper_it|Bitcoin Whitepaper|11|760|1185
