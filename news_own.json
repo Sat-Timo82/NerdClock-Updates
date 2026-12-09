@@ -1,7 +1,23 @@
 {
- "updated": 1796794678,
+ "updated": 1796848863,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "gamestop-bitcoin-verkauf-komplette-3517b",
+   "title": "GameStop verkauft 3.858 BTC und steigt unter dem Kaufpreis aus Bitcoin aus",
+   "summary": "GameStop verkauft 3.858 BTC mit Verlust und beendet sein Bitcoin-Engagement. Die Verkäufe lagen rund 20 Prozent unter dem ursprünglichen Kaufpreis.",
+   "ts": 1796809004,
+   "url": "https://nerdminer.de/blogs/news/gamestop-bitcoin-verkauf-kompletter-ausstieg",
+   "author": "Yannic Fraebel"
+  },
+  {
+   "id": "krstic-gesteht-millionen-anlagebetrug",
+   "title": "62-Millionen-Dollar-Krypto-Betrug: Drahtbetrugs-Komplott-Architekt bekennt sich schuldig",
+   "summary": "Kristijan Krstic gesteht seine Rolle in einem internationalen Krypto- und Binary-Options-Betrug mit rund 62 Millionen Dollar Schaden.",
+   "ts": 1796780098,
+   "url": "https://nerdminer.de/blogs/news/krstic-gesteht-millionen-anlagebetrug",
+   "author": "Micah Zimmerman Deutsche Übersetzung…"
+  },
   {
    "id": "us-arbeitsministerium-401k-regel-b-d84bb",
    "title": "US-Arbeitsministerium öffnet 401(k)-Pläne für Bitcoin – BTC fällt 25 %",
@@ -225,22 +241,6 @@
    "ts": 1796073540,
    "url": "https://nerdminer.de/blogs/news/bitcoin-faellt-2-prozent-waehrend-tech-aktien-erholen",
    "author": "Yannic Fraebel"
-  },
-  {
-   "id": "strategy-kauft-1195-bitcoin",
-   "title": "Strategy kauft 1.195 BTC für 59.842 US-Dollar – MSCI-Ausstieg belastet",
-   "summary": "Strategy stockt seine Bitcoin-Bestände um 1.195 BTC auf, während der MSCI-Ausstieg Milliarden an passiven Verkäufen auslösen könnte.",
-   "ts": 1796061663,
-   "url": "https://nerdminer.de/blogs/news/strategy-kauft-1195-bitcoin",
-   "author": "Yannic Fraebel"
-  },
-  {
-   "id": "novatech-gruender-1-37-milliarden--4bf34",
-   "title": "New York erlässt $1,37 Mrd. Urteil gegen NovaTech-Crypto-Ponzi-Gründer",
-   "summary": "New York verurteilt NovaTech-Gründer zu $1,37 Mrd. für Crypto-Ponzi: Wallet-Transfers, CoinPayments und haitianische Communities betroffen.",
-   "ts": 1795807917,
-   "url": "https://nerdminer.de/blogs/news/novatech-gruender-1-37-milliarden-ponzi-urteil-ny",
-   "author": "Micah Zimmerman Deutsche Übersetzung…"
   }
  ]
 }

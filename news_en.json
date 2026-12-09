@@ -1,86 +1,86 @@
 {
- "updated": 1796794678,
+ "updated": 1796848863,
  "mode": "stichworte",
  "lang": "en",
  "items": [
   {
-   "title": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline…",
-   "summary": "In today's newsletter, Anthropic bans use of Claude to develop new ways to break cryptography; Bitcoin developers outline post-quantum upgrade plans; and more.",
+   "title": "Bitcoin Price Slips Below $50K After Fed Rate Hike as Crypto Liquidations Top $471M",
+   "summary": "Bitcoin slipped below $50,000 after the Fed's 25-basis-point rate hike as crypto liquidations topped $471 million and quantum security concerns persisted.",
+   "source": "Bitcoin.com News",
+   "ts": 1796845394,
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-slips-below-50k-after-fed-rate-hike-crypto-liquidations-471m/",
+   "ad": false
+  },
+  {
+   "title": "CryptoQuant says bitcoin's price outlook depends on progress toward quantum resistance",
+   "summary": "BTC's outlook will largely depend on how much progress its devs and users make in moving to quantum-resistant cryptography, CryptoQuant said.",
    "source": "The Block",
-   "ts": 1796793900,
-   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-4",
+   "ts": 1796845269,
+   "url": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685",
    "ad": false
   },
   {
-   "title": "GameStop Dumps $329 Million in Bitcoin, Selling Nearly 20% Below Cost",
-   "summary": "GameStop has exited its entire Bitcoin position after selling 3,858 BTC for $328.7 million, nearly 20% below its original average purchase price.",
-   "source": "Bitcoinist",
-   "ts": 1796792038,
-   "url": "https://bitcoinist.com/gamestop-bitcoin-sale/",
+   "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+   "summary": "The Federal Reserve raised borrowing costs at its final meeting of 2026 despite President Donald Trump's calls for lower interest rates, as inflation remains well above the central bank's target.",
+   "source": "Decrypt",
+   "ts": 1796843407,
+   "url": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
    "ad": false
   },
   {
-   "title": "Satoshi Coins: OKX CEO Slams Dormant Bitcoin Redistribution Plan",
-   "summary": "OKX CEO Star Xu slams proposals to redistribute dormant bitcoin to miners, backing a quantum-resistant upgrade that preserves existing property rights.",
-   "source": "Bitcoin.com News",
-   "ts": 1796790600,
-   "url": "https://news.bitcoin.com/featured/satoshi-coins-okx-ceo-slams-dormant-bitcoin-redistribution-plan/",
-   "ad": false
-  },
-  {
-   "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
-   "summary": "The video game retailer liquidated its entire bitcoin treasury during the quarter ended Oct. 31, selling roughly 3,858 BTC for $328.7 million.",
-   "source": "The Block",
-   "ts": 1796789668,
-   "url": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Whale Alert: $200 Million Moves Out of FalconX and Binance",
-   "summary": "Two Bitcoin wallets received over $200 million in BTC, while repeated Binance withdrawals point to possible accumulation during the market downturn.",
-   "source": "Bitcoinist",
-   "ts": 1796787348,
-   "url": "https://bitcoinist.com/bitcoin-whale-falconx-binance-200-million/",
-   "ad": false
-  },
-  {
-   "title": "US Finalizes Landmark 401(k) Rule Easing Barriers to Bitcoin Investments",
-   "summary": "The U.S. Labor Department finalizes a 401(k) safe harbor rule, easing legal barriers to bitcoin investments in an $11 trillion retirement market.",
-   "source": "Bitcoin.com News",
-   "ts": 1796783400,
-   "url": "https://news.bitcoin.com/regulation-and-legal/us-finalizes-landmark-401-k-rule-easing-barriers-to-bitcoin-investments/",
-   "ad": false
-  },
-  {
-   "title": "Gamestop Exits Bitcoin Entirely With $328.7M in Cash Sales",
-   "summary": "Gamestop exits its bitcoin position with $328.7 million in cash sales and covered-call settlements, while its Ebay stake reaches $5.28 billion.",
-   "source": "Bitcoin.com News",
-   "ts": 1796777556,
-   "url": "https://news.bitcoin.com/crypto-news/gamestop-exits-bitcoin-entirely-with-328-7m-in-cash-sales/",
-   "ad": false
-  },
-  {
-   "title": "Ionic Digital Sells All 2,991 Bitcoin for $175M to Fund AI Data Centers",
-   "summary": "Bitcoin mining firm Ionic Digital has liquidated its entire bitcoin treasury for $175 million as it accelerates its transition into artificial intelligence data centers. The Nasdaq-listed company plans to exit crypto mining entirely once its remaining facilities are converted. Key TakeawaysIonic Digital sold 2,991 BTC for…",
-   "source": "Bitcoin.com News",
-   "ts": 1796773200,
-   "url": "https://news.bitcoin.com/finance/ionic-digital-sells-all-2991-bitcoin-175m-fund-ai-data-centers/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin: The Whales Have Arrived",
-   "summary": "Bitcoin Magazine Bitcoin: The Whales Have Arrived Did whales really buy the Bitcoin crash? This post Bitcoin: The Whales Have Arrived first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "title": "Why Satoshi's Coins Should NEVER Be Frozen | David Bailey",
+   "summary": "Bitcoin Magazine Why Satoshi's Coins Should NEVER Be Frozen | David Bailey Should Satoshi's coins be frozen? This post Why Satoshi's Coins Should NEVER Be Frozen | David Bailey first appeared on Bitcoin Magazine and is written by Patrick Green .",
    "source": "Bitcoin Magazine",
-   "ts": 1796771718,
-   "url": "https://bitcoinmagazine.com/videos/bitcoin-the-whales-have-arrived",
+   "ts": 1796843129,
+   "url": "https://bitcoinmagazine.com/videos/why-satoshis-coins-should-never-be-frozen-david-bailey",
    "ad": false
   },
   {
-   "title": "2 Rare 100 BTC Casascius Bars Peeled Amid Wave of Dormant Bitcoin Spends",
-   "summary": "Casascius physical bitcoin redemptions reach 268.1 BTC worth $12.58 million in December, eclipsing October and November's combined volume",
+   "title": "Satoshi-Era Miner Returns With Vintage May 2009 Bitcoin as Transfers Top $1B",
+   "summary": "Bitcoin's ancient miner returns as research uncovers its early trading history, and December's dormant BTC movements eclipse $1.36 billion.",
    "source": "Bitcoin.com News",
-   "ts": 1796768400,
-   "url": "https://news.bitcoin.com/featured/2-rare-100-btc-casascius-bars-peeled-amid-wave-old-school-bitcoin-spends/",
+   "ts": 1796840885,
+   "url": "https://news.bitcoin.com/featured/satoshi-era-miner-returns-vintage-may-2009-bitcoin-transfers-top-1b/",
+   "ad": false
+  },
+  {
+   "title": "Clavicular Claims He Knows Bitcoin Creator Satoshi Nakamoto's Identity, Promises Reveal",
+   "summary": "Looksmaxxing influencer Clavicular claims he knows Satoshi Nakamoto's identity and promises a public revelation within two weeks, offering no evidence.",
+   "source": "Bitcoin.com News",
+   "ts": 1796836800,
+   "url": "https://news.bitcoin.com/featured/clavicular-claims-knows-bitcoin-creator-satoshi-nakamotos-identity-promises-reveal/",
+   "ad": false
+  },
+  {
+   "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
+   "summary": "Crypto Twitter gave Cloudflare CEO Matthew Prince a taste of his own medicine, spreading bogus hack rumors as the company's shares fell more than 5% before the opening bell.",
+   "source": "Decrypt",
+   "ts": 1796836744,
+   "url": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
+   "ad": false
+  },
+  {
+   "title": "Coinbase now offers stock rewards on credit card purchases, expanding beyond bitcoin",
+   "summary": "Coinbase has expanded its Coinbase One credit card rewards beyond bitcoin, allowing users to earn stocks, cash or other supported crypto.",
+   "source": "The Block",
+   "ts": 1796835600,
+   "url": "https://www.theblock.co/news/business/2026-12-09-coinbase-stock-rewards-one-credit-card-bitcoin-452656",
+   "ad": false
+  },
+  {
+   "title": "Google Researchers Say Quantum Computers Could Crack Bitcoin Keys in 21 Seconds",
+   "summary": "New Google research suggests quantum attacks against Bitcoin could be more than 12 times faster than previously estimated, adding urgency to efforts to safeguard cryptocurrency networks.",
+   "source": "Bitcoin.com News",
+   "ts": 1796833200,
+   "url": "https://news.bitcoin.com/security/google-researchers-quantum-computers-could-crack-bitcoin-keys-21-seconds/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin ETFs Pull in $632M in First Back-to-Back Gains Since October",
+   "summary": "Bitcoin ETFs attracted $418.13 million on Tuesday, their strongest daily inflow since Oct. 21 and first consecutive gains since late October.",
+   "source": "Bitcoin.com News",
+   "ts": 1796829857,
+   "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-pull-632m-first-back-back-gains-since-october/",
    "ad": false
   }
  ]

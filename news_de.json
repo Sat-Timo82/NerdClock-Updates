@@ -1,86 +1,86 @@
 {
- "updated": 1796794678,
+ "updated": 1796848863,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Federal Reserve hebt den Leitzins an und prognostiziert weitere Zinsanhebungen – Wie reagiert…",
+   "summary": "Die Federal Reserve hat den Leitzins um 25 Basispunkte angehoben und signalisiert zwei weitere Zinserhöhungen für 2027. Bitcoin schwächelt in erster Reaktion.",
+   "source": "Blocktrainer",
+   "ts": 1796846700,
+   "url": "https://www.blocktrainer.de/blog/federal-reserve-hebt-den-leitzins-an-und-prognostiziert-weitere-zinsanhebungen-wie-reagiert-bitcoin",
+   "ad": false
+  },
+  {
+   "title": "Fed erhöht den Leitzins erneut: Bitcoin rutscht unter 50.000 US-Dollar",
+   "summary": "Die Notenbanker rechnen für 2027 mit zwei weiteren Zinsschritten. Das hatte der Markt so nicht erwartet, und auch Bitcoin bekommt es zu spüren. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796843389,
+   "url": "https://www.btc-echo.de/news/fed-erhoeht-den-leitzins-erneut-bitcoin-rutscht-unter-50-000-us-dollar-242334/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin-Prognose: Ist der Turnaround vor der Fed-Entscheidung nachhaltig?",
+   "summary": "Bitcoin (BTC) versucht einen Befreiungsschlag. Kann der Kurs von der FED-Leitzinsentscheidung profitieren? Folgende Chartmarken stehen im Fokus. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796839200,
+   "url": "https://www.btc-echo.de/news/bitcoin-prognose-ist-der-turnaround-nachhaltig-242319/",
+   "ad": false
+  },
+  {
+   "title": "Lohnt sich Bitcoin Mining noch? Das zeigen die Zahlen der Miner",
+   "summary": "Der Hashprice fällt auf ein Rekordtief und mit Ionic Digital verkauft ein weiterer Miner all seine Bitcoin. Wie es um die Branche steht und wer an der Börse jetzt die Nase vorn hat. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796832000,
+   "url": "https://www.btc-echo.de/news/lohnt-sich-bitcoin-mining-noch-das-zeigen-die-zahlen-der-miner-242228/",
+   "ad": false
+  },
+  {
+   "title": "150 Millionen US-Dollar Verlust: GameStop hat die Bitcoin-Position aufgelöst",
+   "summary": "GameStop hat gemeldet, Bitcoin verkauft zu haben. Die BTC-Strategie wurde damit komplett beendet. Eine Kapitulation während des Crashs war es aber nicht.",
+   "source": "Blocktrainer",
+   "ts": 1796819492,
+   "url": "https://www.blocktrainer.de/blog/gamestop-hat-bitcoin-verkauft",
+   "ad": false
+  },
+  {
+   "title": "1 Million Follower und 1 Million Dollar? Adam Back bekräftigt Bitcoin-Prognose",
+   "summary": "Krypto-Veteran Adam Back nutzte die jüngste Panik für Käufe und bekräftigt seine Prognose. Wann sieht er Bitcoin bei 1 Million Dollar? Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796817443,
+   "url": "https://www.btc-echo.de/news/1-million-follower-und-1-million-dollar-adam-back-bekraeftigt-bitcoin-prognose-242296/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin mit Hebel: Wann sich der Kauf auf Kredit wirklich auszahlen könnte",
+   "summary": "Bitcoin ist so günstig wie lange nicht mehr. Könnte sich ein Kauf auf Kredit gerade jetzt auszahlen? Nicole Nowak erklärt, wann der Einsatz von Fremdkapital sinnvoll ist und welche Risiken Anleger dabei eingehen. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796810400,
+   "url": "https://www.btc-echo.de/news/bitcoin-preissturz-jetzt-mit-hebel-rendite-maximieren-242276/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin-Entwickler reagieren auf Kritik: Bewährte Kryptografie bleibt Teil des Upgrade-Plans!",
+   "summary": "Bitcoin-Entwickler reagieren auf Kritik und überarbeiten ihren Entwurf für ein Kryptografie-Upgrade. Die bewährte Kurve secp256k1 bleibt als Option erhalten.",
+   "source": "Blocktrainer",
+   "ts": 1796808715,
+   "url": "https://www.blocktrainer.de/blog/bitcoin-entwickler-reagieren-auf-kritik-bewaehrte-kryptografie-bleibt-teil-des-upgrade-plans",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin fängt sich nach Quanten-Panik: Jetzt richtet sich der Blick auf die Fed",
+   "summary": "Nach der Quanten-Panik stabilisiert sich der Bitcoin-Kurs bei 48.000 US-Dollar. Was bringt der Fed-Zinsentscheid heute Abend für Anleger? Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796805374,
+   "url": "https://www.btc-echo.de/news/bitcoin-faengt-sich-nach-quanten-panik-jetzt-richtet-sich-der-blick-auf-die-fed-242282/",
+   "ad": false
+  },
   {
    "title": "USA öffnen die betriebliche Altersvorsorge für Bitcoin-Fonds",
    "summary": "Fast elf Billionen US-Dollar liegen in amerikanischen 401(k)-Plänen, und Washington macht den Weg für alternative Anlagen frei. Der Zeitpunkt könnte kaum ungünstiger sein, und ein entscheidender Haken bleibt. Source: BTC-ECHO BTC-ECHO",
    "source": "BTC-ECHO",
    "ts": 1796787000,
    "url": "https://www.btc-echo.de/news/usa-oeffnen-die-betriebliche-altersvorsorge-fuer-bitcoin-fonds-242279/",
-   "ad": false
-  },
-  {
-   "title": "\"Inverse Schaaf Index\": Markiert dieser EZB-Berater erneut den Bitcoin-Boden?",
-   "summary": "Ein EZB-Berater erklärt Bitcoin erneut für gescheitert, und Anleger werten das als Kaufsignal. Warum die Szene Jürgen Schaaf längst als Bodenindikator handelt und was seine bisherige Trefferquote verrät. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796785200,
-   "url": "https://www.btc-echo.de/news/markiert-dieser-ezb-berater-erneut-den-bitcoin-boden-242223/",
-   "ad": false
-  },
-  {
-   "title": "Neue Details zur Gefahr für Bitcoin: Elliptische Kurven betroffen und Schwachstelle seit…",
-   "summary": "Neue Insiderberichte liefern Details zur Schwachstelle in der elliptischen Kurvenkryptografie, die bereits seit Oktober bekannt sein soll. Wie sicher ist Bitcoin?",
-   "source": "Blocktrainer",
-   "ts": 1796733770,
-   "url": "https://www.blocktrainer.de/blog/neue-details-zur-gefahr-fuer-bitcoin-elliptische-kurven-betroffen-und-schwachstelle-seit-oktober-bekannt",
-   "ad": false
-  },
-  {
-   "title": "Elon Musks Megafusion mit Tesla und SpaceX geplatzt: Was passiert mit 30.221 Bitcoin?",
-   "summary": "Der Zusammenschluss von Tesla und SpaceX hätte der größte Deal der Börsengeschichte werden können. Warum die Anleger unterschiedlich auf das Scheitern reagieren. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796724000,
-   "url": "https://www.btc-echo.de/news/elon-musks-megafusion-mit-tesla-und-spacex-geplatzt-was-passiert-mit-30-221-bitcoin-242208/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin ETFs locken wieder Käufer an: Nvidia-Aktie stürzt weiter ab",
-   "summary": "Institutionelle Investoren nutzen die Angst am Krypto-Markt zum Einstieg. Bei Nvidia ein Bilanzproblem dagegen für erneute Unruhe. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796715025,
-   "url": "https://www.btc-echo.de/news/bitcoin-etfs-locken-wieder-kaeufer-an-nvidia-aktie-stuerzt-weiter-ab-242204/",
-   "ad": false
-  },
-  {
-   "title": "Gibt es für Bitcoin doch noch Hoffnung? Das spricht gegen die Quanten-Panik",
-   "summary": "Der Markt preist das Quantenrisiko ein, als stünde der Angriff bevor. Dabei liegen inzwischen Zahlen vor, die beziffern, wie groß die Angriffsfläche bei Bitcoin wirklich ist. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796698800,
-   "url": "https://www.btc-echo.de/news/gibt-es-fuer-bitcoin-doch-noch-hoffnung-das-spricht-gegen-die-quanten-panik-242166/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Entwickler liefern: Erster konkreter Entwurf für ein umfassendes Kryptografie-Upgrade!",
-   "summary": "Bitcoin-Entwickler liefern erste Ergebnisse und präsentieren einen ersten konkreten Entwurf für ein Kryptografie-Upgrade. Mit P-521, SHRINCS & Notfallmechanismus.",
-   "source": "Blocktrainer",
-   "ts": 1796688847,
-   "url": "https://www.blocktrainer.de/blog/erster-konkreter-entwurf-fuer-ein-umfassendes-kryptografie-upgrade",
-   "ad": false
-  },
-  {
-   "title": "\"Bitcoin war schon immer ein Risiko-Asset\": Arthur Hayes über Crash-Gefahr, KI und Hebel",
-   "summary": "Warum fällt Bitcoin, wenn die Märkte wackeln? Arthur Hayes hat eine unbequeme Antwort. Im Interview mit BTC-ECHO erklärt der BitMEX-Mitgründer außerdem, wohin die Liquidität geflossen ist und was Anleger jetzt vermeiden sollten. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796666400,
-   "url": "https://www.btc-echo.de/news/arthur-hayes-was-der-bitcoin-crash-bedeutet-242164/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin aus der Satoshi-Ära: 648 Millionen US-Dollar in Bewegung",
-   "summary": "Seit Tagen wandern Mining-Belohnungen aus den ersten beiden Bitcoin-Jahren auf neue Adressen. Was steckt dahinter? Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796659200,
-   "url": "https://www.btc-echo.de/news/bitcoin-aus-der-satoshi-aera-648-millionen-us-dollar-in-bewegung-242163/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Schock: 15,7 Milliarden US-Dollar an realisierten Verlusten innerhalb von drei Tagen",
-   "summary": "Bitcoin-Halter haben innerhalb von drei Tagen 15,7 Milliarden US-Dollar an Verlusten realisiert. Bitwise sieht jetzt Anzeichen für eine Erschöpfung der Verkäufer.",
-   "source": "Blocktrainer",
-   "ts": 1796655071,
-   "url": "https://www.blocktrainer.de/blog/bitcoin-schock-157-milliarden-us-dollar-an-realisierten-verlusten-innerhalb-von-drei-tagen",
    "ad": false
   }
  ]
