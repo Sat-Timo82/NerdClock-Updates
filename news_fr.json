@@ -1,86 +1,86 @@
 {
- "updated": 1796762979,
+ "updated": 1796794678,
  "mode": "stichworte",
  "lang": "fr",
  "items": [
   {
-   "title": "Jordi Visser: Bitcoin Isn't Going to Zero, but Quantum Fear Will Hit Banks",
-   "summary": "Visser-Labs founder Jordi Visser told Bitcoin Magazine TV that the Bitcoin community's response to the quantum threat has been \"shocking to me in terms of a good outcome,\" and that banks will have a much harder time adapting than bitcoin. This post Jordi Visser: Bitcoin Isn't Going to Zero, but Quantum Fear Will Hit Banks…",
-   "source": "Bitcoin Magazine",
-   "ts": 1796762791,
-   "url": "https://bitcoinmagazine.com/news/jordi-visser-bitcoin-isnt-going-to-zero",
+   "title": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline…",
+   "summary": "In today's newsletter, Anthropic bans use of Claude to develop new ways to break cryptography; Bitcoin developers outline post-quantum upgrade plans; and more.",
+   "source": "The Block",
+   "ts": 1796793900,
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-4",
    "ad": false
   },
   {
-   "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
-   "summary": "A group of developers wants to give Bitcoin wallets a backup way to spend coins if their proposed new security system eventually fails. Existing holdings are a separate problem, though.",
-   "source": "Decrypt",
-   "ts": 1796762162,
-   "url": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin ETFs Are Back in the Green With a $340 Million Boost From Fidelity",
-   "summary": "Bitcoin ETFs recorded $214 million in net inflows, led by Fidelity. Continued withdrawals from BlackRock and Ethereum funds raise doubts about the strength of the recovery.",
+   "title": "GameStop Dumps $329 Million in Bitcoin, Selling Nearly 20% Below Cost",
+   "summary": "GameStop has exited its entire Bitcoin position after selling 3,858 BTC for $328.7 million, nearly 20% below its original average purchase price.",
    "source": "Bitcoinist",
-   "ts": 1796759225,
-   "url": "https://bitcoinist.com/bitcoin-etfs-214-million-inflows/",
+   "ts": 1796792038,
+   "url": "https://bitcoinist.com/gamestop-bitcoin-sale/",
    "ad": false
   },
   {
-   "title": "Microsoft Floats Limits on AI That Can Break Encryption as Bitcoin Security Fears Mount",
-   "summary": "Microsoft is advocating government intervention and accelerated adoption of post-quantum cryptography following AI breakthroughs that rattled cryptocurrency markets.",
+   "title": "Satoshi Coins: OKX CEO Slams Dormant Bitcoin Redistribution Plan",
+   "summary": "OKX CEO Star Xu slams proposals to redistribute dormant bitcoin to miners, backing a quantum-resistant upgrade that preserves existing property rights.",
    "source": "Bitcoin.com News",
-   "ts": 1796758200,
-   "url": "https://news.bitcoin.com/security/microsoft-floats-limits-ai-break-encryption-bitcoin-security-fears-mount/",
+   "ts": 1796790600,
+   "url": "https://news.bitcoin.com/featured/satoshi-coins-okx-ceo-slams-dormant-bitcoin-redistribution-plan/",
    "ad": false
   },
   {
-   "title": "Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin's Post-Quantum Replacements",
-   "summary": "Anthropic has restricted Claude's cryptographic attack research amid growing AI-driven cybersecurity and post-quantum encryption concerns. This post Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin's Post-Quantum Replacements first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
-   "source": "Bitcoin Magazine",
-   "ts": 1796757916,
-   "url": "https://bitcoinmagazine.com/news/anthropic-bans-claude-from-cryptography",
+   "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
+   "summary": "The video game retailer liquidated its entire bitcoin treasury during the quarter ended Oct. 31, selling roughly 3,858 BTC for $328.7 million.",
+   "source": "The Block",
+   "ts": 1796789668,
+   "url": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
    "ad": false
   },
   {
-   "title": "SEC Crypto Rules Set to Change How Wall Street Safeguards Your Bitcoin",
-   "summary": "The SEC has proposed new crypto custody and capital requirements that could change how traditional brokers handle Bitcoin and protect investors.",
+   "title": "Bitcoin Whale Alert: $200 Million Moves Out of FalconX and Binance",
+   "summary": "Two Bitcoin wallets received over $200 million in BTC, while repeated Binance withdrawals point to possible accumulation during the market downturn.",
    "source": "Bitcoinist",
-   "ts": 1796755344,
-   "url": "https://bitcoinist.com/sec-crypto-rules-broker-dealers/",
+   "ts": 1796787348,
+   "url": "https://bitcoinist.com/bitcoin-whale-falconx-binance-200-million/",
    "ad": false
   },
   {
-   "title": "Bitcoin Price Battles $48K Resistance as Quantum Fears Give Way to Fed Jitters",
-   "summary": "Bitcoin faces resistance near $48,000 as traders brace for a Fed rate hike, despite easing quantum fears and $214 million in spot ETF inflows.",
+   "title": "US Finalizes Landmark 401(k) Rule Easing Barriers to Bitcoin Investments",
+   "summary": "The U.S. Labor Department finalizes a 401(k) safe harbor rule, easing legal barriers to bitcoin investments in an $11 trillion retirement market.",
    "source": "Bitcoin.com News",
-   "ts": 1796751501,
-   "url": "https://news.bitcoin.com/market-updates/bitcoin-battles-48k-resistance-as-quantum-fears-give-way-to-fed-jitters/",
+   "ts": 1796783400,
+   "url": "https://news.bitcoin.com/regulation-and-legal/us-finalizes-landmark-401-k-rule-easing-barriers-to-bitcoin-investments/",
    "ad": false
   },
   {
-   "title": "Bitcoin consolidates near $47K as traders await Fed's tone on rates",
-   "summary": "Thin crypto liquidity could amplify volatility as traders await the Fed's rate decision and guidance, Talos warned.",
-   "source": "Cointelegraph",
-   "ts": 1796749319,
-   "url": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_par",
-   "ad": false
-  },
-  {
-   "title": "Satoshi's Bitcoin Remains Untouched as Forgery and Betting Disputes Erupt",
-   "summary": "Mononaut exposes a fabricated Satoshi bitcoin transaction as Polymarket faces a $20.88 million dispute over ancient bitcoin movements.",
+   "title": "Gamestop Exits Bitcoin Entirely With $328.7M in Cash Sales",
+   "summary": "Gamestop exits its bitcoin position with $328.7 million in cash sales and covered-call settlements, while its Ebay stake reaches $5.28 billion.",
    "source": "Bitcoin.com News",
-   "ts": 1796747721,
-   "url": "https://news.bitcoin.com/featured/satoshis-bitcoin-remains-untouched-forgery-betting-disputes-erupt/",
+   "ts": 1796777556,
+   "url": "https://news.bitcoin.com/crypto-news/gamestop-exits-bitcoin-entirely-with-328-7m-in-cash-sales/",
    "ad": false
   },
   {
-   "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
-   "summary": "Bitcoin holders are sitting on record paper losses as the cryptocurrency trades below its 200-week exponential moving average for the second time this year, following a failed summer recovery attempt.",
-   "source": "Decrypt",
-   "ts": 1796746639,
-   "url": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
+   "title": "Ionic Digital Sells All 2,991 Bitcoin for $175M to Fund AI Data Centers",
+   "summary": "Bitcoin mining firm Ionic Digital has liquidated its entire bitcoin treasury for $175 million as it accelerates its transition into artificial intelligence data centers. The Nasdaq-listed company plans to exit crypto mining entirely once its remaining facilities are converted. Key TakeawaysIonic Digital sold 2,991 BTC for…",
+   "source": "Bitcoin.com News",
+   "ts": 1796773200,
+   "url": "https://news.bitcoin.com/finance/ionic-digital-sells-all-2991-bitcoin-175m-fund-ai-data-centers/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin: The Whales Have Arrived",
+   "summary": "Bitcoin Magazine Bitcoin: The Whales Have Arrived Did whales really buy the Bitcoin crash? This post Bitcoin: The Whales Have Arrived first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "source": "Bitcoin Magazine",
+   "ts": 1796771718,
+   "url": "https://bitcoinmagazine.com/videos/bitcoin-the-whales-have-arrived",
+   "ad": false
+  },
+  {
+   "title": "2 Rare 100 BTC Casascius Bars Peeled Amid Wave of Dormant Bitcoin Spends",
+   "summary": "Casascius physical bitcoin redemptions reach 268.1 BTC worth $12.58 million in December, eclipsing October and November's combined volume",
+   "source": "Bitcoin.com News",
+   "ts": 1796768400,
+   "url": "https://news.bitcoin.com/featured/2-rare-100-btc-casascius-bars-peeled-amid-wave-old-school-bitcoin-spends/",
    "ad": false
   }
  ]

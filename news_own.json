@@ -1,7 +1,15 @@
 {
- "updated": 1796762979,
+ "updated": 1796794678,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "us-arbeitsministerium-401k-regel-b-d84bb",
+   "title": "US-Arbeitsministerium öffnet 401(k)-Pläne für Bitcoin – BTC fällt 25 %",
+   "summary": "Neue US-Regel ermöglicht Bitcoin-Exposure in 401(k)-Plänen und öffnet potenziell 11 Billionen US-Dollar an Altersvorsorgegeldern.",
+   "ts": 1796760310,
+   "url": "https://nerdminer.de/blogs/news/us-arbeitsministerium-401k-regel-bitcoin-anlagen",
+   "author": "Yannic Fraebel"
+  },
   {
    "id": "bitcoin-vorsorge-gegen-quantencomp-fd878",
    "title": "Rob Hamilton: Warum das Einfrieren von Satoshis Bitcoin ein Fehler wäre",
@@ -233,14 +241,6 @@
    "ts": 1795807917,
    "url": "https://nerdminer.de/blogs/news/novatech-gruender-1-37-milliarden-ponzi-urteil-ny",
    "author": "Micah Zimmerman Deutsche Übersetzung…"
-  },
-  {
-   "id": "abraxas-capital-zieht-21520-bitcoi-dfeb5",
-   "title": "Abraxas Capital zieht 21.520 Bitcoin ab – BTC nahe 60.000 US-Dollar",
-   "summary": "Abraxas Capital transferierte 21.520 BTC im Wert von 1,285 Mrd. US-Dollar von Exchanges. Was hinter den Bitcoin-Bewegungen steckt.",
-   "ts": 1795800428,
-   "url": "https://nerdminer.de/blogs/news/abraxas-capital-zieht-21520-bitcoin-von-krypto-borsen-ab",
-   "author": "Yannic Fraebel"
   }
  ]
 }

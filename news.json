@@ -1,8 +1,24 @@
 {
- "updated": 1796762979,
+ "updated": 1796794678,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "USA öffnen die betriebliche Altersvorsorge für Bitcoin-Fonds",
+   "summary": "Fast elf Billionen US-Dollar liegen in amerikanischen 401(k)-Plänen, und Washington macht den Weg für alternative Anlagen frei. Der Zeitpunkt könnte kaum ungünstiger sein, und ein entscheidender Haken bleibt. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796787000,
+   "url": "https://www.btc-echo.de/news/usa-oeffnen-die-betriebliche-altersvorsorge-fuer-bitcoin-fonds-242279/",
+   "ad": false
+  },
+  {
+   "title": "\"Inverse Schaaf Index\": Markiert dieser EZB-Berater erneut den Bitcoin-Boden?",
+   "summary": "Ein EZB-Berater erklärt Bitcoin erneut für gescheitert, und Anleger werten das als Kaufsignal. Warum die Szene Jürgen Schaaf längst als Bodenindikator handelt und was seine bisherige Trefferquote verrät. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796785200,
+   "url": "https://www.btc-echo.de/news/markiert-dieser-ezb-berater-erneut-den-bitcoin-boden-242223/",
+   "ad": false
+  },
   {
    "title": "Neue Details zur Gefahr für Bitcoin: Elliptische Kurven betroffen und Schwachstelle seit…",
    "summary": "Neue Insiderberichte liefern Details zur Schwachstelle in der elliptischen Kurvenkryptografie, die bereits seit Oktober bekannt sein soll. Wie sicher ist Bitcoin?",
@@ -65,22 +81,6 @@
    "source": "Blocktrainer",
    "ts": 1796655071,
    "url": "https://www.blocktrainer.de/blog/bitcoin-schock-157-milliarden-us-dollar-an-realisierten-verlusten-innerhalb-von-drei-tagen",
-   "ad": false
-  },
-  {
-   "title": "24 Milliarden im Minus mit Bitcoin: Wofür Michael Saylor sein Geld jetzt ausgibt",
-   "summary": "Die frisch gekauften Münzen stehen schon wieder im Minus und der Gesamtbestand sogar rund 38 Prozent unter dem Einstandspreis. Michael Saylor kauft trotzdem weiter zu, wenn auch anders als gewohnt. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796651947,
-   "url": "https://www.btc-echo.de/news/24-milliarden-im-minus-mit-bitcoin-wofuer-michael-saylor-sein-geld-jetzt-ausgibt-242191/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin in Gefahr? US-Geheimdienst NSA will KI-Forschung einschränken",
-   "summary": "Forscher könnten bald eine staatliche Freigabe brauchen, um Verschlüsselung zu testen. Google hat seine Arbeit bereits auf Eis gelegt. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796635812,
-   "url": "https://www.btc-echo.de/news/bitcoin-in-gefahr-us-geheimdienst-nsa-will-ki-forschung-einschraenken-242157/",
    "ad": false
   }
  ]
