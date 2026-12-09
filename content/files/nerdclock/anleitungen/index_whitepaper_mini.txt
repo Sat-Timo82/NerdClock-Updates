@@ -1,0 +1,6 @@
+wpm_de|Bitcoin Whitepaper|20|760|710
+wpm_en|Bitcoin Whitepaper|16|760|710
+wpm_fr|Bitcoin Whitepaper|18|760|710
+wpm_es|Bitcoin Whitepaper|16|760|710
+wpm_nl|Bitcoin Whitepaper|14|760|710
+wpm_it|Bitcoin Whitepaper|19|760|710
