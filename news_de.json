@@ -1,11 +1,27 @@
 {
- "updated": 1796848863,
+ "updated": 1796894869,
  "mode": "stichworte",
  "lang": "de",
  "items": [
   {
+   "title": "Bitcoin in 21 Sekunden geknackt? Was hinter der Google-Studie steckt",
+   "summary": "Forscher von Google haben einen Weg gefunden, die theoretische Dauer eines Quantenangriffs erheblich zu verkürzen. Der Sicherheitschef von Coinbase sieht dennoch keinen Grund zur Panik. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796893767,
+   "url": "https://www.btc-echo.de/news/bitcoin-in-21-sekunden-geknackt-was-hinter-der-google-studie-steckt-242337/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin nach Fed-Entscheid: Drohen Anlegern 2027 zwei weitere Zinserhöhungen?",
+   "summary": "Donald Trump macht der US-Notenbank schwere Vorwürfe und warnt vor den Folgen ihrer Geldpolitik. Für Bitcoin-Anleger dürfte vor allem der Ausblick der Fed auf das kommende Jahr von Interesse sein. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796885628,
+   "url": "https://www.btc-echo.de/news/bitcoin-nach-fed-entscheid-drohen-anlegern-2027-zwei-weitere-zinserhoehungen-242340/",
+   "ad": false
+  },
+  {
    "title": "Federal Reserve hebt den Leitzins an und prognostiziert weitere Zinsanhebungen – Wie reagiert…",
-   "summary": "Die Federal Reserve hat den Leitzins um 25 Basispunkte angehoben und signalisiert zwei weitere Zinserhöhungen für 2027. Bitcoin schwächelt in erster Reaktion.",
+   "summary": "Die Federal Reserve hat den Leitzins um 25 Basispunkte angehoben und signalisiert zwei weitere Zinserhöhungen für 2027. Bitcoin schwächelte in erster Reaktion.",
    "source": "Blocktrainer",
    "ts": 1796846700,
    "url": "https://www.blocktrainer.de/blog/federal-reserve-hebt-den-leitzins-an-und-prognostiziert-weitere-zinsanhebungen-wie-reagiert-bitcoin",
@@ -65,22 +81,6 @@
    "source": "Blocktrainer",
    "ts": 1796808715,
    "url": "https://www.blocktrainer.de/blog/bitcoin-entwickler-reagieren-auf-kritik-bewaehrte-kryptografie-bleibt-teil-des-upgrade-plans",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin fängt sich nach Quanten-Panik: Jetzt richtet sich der Blick auf die Fed",
-   "summary": "Nach der Quanten-Panik stabilisiert sich der Bitcoin-Kurs bei 48.000 US-Dollar. Was bringt der Fed-Zinsentscheid heute Abend für Anleger? Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796805374,
-   "url": "https://www.btc-echo.de/news/bitcoin-faengt-sich-nach-quanten-panik-jetzt-richtet-sich-der-blick-auf-die-fed-242282/",
-   "ad": false
-  },
-  {
-   "title": "USA öffnen die betriebliche Altersvorsorge für Bitcoin-Fonds",
-   "summary": "Fast elf Billionen US-Dollar liegen in amerikanischen 401(k)-Plänen, und Washington macht den Weg für alternative Anlagen frei. Der Zeitpunkt könnte kaum ungünstiger sein, und ein entscheidender Haken bleibt. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796787000,
-   "url": "https://www.btc-echo.de/news/usa-oeffnen-die-betriebliche-altersvorsorge-fuer-bitcoin-fonds-242279/",
    "ad": false
   }
  ]

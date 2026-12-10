@@ -1,86 +1,86 @@
 {
- "updated": 1796848863,
+ "updated": 1796894869,
  "mode": "stichworte",
  "lang": "nl",
  "items": [
+  {
+   "title": "Remixpoint Buys 127.5 Bitcoin for $6.2M, Boosts Holdings 8.4%",
+   "summary": "Japanese energy and technology company Remixpoint has purchased another 127.5 bitcoin for approximately $6.2 million, increasing its treasury holdings by 8.4%. The acquisition comes at a substantially lower price than its previous purchases as the company pursues its long-term crypto treasury strategy. Key TakeawaysRemixpoint…",
+   "source": "Bitcoin.com News",
+   "ts": 1796891400,
+   "url": "https://news.bitcoin.com/finance/remixpoint-buys-127-5-bitcoin-for-6-2m-boosts-holdings-8-4/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Price Recovery Under Threat: 17 Fed Officials Expect More Rate Hikes",
+   "summary": "Bitcoin's recovery around $50,000 remains fragile after the Federal Reserve raised rates to 4%–4.25%, with 17 of 18 officials expecting higher rates in 2027.",
+   "source": "Bitcoinist",
+   "ts": 1796889208,
+   "url": "https://bitcoinist.com/bitcoin-price-50000-fed-rate-hikes/",
+   "ad": false
+  },
+  {
+   "title": "CryptoQuant says Bitcoin's quantum upgrade could take all of 2027 or longer, 83 crypto firms…",
+   "summary": "In today's newsletter, CryptoQuant says Bitcoin's quantum-resistant upgrade could take all of 2027 or longer; 83 crypto firms join forces on post-quantum security; and more.",
+   "source": "The Block",
+   "ts": 1796880000,
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more",
+   "ad": false
+  },
+  {
+   "title": "New Senate Bill Seeks to Limit Institutional Influence Over Bitcoin Hard Forks",
+   "summary": "U.S. Sen. Cynthia Lummis introduced the Hard Fork Oversight and Limited Disposition Act (HOLD Act) on Wednesday, Dec. 9, seeking to protect cryptocurrency fund investors from institutional decisions that could determine the fate of their holdings following a blockchain split. Key TakeawaysLummis' HOLD Act would require issuers…",
+   "source": "Bitcoin.com News",
+   "ts": 1796871600,
+   "url": "https://news.bitcoin.com/regulation-and-legal/new-senate-bill-seeks-to-limit-institutional-influence-over-bitcoin-hard-forks/",
+   "ad": false
+  },
+  {
+   "title": "Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days",
+   "summary": "Senator Cynthia Lummis introduced a bill that would require single-asset spot crypto ETPs to disclose their fork rules in advance and to keep forked assets for shareholders for 180 days. This post Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days first appeared on Bitcoin Magazine…",
+   "source": "Bitcoin Magazine",
+   "ts": 1796863500,
+   "url": "https://bitcoinmagazine.com/news/headline-outgoing-sen-lummis-hold",
+   "ad": false
+  },
+  {
+   "title": "Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next?",
+   "summary": "Bitcoin Magazine Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? Has Bitcoin bottomed? This post Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "source": "Bitcoin Magazine",
+   "ts": 1796860123,
+   "url": "https://bitcoinmagazine.com/videos/joshua-lim-bitcoin-back-above-50k-short-squeeze-next",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Is Not Broken and Manufactured Panic Belongs in the Trash",
+   "summary": "The Economist and Wall Street Journal warn of Bitcoin's demise without demonstrating a cryptographic breach, raising questions about rushed protocol upgrades.",
+   "source": "Bitcoin.com News",
+   "ts": 1796858100,
+   "url": "https://news.bitcoin.com/opinion-and-analysis/bitcoin-not-broken-manufactured-panic-belongs-trash/",
+   "ad": false
+  },
+  {
+   "title": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
+   "summary": "Amid concerns about cryptographic threats, outgoing Sen. Cynthia Lummis introduced a bill that would protect customers' assets in crypto ETFs",
+   "source": "The Block",
+   "ts": 1796854842,
+   "url": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Fires Back at Cloudflare CEO with \"Reported\" Widespread Outages",
+   "summary": "Bitcoin Magazine Bitcoin Fires Back at Cloudflare CEO with \"Reported\" Widespread Outages Last week Cloudflare CEO Matthew Prince posted \"Yes, we were briefed on something. This post Bitcoin Fires Back at Cloudflare CEO with \"Reported\" Widespread Outages first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "source": "Bitcoin Magazine",
+   "ts": 1796853313,
+   "url": "https://bitcoinmagazine.com/videos/bitcoin-fires-back-at-cloudflare-ceo-with-reported-widespread-outages",
+   "ad": false
+  },
   {
    "title": "Bitcoin Price Slips Below $50K After Fed Rate Hike as Crypto Liquidations Top $471M",
    "summary": "Bitcoin slipped below $50,000 after the Fed's 25-basis-point rate hike as crypto liquidations topped $471 million and quantum security concerns persisted.",
    "source": "Bitcoin.com News",
    "ts": 1796845394,
    "url": "https://news.bitcoin.com/market-updates/bitcoin-price-slips-below-50k-after-fed-rate-hike-crypto-liquidations-471m/",
-   "ad": false
-  },
-  {
-   "title": "CryptoQuant says bitcoin's price outlook depends on progress toward quantum resistance",
-   "summary": "BTC's outlook will largely depend on how much progress its devs and users make in moving to quantum-resistant cryptography, CryptoQuant said.",
-   "source": "The Block",
-   "ts": 1796845269,
-   "url": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685",
-   "ad": false
-  },
-  {
-   "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
-   "summary": "The Federal Reserve raised borrowing costs at its final meeting of 2026 despite President Donald Trump's calls for lower interest rates, as inflation remains well above the central bank's target.",
-   "source": "Decrypt",
-   "ts": 1796843407,
-   "url": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
-   "ad": false
-  },
-  {
-   "title": "Why Satoshi's Coins Should NEVER Be Frozen | David Bailey",
-   "summary": "Bitcoin Magazine Why Satoshi's Coins Should NEVER Be Frozen | David Bailey Should Satoshi's coins be frozen? This post Why Satoshi's Coins Should NEVER Be Frozen | David Bailey first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "source": "Bitcoin Magazine",
-   "ts": 1796843129,
-   "url": "https://bitcoinmagazine.com/videos/why-satoshis-coins-should-never-be-frozen-david-bailey",
-   "ad": false
-  },
-  {
-   "title": "Satoshi-Era Miner Returns With Vintage May 2009 Bitcoin as Transfers Top $1B",
-   "summary": "Bitcoin's ancient miner returns as research uncovers its early trading history, and December's dormant BTC movements eclipse $1.36 billion.",
-   "source": "Bitcoin.com News",
-   "ts": 1796840885,
-   "url": "https://news.bitcoin.com/featured/satoshi-era-miner-returns-vintage-may-2009-bitcoin-transfers-top-1b/",
-   "ad": false
-  },
-  {
-   "title": "Clavicular Claims He Knows Bitcoin Creator Satoshi Nakamoto's Identity, Promises Reveal",
-   "summary": "Looksmaxxing influencer Clavicular claims he knows Satoshi Nakamoto's identity and promises a public revelation within two weeks, offering no evidence.",
-   "source": "Bitcoin.com News",
-   "ts": 1796836800,
-   "url": "https://news.bitcoin.com/featured/clavicular-claims-knows-bitcoin-creator-satoshi-nakamotos-identity-promises-reveal/",
-   "ad": false
-  },
-  {
-   "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
-   "summary": "Crypto Twitter gave Cloudflare CEO Matthew Prince a taste of his own medicine, spreading bogus hack rumors as the company's shares fell more than 5% before the opening bell.",
-   "source": "Decrypt",
-   "ts": 1796836744,
-   "url": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
-   "ad": false
-  },
-  {
-   "title": "Coinbase now offers stock rewards on credit card purchases, expanding beyond bitcoin",
-   "summary": "Coinbase has expanded its Coinbase One credit card rewards beyond bitcoin, allowing users to earn stocks, cash or other supported crypto.",
-   "source": "The Block",
-   "ts": 1796835600,
-   "url": "https://www.theblock.co/news/business/2026-12-09-coinbase-stock-rewards-one-credit-card-bitcoin-452656",
-   "ad": false
-  },
-  {
-   "title": "Google Researchers Say Quantum Computers Could Crack Bitcoin Keys in 21 Seconds",
-   "summary": "New Google research suggests quantum attacks against Bitcoin could be more than 12 times faster than previously estimated, adding urgency to efforts to safeguard cryptocurrency networks.",
-   "source": "Bitcoin.com News",
-   "ts": 1796833200,
-   "url": "https://news.bitcoin.com/security/google-researchers-quantum-computers-could-crack-bitcoin-keys-21-seconds/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin ETFs Pull in $632M in First Back-to-Back Gains Since October",
-   "summary": "Bitcoin ETFs attracted $418.13 million on Tuesday, their strongest daily inflow since Oct. 21 and first consecutive gains since late October.",
-   "source": "Bitcoin.com News",
-   "ts": 1796829857,
-   "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-pull-632m-first-back-back-gains-since-october/",
    "ad": false
   }
  ]
