@@ -1,8 +1,40 @@
 {
- "updated": 1796894869,
+ "updated": 1796957544,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "HOLD Act: US-Senatorin Lummis will Bitcoin-ETF-Anleger bei Netzwerkspaltung schützen",
+   "summary": "US-Senatorin Cynthia Lummis will mit dem HOLD Act die Rechte von Bitcoin-ETF-Anlegern im Falle einer Spaltung des Bitcoin-Netzwerks stärken.",
+   "source": "Blocktrainer",
+   "ts": 1796920200,
+   "url": "https://www.blocktrainer.de/blog/hold-act-us-senatorin-lummis-will-bitcoin-etf-anleger-bei-netzwerkspaltung-schuetzen",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin-Ausstieg: Hat sich GameStop verzockt?",
+   "summary": "Gut ein Jahr nach dem Einstieg hat GameStop seinen kompletten Bitcoin-Bestand wieder abgestoßen. Für den Videospielhändler endet damit ein teures Experiment. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796918400,
+   "url": "https://www.btc-echo.de/news/bitcoin-ausstieg-hat-sich-gamestop-verzockt-242301/",
+   "ad": false
+  },
+  {
+   "title": "Weitere Zinsanhebungen voraus: Bitcoin schwächelt nach US-Inflationsdaten",
+   "summary": "Die US-Inflationsdaten für den November liegen im Rahmen der Erwartungen. An den Märkten kommt es dennoch zu Abgabedruck. Bitcoin schwächelt in erster Reaktion.",
+   "source": "Blocktrainer",
+   "ts": 1796910663,
+   "url": "https://www.blocktrainer.de/blog/us-inflation-november-bitcoin-kurs",
+   "ad": false
+  },
+  {
+   "title": "BTC Prague 2027 spricht Deutsch: Eigener Blocktrainer-Track für die Community!",
+   "summary": "Die BTC Prague spricht Deutsch! Freut euch auf einen eigenen Blocktrainer-Track und ein exklusives Community-Treffen in Prag.",
+   "source": "Blocktrainer",
+   "ts": 1796900400,
+   "url": "https://www.blocktrainer.de/blog/btc-prague-2027-wird-deutsch-eigener-blocktrainer-track-fuer-die-community",
+   "ad": false
+  },
   {
    "title": "Bitcoin in 21 Sekunden geknackt? Was hinter der Google-Studie steckt",
    "summary": "Forscher von Google haben einen Weg gefunden, die theoretische Dauer eines Quantenangriffs erheblich zu verkürzen. Der Sicherheitschef von Coinbase sieht dennoch keinen Grund zur Panik. Source: BTC-ECHO BTC-ECHO",
@@ -12,10 +44,10 @@
    "ad": false
   },
   {
-   "title": "Bitcoin nach Fed-Entscheid: Drohen Anlegern 2027 zwei weitere Zinserhöhungen?",
+   "title": "Bitcoin fällt nach Fed-Entscheid weiter: Was Anleger jetzt wissen müssen",
    "summary": "Donald Trump macht der US-Notenbank schwere Vorwürfe und warnt vor den Folgen ihrer Geldpolitik. Für Bitcoin-Anleger dürfte vor allem der Ausblick der Fed auf das kommende Jahr von Interesse sein. Source: BTC-ECHO BTC-ECHO",
    "source": "BTC-ECHO",
-   "ts": 1796885628,
+   "ts": 1796885700,
    "url": "https://www.btc-echo.de/news/bitcoin-nach-fed-entscheid-drohen-anlegern-2027-zwei-weitere-zinserhoehungen-242340/",
    "ad": false
   },
@@ -49,38 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1796832000,
    "url": "https://www.btc-echo.de/news/lohnt-sich-bitcoin-mining-noch-das-zeigen-die-zahlen-der-miner-242228/",
-   "ad": false
-  },
-  {
-   "title": "150 Millionen US-Dollar Verlust: GameStop hat die Bitcoin-Position aufgelöst",
-   "summary": "GameStop hat gemeldet, Bitcoin verkauft zu haben. Die BTC-Strategie wurde damit komplett beendet. Eine Kapitulation während des Crashs war es aber nicht.",
-   "source": "Blocktrainer",
-   "ts": 1796819492,
-   "url": "https://www.blocktrainer.de/blog/gamestop-hat-bitcoin-verkauft",
-   "ad": false
-  },
-  {
-   "title": "1 Million Follower und 1 Million Dollar? Adam Back bekräftigt Bitcoin-Prognose",
-   "summary": "Krypto-Veteran Adam Back nutzte die jüngste Panik für Käufe und bekräftigt seine Prognose. Wann sieht er Bitcoin bei 1 Million Dollar? Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796817443,
-   "url": "https://www.btc-echo.de/news/1-million-follower-und-1-million-dollar-adam-back-bekraeftigt-bitcoin-prognose-242296/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin mit Hebel: Wann sich der Kauf auf Kredit wirklich auszahlen könnte",
-   "summary": "Bitcoin ist so günstig wie lange nicht mehr. Könnte sich ein Kauf auf Kredit gerade jetzt auszahlen? Nicole Nowak erklärt, wann der Einsatz von Fremdkapital sinnvoll ist und welche Risiken Anleger dabei eingehen. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796810400,
-   "url": "https://www.btc-echo.de/news/bitcoin-preissturz-jetzt-mit-hebel-rendite-maximieren-242276/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Entwickler reagieren auf Kritik: Bewährte Kryptografie bleibt Teil des Upgrade-Plans!",
-   "summary": "Bitcoin-Entwickler reagieren auf Kritik und überarbeiten ihren Entwurf für ein Kryptografie-Upgrade. Die bewährte Kurve secp256k1 bleibt als Option erhalten.",
-   "source": "Blocktrainer",
-   "ts": 1796808715,
-   "url": "https://www.blocktrainer.de/blog/bitcoin-entwickler-reagieren-auf-kritik-bewaehrte-kryptografie-bleibt-teil-des-upgrade-plans",
    "ad": false
   }
  ]
