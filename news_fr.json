@@ -1,86 +1,86 @@
 {
- "updated": 1796957544,
+ "updated": 1797016892,
  "mode": "stichworte",
  "lang": "fr",
  "items": [
   {
-   "title": "Ledger Wallet Security Alert: Is Your Bitcoin at Risk?",
-   "summary": "A possible security flaw has raised concerns about Ledger Bitcoin Taproot accounts. The scope and affected software versions have not been confirmed.",
-   "source": "Bitcoinist",
-   "ts": 1796956815,
-   "url": "https://bitcoinist.com/ledger-wallet-security-alert/",
-   "ad": false
-  },
-  {
-   "title": "After $1B Awakening, Bitcoin's Forgotten Treasures Move Another $72M",
-   "summary": "Another $72.25 million in long-dormant bitcoin has moved following a $1 billion awakening, deepening the mystery surrounding December's historic spending spree.",
+   "title": "Goldman Sachs Abandons Plans to Launch Bitcoin Premium Income ETF",
+   "summary": "Goldman Sachs has withdrawn its proposed Bitcoin Premium Income ETF following its acquisition of NEOS Investments, which already offers competing crypto income funds.",
    "source": "Bitcoin.com News",
-   "ts": 1796946900,
-   "url": "https://news.bitcoin.com/featured/after-1b-awakening-bitcoins-forgotten-treasures-move-another-72m/",
+   "ts": 1797016500,
+   "url": "https://news.bitcoin.com/finance/goldman-sachs-abandons-plans-launch-bitcoin-premium-income-etf/",
    "ad": false
   },
   {
-   "title": "Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do",
-   "summary": "Doomberg said Thursday that bitcoin could harden against quantum threats before banks do, and called the Fed's rate hike \"theater to provoke the crisis that's needed to print.\" This post Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do first appeared on Bitcoin Magazine and is written by Micah…",
-   "source": "Bitcoin Magazine",
-   "ts": 1796936591,
-   "url": "https://bitcoinmagazine.com/news/doomberg-says-bitcoin-could-harden",
+   "title": "Trezor: Bitcoin Finally has Quantum Proposals but the Real Fight is Over Satoshi's Coins",
+   "summary": "Bitcoin developers are weighing two proposals to protect against future quantum attacks. The debate is about what happens to exposed coins, including those attributed to Satoshi.",
+   "source": "Bitcoin.com News",
+   "ts": 1797015307,
+   "url": "https://news.bitcoin.com/opinion-and-analysis/bitcoin-finally-has-quantum-proposals-but-the-real-fight-is-over-satoshis-coins/",
    "ad": false
   },
   {
-   "title": "Mike Flaum: Bitcoin Sees \"Asymmetric\" Upside After Quantum Panic",
-   "summary": "Bitcoin Magazine Mike Flaum: Bitcoin Sees \"Asymmetric\" Upside After Quantum Panic Is the quantum threat real, or is it the narrative? This post Mike Flaum: Bitcoin Sees \"Asymmetric\" Upside After Quantum Panic first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "source": "Bitcoin Magazine",
-   "ts": 1796936438,
-   "url": "https://bitcoinmagazine.com/videos/mike-flaum-bitcoin-sees-asymmetric-upside-after-quantum-panic",
-   "ad": false
-  },
-  {
-   "title": "Nestle confirms data breach as hackers demand $80 million in bitcoin, monero",
-   "summary": "Nestle said employee, consumer and partner data was accessed but business operations are unaffected.",
+   "title": "Bitcoin would recover 'pretty fast' if hackers stole and dumped Satoshi's coins, BitGo CEO says",
+   "summary": "Mike Belshe argued that the long-term security of Bitcoin matters more than fighting over the what to do about Satoshi's holdings.",
    "source": "The Block",
-   "ts": 1796935256,
-   "url": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
+   "ts": 1797014361,
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
    "ad": false
   },
   {
-   "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
-   "summary": "The exchange is moving customers' funds to single-use wallets, targeting January 19 for Bitcoin and the end of February for 85% of its assets, ahead of wider blockchain security upgrades.",
-   "source": "Decrypt",
-   "ts": 1796931963,
-   "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
+   "title": "Bitcoin Price Drops Below $46K as Analysts Warn of Another Move Lower",
+   "summary": "Bitcoin dipped below $46,000 on Friday amid $155M in liquidations and weak spot demand following the Fed's rate hike, though exchange outflows signal accumulation.",
+   "source": "Bitcoin.com News",
+   "ts": 1797011847,
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-drops-below-46k-analysts-warn-another-move-lower/",
    "ad": false
   },
   {
-   "title": "BitGo CEO Mike Belshe Dares Anthropic to Steal 100 Bitcoin Bounty",
-   "summary": "Bitcoin Magazine BitGo CEO Mike Belshe Dares Anthropic to Steal 100 Bitcoin Bounty In August, BitGo CEO Mike Belshe put 100 Bitcoin in a public wallet and dared Anthropic to come and take it. This post BitGo CEO Mike Belshe Dares Anthropic to Steal 100 Bitcoin Bounty first appeared on Bitcoin Magazine and is written by Patrick…",
+   "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+   "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
+   "source": "Cointelegraph",
+   "ts": 1797011024,
+   "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin's Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer",
+   "summary": "Bitcoin Magazine Bitcoin's Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer Aaron van Wirdum, author of The Genesis Book, says the code for a quantum-safe Bitcoin upgrade could be written and deployed in weeks. This post Bitcoin's Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer first appeared on…",
    "source": "Bitcoin Magazine",
-   "ts": 1796931929,
-   "url": "https://bitcoinmagazine.com/videos/bitgo-ceo-mike-belshe-dares-anthropic-to-steal-100-bitcoin-bounty",
+   "ts": 1797010221,
+   "url": "https://bitcoinmagazine.com/videos/bitcoins-quantum-fix-could-be-coded-in-weeks-consensus-will-take-longer",
    "ad": false
   },
   {
-   "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
-   "summary": "Bitcoin long liquidations have more than tripled from the previous quarter, with three weeks still remaining in Q4.",
+   "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
+   "summary": "JPMorgan warned last month that miners were likely selling bitcoin reserves to sustain operations and fund pivots to AI infrastructure.",
    "source": "The Block",
-   "ts": 1796929022,
-   "url": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
+   "ts": 1797008411,
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
    "ad": false
   },
   {
-   "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
-   "summary": "The retiring \"Bitcoin Senator\" Cynthia Lummis wants to stop a single asset manager from deciding which coins ETF holders keep if a quantum-driven fork splits Bitcoin–but she's nearly out of time to pass it.",
+   "title": "No Investment Fund Has Beaten Holding Bitcoin in 13 Years, Says OKX CEO",
+   "summary": "OKX founder and CEO Star Xu says simply holding bitcoin has delivered better returns than any investment fund he has encountered during his 13-year crypto career.",
+   "source": "Bitcoin.com News",
+   "ts": 1797006600,
+   "url": "https://news.bitcoin.com/opinion-and-analysis/no-investment-fund-beaten-holding-bitcoin-13-years-okx-ceo/",
+   "ad": false
+  },
+  {
+   "title": "TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff",
+   "summary": "TD Cowen analyst Lance Vitanza cut the firm's end-2027 bitcoin forecast to about $104,000 from $159,000 and lowered its Strategy (MSTR) target to $180 from $260, keeping a Buy rating. This post TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff first appeared on Bitcoin Magazine and is written by Micah…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797005700,
+   "url": "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+   "summary": "Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff.",
    "source": "Decrypt",
-   "ts": 1796927764,
-   "url": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Supply in Loss Hits 11 Year High, With 12 Million BTC Underwater",
-   "summary": "Bitcoin supply in loss reached 61.2% before easing to 53.4%. Historical comparisons and fresh realized-loss data show why the rebound alone is not enough to confirm a bottom.",
-   "source": "Bitcoinist",
-   "ts": 1796926827,
-   "url": "https://bitcoinist.com/bitcoin-supply-in-loss-61-percent/",
+   "ts": 1797001417,
+   "url": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
    "ad": false
   }
  ]

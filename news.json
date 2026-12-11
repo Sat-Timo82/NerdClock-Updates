@@ -1,14 +1,62 @@
 {
- "updated": 1796957544,
+ "updated": 1797016892,
  "mode": "stichworte",
  "lang": "de",
  "items": [
   {
-   "title": "HOLD Act: US-Senatorin Lummis will Bitcoin-ETF-Anleger bei Netzwerkspaltung schützen",
-   "summary": "US-Senatorin Cynthia Lummis will mit dem HOLD Act die Rechte von Bitcoin-ETF-Anlegern im Falle einer Spaltung des Bitcoin-Netzwerks stärken.",
-   "source": "Blocktrainer",
-   "ts": 1796920200,
-   "url": "https://www.blocktrainer.de/blog/hold-act-us-senatorin-lummis-will-bitcoin-etf-anleger-bei-netzwerkspaltung-schuetzen",
+   "title": "Bitcoin auf null? Was vom Krypto-Space übrig bliebe",
+   "summary": "Was passiert, wenn der Bitcoin-Kurs auf null fällt? Ein Gedankenexperiment zeigt, welche Teile des Krypto-Markts überleben könnten. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797012000,
+   "url": "https://www.btc-echo.de/news/bitcoin-auf-null-was-vom-krypto-space-uebrig-bliebe-242343/",
+   "ad": false
+  },
+  {
+   "title": "\"KI wird dir deinen Job stehlen, lange bevor sie deine Bitcoin stiehlt\"",
+   "summary": "Der Bitcoin-Kurs zeigt leichte Erholungstendenzen, doch die Stimmung bleibt gedrückt. Nun äußert sich Michael Saylor zur Quantencomputer-Debatte – und warnt vor einem schwerwiegenden Fehler. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797004800,
+   "url": "https://www.btc-echo.de/news/ki-stiehlt-deinen-job-lange-vor-deinen-bitcoin-242333/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin von Ledger gestohlen? Entwickler warnt vor möglicher Lücke bei Taproot",
+   "summary": "Ein möglicher Softwarefehler bei Ledger könnte die privaten Schlüssel bestimmter Bitcoin-Adressen offenlegen. Der Hardware Wallet-Hersteller hat die Sicherheitslücke bislang nicht bestätigt. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796987520,
+   "url": "https://www.btc-echo.de/news/bitcoin-von-ledger-gestohlen-entwickler-warnt-vor-luecke-242400/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin kaufen oder warten? So geht ein Trading-Experte beim Vermögensaufbau vor",
+   "summary": "Kaufen, halten oder Gewinne sichern? Nach dem Kurseinbruch stellen sich viele Anleger diese Frage. Trading-Experte Florian Sondershausen verrät, nach welchen Regeln er bei Bitcoin ein- und aussteigt. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796983200,
+   "url": "https://www.btc-echo.de/news/bitcoin-trading-im-crash-das-raet-ein-experte-242360/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin seit 2011 gehalten: Warum ein Core-Entwickler jetzt den Verkauf erwägt",
+   "summary": "Die jüngsten Fortschritte bei der künstlichen Intelligenz sorgen auch unter langjährigen Bitcoin-Entwicklern für Unruhe. Matt Corallo setzt der Community nun eine Frist. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796979600,
+   "url": "https://www.btc-echo.de/news/bitcoin-seit-2011-gehalten-warum-ein-core-entwickler-jetzt-den-verkauf-erwaegt-242398/",
+   "ad": false
+  },
+  {
+   "title": "Inflation bei 3,7 Prozent: Warum Bitcoin-Anleger nicht auf Zinssenkungen hoffen",
+   "summary": "Billionenverluste an den Finanzmärkten und weiterhin keine Entspannung bei der Inflation. Warum die jüngsten Konjunkturdaten Trumps Forderungen nach niedrigeren Zinsen erschweren dürften. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796972849,
+   "url": "https://www.btc-echo.de/news/inflation-bei-37-prozent-warum-bitcoin-anleger-nicht-auf-zinssenkungen-hoffen-242394/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Hard Fork: Lummis will ETF-Anleger vor schnellen Verkäufen schützen",
+   "summary": "Die Sorge vor Quantencomputern beschäftigt mittlerweile auch die US-Politik. Cynthia Lummis will noch vor ihrem Ausscheiden aus dem Senat die Interessen von Krypto-ETF-Anlegern gesetzlich absichern. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1796959800,
+   "url": "https://www.btc-echo.de/news/bitcoin-hard-fork-lummis-will-etf-anleger-vor-schnellen-verkaeufen-schuetzen-242351/",
    "ad": false
   },
   {
@@ -33,54 +81,6 @@
    "source": "Blocktrainer",
    "ts": 1796900400,
    "url": "https://www.blocktrainer.de/blog/btc-prague-2027-wird-deutsch-eigener-blocktrainer-track-fuer-die-community",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin in 21 Sekunden geknackt? Was hinter der Google-Studie steckt",
-   "summary": "Forscher von Google haben einen Weg gefunden, die theoretische Dauer eines Quantenangriffs erheblich zu verkürzen. Der Sicherheitschef von Coinbase sieht dennoch keinen Grund zur Panik. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796893767,
-   "url": "https://www.btc-echo.de/news/bitcoin-in-21-sekunden-geknackt-was-hinter-der-google-studie-steckt-242337/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin fällt nach Fed-Entscheid weiter: Was Anleger jetzt wissen müssen",
-   "summary": "Donald Trump macht der US-Notenbank schwere Vorwürfe und warnt vor den Folgen ihrer Geldpolitik. Für Bitcoin-Anleger dürfte vor allem der Ausblick der Fed auf das kommende Jahr von Interesse sein. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796885700,
-   "url": "https://www.btc-echo.de/news/bitcoin-nach-fed-entscheid-drohen-anlegern-2027-zwei-weitere-zinserhoehungen-242340/",
-   "ad": false
-  },
-  {
-   "title": "Federal Reserve hebt den Leitzins an und prognostiziert weitere Zinsanhebungen – Wie reagiert…",
-   "summary": "Die Federal Reserve hat den Leitzins um 25 Basispunkte angehoben und signalisiert zwei weitere Zinserhöhungen für 2027. Bitcoin schwächelte in erster Reaktion.",
-   "source": "Blocktrainer",
-   "ts": 1796846700,
-   "url": "https://www.blocktrainer.de/blog/federal-reserve-hebt-den-leitzins-an-und-prognostiziert-weitere-zinsanhebungen-wie-reagiert-bitcoin",
-   "ad": false
-  },
-  {
-   "title": "Fed erhöht den Leitzins erneut: Bitcoin rutscht unter 50.000 US-Dollar",
-   "summary": "Die Notenbanker rechnen für 2027 mit zwei weiteren Zinsschritten. Das hatte der Markt so nicht erwartet, und auch Bitcoin bekommt es zu spüren. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796843389,
-   "url": "https://www.btc-echo.de/news/fed-erhoeht-den-leitzins-erneut-bitcoin-rutscht-unter-50-000-us-dollar-242334/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Prognose: Ist der Turnaround vor der Fed-Entscheidung nachhaltig?",
-   "summary": "Bitcoin (BTC) versucht einen Befreiungsschlag. Kann der Kurs von der FED-Leitzinsentscheidung profitieren? Folgende Chartmarken stehen im Fokus. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796839200,
-   "url": "https://www.btc-echo.de/news/bitcoin-prognose-ist-der-turnaround-nachhaltig-242319/",
-   "ad": false
-  },
-  {
-   "title": "Lohnt sich Bitcoin Mining noch? Das zeigen die Zahlen der Miner",
-   "summary": "Der Hashprice fällt auf ein Rekordtief und mit Ionic Digital verkauft ein weiterer Miner all seine Bitcoin. Wie es um die Branche steht und wer an der Börse jetzt die Nase vorn hat. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796832000,
-   "url": "https://www.btc-echo.de/news/lohnt-sich-bitcoin-mining-noch-das-zeigen-die-zahlen-der-miner-242228/",
    "ad": false
   }
  ]

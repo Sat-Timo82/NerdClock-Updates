@@ -1,0 +1,13 @@
+Mögliche Schwachstelle bei Ledger-Taproot-Wallets
+
+Ledger-Nutzer mit Bitcoin auf Taproot-Adressen, die mit "bc1p" beginnen, wurden zum Update ihrer Geräte aufgefordert. Laut Satflow-Mitgründer Robert Clarke könnten Ledger-Geräte mit Versionen vor der Bitcoin-App 2.6.0 unter bestimmten Bedingungen den Private Key einer Taproot-Adresse offenlegen. Ledger hat das Problem bislang nicht öffentlich bestätigt.
+
+Angriff über wiederholte Taproot-Transaktionen
+
+Die vermutete Schwachstelle betrifft die Signierung von Taproot-Transaktionen. Entwickler erklärten, dass Angreifer den Private Key möglicherweise aus Blockchain-Daten ableiten konnten. Bei einem Reproduktionsversuch soll der Key nach etwa 50 Ausgaben derselben Adresse auf einem Ledger Nano S+ mit Bitcoin-App 2.4.6 offengelegt worden sein. Die Sicherheitslücke wurde Berichten zufolge mit Version 2.6.0 behoben.
+
+Welche Maßnahmen Ledger-Nutzer ergreifen sollten
+
+Betroffen waren offenbar auch Besitzer von Ordinals und Runes, darunter ein gemeldeter Verlust von vier NodeMonkes samt zugehörigen Runes. Nutzer sollten ihre Ledger-Firmware und die Bitcoin-App aktualisieren und Guthaben anschließend auf eine Wallet mit vollständig neuer Seed Phrase übertragen.
+
+Dein Bitcoin-Miner für zu Hause

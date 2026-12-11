@@ -1,7 +1,15 @@
 {
- "updated": 1796957544,
+ "updated": 1797016892,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "ledger-bitcoin-taproot-nutzer-soll-9441d",
+   "title": "Ledger-Nutzer mit Taproot-Wallets sollen Bitcoin-App dringend aktualisieren",
+   "summary": "Eine mögliche Ledger-Schwachstelle könnte Taproot-Private-Keys offenlegen. Nutzer sollen aktualisieren und ihre Bitcoin auf eine neue Seed übertragen.",
+   "ts": 1796978883,
+   "url": "https://nerdminer.de/blogs/news/ledger-bitcoin-taproot-nutzer-sollen-geraete-aktualisieren",
+   "author": "Yannic Fraebel"
+  },
   {
    "id": "gamestop-bitcoin-verkauf-komplette-3517b",
    "title": "GameStop verkauft 3.858 BTC und steigt unter dem Kaufpreis aus Bitcoin aus",
@@ -232,14 +240,6 @@
    "summary": "Trump Media begleicht 883,5 Mio. US-Dollar Schulden mit einem Bitcoin-besicherten Kredit und prüft den Verkauf unbelasteter BTC.",
    "ts": 1796133067,
    "url": "https://nerdminer.de/blogs/news/trump-media-bitcoin-wandelanleihen-zuruckgezahlt",
-   "author": "Yannic Fraebel"
-  },
-  {
-   "id": "bitcoin-faellt-2-prozent-waehrend--3961b",
-   "title": "Bitcoin fällt 2 % auf 58.000 US-Dollar – Anthropic führt Tech-Rebound an",
-   "summary": "Bitcoin fällt auf 58.366 US-Dollar, während Tech-Aktien zulegen. Anleger blicken auf Fed-Zinsentscheid und mögliche Jahresendrally.",
-   "ts": 1796073540,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-faellt-2-prozent-waehrend-tech-aktien-erholen",
    "author": "Yannic Fraebel"
   }
  ]
