@@ -1,7 +1,15 @@
 {
- "updated": 1797016892,
+ "updated": 1797070631,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "quantenfester-bitcoin-konsens-erfo-b9bf4",
+   "title": "Bitcoin-Upgrade gegen Quantencomputer: Code in Wochen, Konsens braucht länger",
+   "summary": "Ein quantenresistentes Bitcoin-Upgrade könnte schnell entwickelt sein. Die größere Hürde: Konsens und koordinierte Updates im Netzwerk.",
+   "ts": 1797022918,
+   "url": "https://nerdminer.de/blogs/news/quantenfester-bitcoin-konsens-erfordert-netzwerkkoordination",
+   "author": "Patrick Green Deutsche Übersetzung…"
+  },
   {
    "id": "ledger-bitcoin-taproot-nutzer-soll-9441d",
    "title": "Ledger-Nutzer mit Taproot-Wallets sollen Bitcoin-App dringend aktualisieren",
@@ -233,14 +241,6 @@
    "ts": 1796140627,
    "url": "https://nerdminer.de/blogs/news/american-bitcoin-hut8-460-million-geraete-umzug-14-9ehs",
    "author": "Micah Zimmerman Deutsche Übersetzung…"
-  },
-  {
-   "id": "trump-media-bitcoin-wandelanleihen-0920a",
-   "title": "Trump Media tilgt 883,5 Mio. US-Dollar Schulden mit Bitcoin-besichertem Kredit",
-   "summary": "Trump Media begleicht 883,5 Mio. US-Dollar Schulden mit einem Bitcoin-besicherten Kredit und prüft den Verkauf unbelasteter BTC.",
-   "ts": 1796133067,
-   "url": "https://nerdminer.de/blogs/news/trump-media-bitcoin-wandelanleihen-zuruckgezahlt",
-   "author": "Yannic Fraebel"
   }
  ]
 }

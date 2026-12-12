@@ -1,0 +1,9 @@
+Die Technik ist nicht die größte Hürde
+
+Aaron van Wirdum zufolge könnten Entwickler ein quantenresistentes Bitcoin-Upgrade innerhalb weniger Wochen schreiben und bereitstellen. Deutlich länger dürfte es dauern, Miner, Nutzer und Unternehmen zur Umstellung zu bewegen. Die zentrale Herausforderung ist ein breiter Konsens samt koordinierter Updates im gesamten Netzwerk.
+
+Vorsorglich Coins auf andere Adressen verschieben
+
+Als zusätzliche Sicherheitsmaßnahme rät van Wirdum, Coins von älteren Adressen, die mit "1" beginnen, sowie von Taproot-Adressen auf Adressen zu verschieben, die den Public Key hinter einem Hash verbergen. Beispiele sind Adressen mit "3" oder "bc1q". Das sei eine Vorsichtsmaßnahme und kein Grund zur Panik.
+
+Dein Bitcoin-Miner für zu Hause

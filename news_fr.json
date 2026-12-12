@@ -1,22 +1,62 @@
 {
- "updated": 1797016892,
+ "updated": 1797070631,
  "mode": "stichworte",
  "lang": "fr",
  "items": [
   {
-   "title": "Goldman Sachs Abandons Plans to Launch Bitcoin Premium Income ETF",
-   "summary": "Goldman Sachs has withdrawn its proposed Bitcoin Premium Income ETF following its acquisition of NEOS Investments, which already offers competing crypto income funds.",
-   "source": "Bitcoin.com News",
-   "ts": 1797016500,
-   "url": "https://news.bitcoin.com/finance/goldman-sachs-abandons-plans-launch-bitcoin-premium-income-etf/",
+   "title": "Scaramucci says Bitcoin's price may drop into the low-$30,000 range: Report",
+   "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
+   "source": "Cointelegraph",
+   "ts": 1797066780,
+   "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&u",
    "ad": false
   },
   {
-   "title": "Trezor: Bitcoin Finally has Quantum Proposals but the Real Fight is Over Satoshi's Coins",
-   "summary": "Bitcoin developers are weighing two proposals to protect against future quantum attacks. The debate is about what happens to exposed coins, including those attributed to Satoshi.",
+   "title": "Gates Says AI Can Break Bitcoin's Cryptography as Musk Feud Boils Over",
+   "summary": "Bill Gates told CNBC AI can break Bitcoin's cryptography. Bitgo's Mike Belshe pushed back, and Elon Musk called Gates an \"evil liar.\"",
    "source": "Bitcoin.com News",
-   "ts": 1797015307,
-   "url": "https://news.bitcoin.com/opinion-and-analysis/bitcoin-finally-has-quantum-proposals-but-the-real-fight-is-over-satoshis-coins/",
+   "ts": 1797062400,
+   "url": "https://news.bitcoin.com/technology/bill-gates-bitcoin/",
+   "ad": false
+  },
+  {
+   "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
+   "summary": "In today's newsletter, Ledger confirms Bitcoin app flaw; BitGo CEO says bitcoin would recover 'pretty fast' from a Satoshi coin dump; and more.",
+   "source": "The Block",
+   "ts": 1797054000,
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Reclaims $47K: Scaramucci Sees $30Ks, TD Cowen Cuts Target 34%",
+   "summary": "Bitcoin price climbed back above $47K, but Anthony Scaramucci warns of the low $30Ks, and TD Cowen cut its 2027 BTC target to $104,038.",
+   "source": "Bitcoin.com News",
+   "ts": 1797053400,
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-47k-scaramucci-low-30000s-td-cowen-104k/",
+   "ad": false
+  },
+  {
+   "title": "Baltimore Sues Bitcoin ATM Operators Bitstop and Express BTM Over Alleged Scam Profits",
+   "summary": "A two-year investigation by Baltimore officials found that at least 45% of cash deposited into Bitstop-branded cryptocurrency kiosks was allegedly linked to fraud.",
+   "source": "Bitcoin.com News",
+   "ts": 1797038100,
+   "url": "https://news.bitcoin.com/regulation-and-legal/baltimore-sues-bitcoin-atm-operators-bitstop-express-btm-alleged-scam-profits/",
+   "ad": false
+  },
+  {
+   "title": "The Patoshi Pattern Decoded: Investigating Satoshi Nakamoto's Bitcoin Fortune",
+   "summary": "Decode the Patoshi pattern and explore the forensic evidence behind Satoshi Nakamoto's mysterious 1.1 million bitcoin fortune.",
+   "source": "Bitcoin.com News",
+   "ts": 1797032700,
+   "url": "https://news.bitcoin.com/featured/patoshi-pattern-decoded-investigating-satoshi-nakamotos-bitcoin-fortune/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Mining Revenue Hits Historic Low, Raising Fears of Fresh BTC Sell-Off",
+   "summary": "Daily bitcoin miner revenue has dropped to an all-time low of roughly $21 per petahash per second, squeezing profit margins and potentially forcing operators to sell accumulated bitcoin reserves to cover bills.",
+   "source": "Bitcoin.com News",
+   "ts": 1797027300,
+   "url": "https://news.bitcoin.com/mining/bitcoin-mining-revenue-hits-historic-low-raising-fears-fresh-btc-sell-off/",
    "ad": false
   },
   {
@@ -28,11 +68,11 @@
    "ad": false
   },
   {
-   "title": "Bitcoin Price Drops Below $46K as Analysts Warn of Another Move Lower",
-   "summary": "Bitcoin dipped below $46,000 on Friday amid $155M in liquidations and weak spot demand following the Fed's rate hike, though exchange outflows signal accumulation.",
-   "source": "Bitcoin.com News",
-   "ts": 1797011847,
-   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-drops-below-46k-analysts-warn-another-move-lower/",
+   "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+   "summary": "Goldman Sachs asked the SEC to withdraw its Bitcoin Premium Income ETF after seven delays, after buying income ETF issuer NEOS Investments.",
+   "source": "The Block",
+   "ts": 1797011482,
+   "url": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
    "ad": false
   },
   {
@@ -41,46 +81,6 @@
    "source": "Cointelegraph",
    "ts": 1797011024,
    "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin's Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer",
-   "summary": "Bitcoin Magazine Bitcoin's Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer Aaron van Wirdum, author of The Genesis Book, says the code for a quantum-safe Bitcoin upgrade could be written and deployed in weeks. This post Bitcoin's Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer first appeared on…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797010221,
-   "url": "https://bitcoinmagazine.com/videos/bitcoins-quantum-fix-could-be-coded-in-weeks-consensus-will-take-longer",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
-   "summary": "JPMorgan warned last month that miners were likely selling bitcoin reserves to sustain operations and fund pivots to AI infrastructure.",
-   "source": "The Block",
-   "ts": 1797008411,
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
-   "ad": false
-  },
-  {
-   "title": "No Investment Fund Has Beaten Holding Bitcoin in 13 Years, Says OKX CEO",
-   "summary": "OKX founder and CEO Star Xu says simply holding bitcoin has delivered better returns than any investment fund he has encountered during his 13-year crypto career.",
-   "source": "Bitcoin.com News",
-   "ts": 1797006600,
-   "url": "https://news.bitcoin.com/opinion-and-analysis/no-investment-fund-beaten-holding-bitcoin-13-years-okx-ceo/",
-   "ad": false
-  },
-  {
-   "title": "TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff",
-   "summary": "TD Cowen analyst Lance Vitanza cut the firm's end-2027 bitcoin forecast to about $104,000 from $159,000 and lowered its Strategy (MSTR) target to $180 from $260, keeping a Buy rating. This post TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff first appeared on Bitcoin Magazine and is written by Micah…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797005700,
-   "url": "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-   "summary": "Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff.",
-   "source": "Decrypt",
-   "ts": 1797001417,
-   "url": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
    "ad": false
   }
  ]

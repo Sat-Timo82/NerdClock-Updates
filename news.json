@@ -1,8 +1,32 @@
 {
- "updated": 1797016892,
+ "updated": 1797070631,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Bitcoin ohne zentrale Uhr: Diese Idee von Satoshi Nakamoto hält das Netzwerk zusammen",
+   "summary": "Wer hat das Geld zuerst bekommen? Ohne zentrale Uhr und ohne Instanz, die Transaktionen sortiert, muss Bitcoin diese Frage trotzdem jedes Mal eindeutig beantworten. Möglich macht das eine Idee von Satoshi Nakamoto. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797069600,
+   "url": "https://www.btc-echo.de/news/bitcoin-zeitrechung-so-funktioniert-die-blockchain-242430/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin-Prognose bis Ende 2027: TD Cowen senkt das BTC-Kursziel",
+   "summary": "Eigentlich hatte die US-Investmentbank TD Cowen einen Bitcoin-Kurs von 159.000 US-Dollar bis Ende 2027 erwartet. Doch nun senkt sie ihre Krypto-Prognosen deutlich. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797063520,
+   "url": "https://www.btc-echo.de/news/bitcoin-prognose-ende-2027-td-cowen-senkt-das-btc-kursziel-242432/",
+   "ad": false
+  },
+  {
+   "title": "Wurde das Geheimnis um Satoshi Nakamoto gelüftet?",
+   "summary": "Die Gerüchteküche brodelt: Führt die Spur des Bitcoin-Erfinders Satoshi Nakamoto zu Ripple? Das behauptet Charles Hoskinson – und bekommt Gegenwind von Adam Back. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797044400,
+   "url": "https://www.btc-echo.de/news/wurde-das-geheimnis-um-satoshi-nakamoto-gelueftet-242357/",
+   "ad": false
+  },
   {
    "title": "Bitcoin auf null? Was vom Krypto-Space übrig bliebe",
    "summary": "Was passiert, wenn der Bitcoin-Kurs auf null fällt? Ein Gedankenexperiment zeigt, welche Teile des Krypto-Markts überleben könnten. Source: BTC-ECHO BTC-ECHO",
@@ -57,30 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1796959800,
    "url": "https://www.btc-echo.de/news/bitcoin-hard-fork-lummis-will-etf-anleger-vor-schnellen-verkaeufen-schuetzen-242351/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Ausstieg: Hat sich GameStop verzockt?",
-   "summary": "Gut ein Jahr nach dem Einstieg hat GameStop seinen kompletten Bitcoin-Bestand wieder abgestoßen. Für den Videospielhändler endet damit ein teures Experiment. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796918400,
-   "url": "https://www.btc-echo.de/news/bitcoin-ausstieg-hat-sich-gamestop-verzockt-242301/",
-   "ad": false
-  },
-  {
-   "title": "Weitere Zinsanhebungen voraus: Bitcoin schwächelt nach US-Inflationsdaten",
-   "summary": "Die US-Inflationsdaten für den November liegen im Rahmen der Erwartungen. An den Märkten kommt es dennoch zu Abgabedruck. Bitcoin schwächelt in erster Reaktion.",
-   "source": "Blocktrainer",
-   "ts": 1796910663,
-   "url": "https://www.blocktrainer.de/blog/us-inflation-november-bitcoin-kurs",
-   "ad": false
-  },
-  {
-   "title": "BTC Prague 2027 spricht Deutsch: Eigener Blocktrainer-Track für die Community!",
-   "summary": "Die BTC Prague spricht Deutsch! Freut euch auf einen eigenen Blocktrainer-Track und ein exklusives Community-Treffen in Prag.",
-   "source": "Blocktrainer",
-   "ts": 1796900400,
-   "url": "https://www.blocktrainer.de/blog/btc-prague-2027-wird-deutsch-eigener-blocktrainer-track-fuer-die-community",
    "ad": false
   }
  ]
