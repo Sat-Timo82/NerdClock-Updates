@@ -1,86 +1,86 @@
 {
- "updated": 1797070631,
+ "updated": 1797128182,
  "mode": "stichworte",
  "lang": "nl",
  "items": [
   {
-   "title": "Scaramucci says Bitcoin's price may drop into the low-$30,000 range: Report",
-   "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
-   "source": "Cointelegraph",
-   "ts": 1797066780,
-   "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&u",
+   "title": "Bitcoin Bears Take a Hit: Nearly 8,000 BTC in Shorts Liquidated on Binance",
+   "summary": "Binance recorded a reported average of 1,131 BTC in daily short liquidations over seven days. Nearly 8,000 BTC in forced closures raises questions over how much of Bitcoin's rebound can last.",
+   "source": "Bitcoinist",
+   "ts": 1797126522,
+   "url": "https://bitcoinist.com/bitcoin-short-liquidations-binance/",
    "ad": false
   },
   {
-   "title": "Gates Says AI Can Break Bitcoin's Cryptography as Musk Feud Boils Over",
-   "summary": "Bill Gates told CNBC AI can break Bitcoin's cryptography. Bitgo's Mike Belshe pushed back, and Elon Musk called Gates an \"evil liar.\"",
-   "source": "Bitcoin.com News",
-   "ts": 1797062400,
-   "url": "https://news.bitcoin.com/technology/bill-gates-bitcoin/",
-   "ad": false
-  },
-  {
-   "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
-   "summary": "In today's newsletter, Ledger confirms Bitcoin app flaw; BitGo CEO says bitcoin would recover 'pretty fast' from a Satoshi coin dump; and more.",
+   "title": "Bitcoin cryptographer says moving to new signature cryptography 'has to be Bitcoin's top…",
+   "summary": "Tim Ruffing said the new attack OpenAI and Anthropic found could potentially carry a big one-time cost, after which breaking each key could be cheap.",
    "source": "The Block",
-   "ts": 1797054000,
-   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
+   "ts": 1797109927,
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455",
    "ad": false
   },
   {
-   "title": "Bitcoin Reclaims $47K: Scaramucci Sees $30Ks, TD Cowen Cuts Target 34%",
-   "summary": "Bitcoin price climbed back above $47K, but Anthony Scaramucci warns of the low $30Ks, and TD Cowen cut its 2027 BTC target to $104,038.",
+   "title": "Bitcoin's Mining Difficulty Drops 7.18% as Miners Fight for Survival",
+   "summary": "Bitcoin's mining difficulty drops 7.18% as record-low hashprice and shrinking profit margins put miners under mounting financial pressure.",
    "source": "Bitcoin.com News",
-   "ts": 1797053400,
-   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-47k-scaramucci-low-30000s-td-cowen-104k/",
+   "ts": 1797107400,
+   "url": "https://news.bitcoin.com/mining/bitcoins-mining-difficulty-drops-7-18-as-miners-fight-for-survival/",
    "ad": false
   },
   {
-   "title": "Baltimore Sues Bitcoin ATM Operators Bitstop and Express BTM Over Alleged Scam Profits",
-   "summary": "A two-year investigation by Baltimore officials found that at least 45% of cash deposited into Bitstop-branded cryptocurrency kiosks was allegedly linked to fraud.",
+   "title": "Muneeb Ali Warns Scientists Won't Share Crypto Flaws With BTC",
+   "summary": "Stacks founder Muneeb Ali urges Bitcoin devs to upgrade security now, not wait for flaw proof.",
    "source": "Bitcoin.com News",
-   "ts": 1797038100,
-   "url": "https://news.bitcoin.com/regulation-and-legal/baltimore-sues-bitcoin-atm-operators-bitstop-express-btm-alleged-scam-profits/",
+   "ts": 1797103800,
+   "url": "https://news.bitcoin.com/crypto-news/muneeb-ali-warns-scientists-wont-share-crypto-flaws-with-btc/",
    "ad": false
   },
   {
-   "title": "The Patoshi Pattern Decoded: Investigating Satoshi Nakamoto's Bitcoin Fortune",
-   "summary": "Decode the Patoshi pattern and explore the forensic evidence behind Satoshi Nakamoto's mysterious 1.1 million bitcoin fortune.",
-   "source": "Bitcoin.com News",
-   "ts": 1797032700,
-   "url": "https://news.bitcoin.com/featured/patoshi-pattern-decoded-investigating-satoshi-nakamotos-bitcoin-fortune/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Mining Revenue Hits Historic Low, Raising Fears of Fresh BTC Sell-Off",
-   "summary": "Daily bitcoin miner revenue has dropped to an all-time low of roughly $21 per petahash per second, squeezing profit margins and potentially forcing operators to sell accumulated bitcoin reserves to cover bills.",
-   "source": "Bitcoin.com News",
-   "ts": 1797027300,
-   "url": "https://news.bitcoin.com/mining/bitcoin-mining-revenue-hits-historic-low-raising-fears-fresh-btc-sell-off/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin would recover 'pretty fast' if hackers stole and dumped Satoshi's coins, BitGo CEO says",
-   "summary": "Mike Belshe argued that the long-term security of Bitcoin matters more than fighting over the what to do about Satoshi's holdings.",
+   "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday…",
+   "summary": "Bitcoin and Hyperliquid funds were the only two of 15 categories to post weekly inflows, and U.S. spot crypto ETFs took in about $493.3 million combined.",
    "source": "The Block",
-   "ts": 1797014361,
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
+   "ts": 1797102062,
+   "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
    "ad": false
   },
   {
-   "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
-   "summary": "Goldman Sachs asked the SEC to withdraw its Bitcoin Premium Income ETF after seven delays, after buying income ETF issuer NEOS Investments.",
-   "source": "The Block",
-   "ts": 1797011482,
-   "url": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+   "title": "$30B in Bitcoin Fled Quantum-Exposed Addresses in a Week, Chainalysis Reveals",
+   "summary": "Chainalysis says $30B in BTC left quantum-vulnerable addresses in a week, and Galaxy says five entities moved 604,431 BTC after the NSA warning.",
+   "source": "Bitcoin.com News",
+   "ts": 1797098400,
+   "url": "https://news.bitcoin.com/featured/chainalysis-30b-bitcoin-quantum-vulnerable-addresses-galaxy-604k-btc/",
    "ad": false
   },
   {
-   "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-   "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
-   "source": "Cointelegraph",
-   "ts": 1797011024,
-   "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_",
+   "title": "Bitcoin's Sleeping Whales Stir as 2011 and 2013 Wallets Move $26M",
+   "summary": "Long-dormant bitcoin wallets dating back to 2011 and 2013 moved $26 million as December's historic wave of vintage BTC spending continues.",
+   "source": "Bitcoin.com News",
+   "ts": 1797089400,
+   "url": "https://news.bitcoin.com/crypto-news/bitcoins-sleeping-whales-stir-as-2011-and-2013-wallets-move-26m/",
+   "ad": false
+  },
+  {
+   "title": "Shinobi: Bitcoin's Post-Quantum Tripwire Design \"Coercive\" – Users MUST be Free to Choose",
+   "summary": "Bitcoin Magazine Shinobi: Bitcoin's Post-Quantum Tripwire Design \"Coercive\" – Users MUST be Free to Choose The core developers' post-quantum design includes a \"tripwire\" that could switch off elliptic curve spending. This post Shinobi: Bitcoin's Post-Quantum Tripwire Design \"Coercive\" – Users MUST be Free to Choose first…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797087616,
+   "url": "https://bitcoinmagazine.com/videos/shinobi-bitcoins-post-quantum-tripwire-design-coercive-users-must-be-free-to-choose",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin's Cryptographic Future Sparks Revolt Over Sidelining secp256k1",
+   "summary": "Bitcoiners challenge proposals sidelining secp256k1 as Gregory Maxwell, James O'Beirne and others debate cryptographic migration.",
+   "source": "Bitcoin.com News",
+   "ts": 1797084900,
+   "url": "https://news.bitcoin.com/featured/bitcoins-cryptographic-future-sparks-revolt-over-sidelining-secp256k1/",
+   "ad": false
+  },
+  {
+   "title": "Trump Media Sends Another 150 BTC to Binance as Its Wallet Shrinks by 39%",
+   "summary": "Trump Media moved another 150 BTC to Binance on Dec. 11, a week after an identical deposit. Its main wallet has shrunk about 39% since Dec. 3.",
+   "source": "Bitcoin.com News",
+   "ts": 1797076800,
+   "url": "https://news.bitcoin.com/crypto-news/trump-media-150-btc-binance-deposit-wallet-down-39-percent/",
    "ad": false
   }
  ]

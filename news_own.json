@@ -1,7 +1,15 @@
 {
- "updated": 1797070631,
+ "updated": 1797128182,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "td-cowen-senkt-bitcoin-prognose-20-fe8a2",
+   "title": "TD Cowen senkt Bitcoin-Prognose für 2027 auf 104.038 US-Dollar – Quantenrisiken im Fokus",
+   "summary": "TD Cowen reduziert die Bitcoin-Prognose für 2027 auf 104.038 US-Dollar. Quantencomputer und KI sorgen für Unsicherheit am Krypto-Markt.",
+   "ts": 1797113032,
+   "url": "https://nerdminer.de/blogs/news/td-cowen-senkt-bitcoin-prognose-2027-um-35-prozent",
+   "author": "Yannic Fraebel"
+  },
   {
    "id": "quantenfester-bitcoin-konsens-erfo-b9bf4",
    "title": "Bitcoin-Upgrade gegen Quantencomputer: Code in Wochen, Konsens braucht länger",
@@ -233,14 +241,6 @@
    "ts": 1796145065,
    "url": "https://nerdminer.de/blogs/news/blockstream-forscher-jonas-nick-bitcoin-quantensicherheit-2027-vorschlag-shrincs-plus",
    "author": "Yannic Fraebel"
-  },
-  {
-   "id": "american-bitcoin-hut8-460-million--c1930",
-   "title": "American Bitcoin bekommt bis zu $460 Mio. – Bitcoin-Miner räumen Hut 8-Sites",
-   "summary": "American Bitcoin erhält bis zu $460 Mio. von Hut 8, räumt Mining-Sites in Texas & Alberta. Zahlungen decken Schulden, Hut 8 kündigt $7.2B AI-Lease an.",
-   "ts": 1796140627,
-   "url": "https://nerdminer.de/blogs/news/american-bitcoin-hut8-460-million-geraete-umzug-14-9ehs",
-   "author": "Micah Zimmerman Deutsche Übersetzung…"
   }
  ]
 }
