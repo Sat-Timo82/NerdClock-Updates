@@ -1,0 +1,6 @@
+{
+  "name": "NerdQAxe++ (NerdX Beta-Software)",
+  "version": "Nerdminer-0.1.5-beta",
+  "new_install_prompt_erase": true,
+  "builds": [ { "chipFamily": "ESP32-S3", "parts": [ { "path": "nerdx-beta-qaxepp.bin", "offset": 0 } ] } ]
+}
