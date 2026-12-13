@@ -1,86 +1,86 @@
 {
- "updated": 1797128182,
+ "updated": 1797179824,
  "mode": "stichworte",
  "lang": "en",
  "items": [
+  {
+   "title": "Dots Don't Panic: Saylor Signals More Bitcoin Buying Despite $23B Loss",
+   "summary": "Michael Saylor hints at another bitcoin purchase as Strategy faces $23.55 billion in unrealized losses and MSTR shares lose half their value.",
+   "source": "Bitcoin.com News",
+   "ts": 1797179400,
+   "url": "https://news.bitcoin.com/crypto-news/dots-dont-panic-saylor-signals-more-bitcoin-buying-despite-23b-loss/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Faces a $12B Christmas Options Expiry as Traders Turn Defensive",
+   "summary": "Bitcoin futures open interest hits $35.69 billion as options traders turn defensive ahead of a nearly $12 billion Christmas Day expiration.",
+   "source": "Bitcoin.com News",
+   "ts": 1797174000,
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-faces-a-12b-christmas-options-expiry-as-traders-turn-defensive/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin's Quantum Defense, Polymarket Sues Utah, and More – Weekly Recap",
+   "summary": "The U.S. House vote to limit officials' stock trading came as Polymarket took Utah to court over whether prediction markets are protected speech. Both touch on how far regulators can reach.",
+   "source": "Bitcoin.com News",
+   "ts": 1797161400,
+   "url": "https://news.bitcoin.com/featured/bitcoins-quantum-defense-polymarket-sues-utah-and-more-weekly-recap/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Advocates Urge White House to Open AI Crypto Briefings",
+   "summary": "Finney Foundation urges White House to include Bitcoin devs in AI labs' cryptography briefings.",
+   "source": "Bitcoin.com News",
+   "ts": 1797157800,
+   "url": "https://news.bitcoin.com/security/bitcoin-advocates-urge-white-house-to-open-ai-crypto-briefings/",
+   "ad": false
+  },
+  {
+   "title": "Analyst Warns Quantum Threat Is Real, Not a Bitcoin Psyop",
+   "summary": "JPMorgan, Apple, and Cloudflare rush post-quantum upgrades, signaling a real threat to Bitcoin.",
+   "source": "Bitcoin.com News",
+   "ts": 1797151500,
+   "url": "https://news.bitcoin.com/security/analyst-warns-quantum-threat-is-real-not-a-bitcoin-psyop/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Long Liquidations Near $10 Billion. How Much Worse Can It Get?",
+   "summary": "Bitcoin long liquidations have approached $10 billion this quarter. Despite billions in forced closures, renewed futures exposure raises questions about whether the worst is behind Bitcoin.",
+   "source": "Bitcoinist",
+   "ts": 1797134293,
+   "url": "https://bitcoinist.com/bitcoin-long-liquidations-q4-2026/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Spot Demand Hits 500,000 BTC. Why Is Price Still Below $50K?",
+   "summary": "Bitcoin spot demand has climbed to around 500,000 BTC, but weakness in the futures market and mixed ETF flows complicate the recovery.",
+   "source": "Bitcoinist",
+   "ts": 1797133033,
+   "url": "https://bitcoinist.com/bitcoin-spot-demand-500000-btc-price-recovery/",
+   "ad": false
+  },
+  {
+   "title": "Interest in Satoshi Nakamoto Skyrockets Without Bitcoin's Creator Saying a Word",
+   "summary": "Satoshi Nakamoto dominates December's crypto conversation as ancient bitcoin moves, quantum fears mount, and prediction market wagers pile up.",
+   "source": "Bitcoin.com News",
+   "ts": 1797129000,
+   "url": "https://news.bitcoin.com/featured/interest-in-satoshi-nakamoto-skyrockets-without-the-creator-saying-a-word/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Leverage Ratio on Binance Hits 4 Year Low: Is the Worst Over?",
+   "summary": "Binance's Bitcoin futures exposure relative to realized cap has dropped to its lowest level since June 2022. Wider futures data shows why the market is not necessarily out of trouble.",
+   "source": "Bitcoinist",
+   "ts": 1797128752,
+   "url": "https://bitcoinist.com/bitcoin-leverage-ratio-binance-four-year-low/",
+   "ad": false
+  },
   {
    "title": "Bitcoin Bears Take a Hit: Nearly 8,000 BTC in Shorts Liquidated on Binance",
    "summary": "Binance recorded a reported average of 1,131 BTC in daily short liquidations over seven days. Nearly 8,000 BTC in forced closures raises questions over how much of Bitcoin's rebound can last.",
    "source": "Bitcoinist",
    "ts": 1797126522,
    "url": "https://bitcoinist.com/bitcoin-short-liquidations-binance/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin cryptographer says moving to new signature cryptography 'has to be Bitcoin's top…",
-   "summary": "Tim Ruffing said the new attack OpenAI and Anthropic found could potentially carry a big one-time cost, after which breaking each key could be cheap.",
-   "source": "The Block",
-   "ts": 1797109927,
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin's Mining Difficulty Drops 7.18% as Miners Fight for Survival",
-   "summary": "Bitcoin's mining difficulty drops 7.18% as record-low hashprice and shrinking profit margins put miners under mounting financial pressure.",
-   "source": "Bitcoin.com News",
-   "ts": 1797107400,
-   "url": "https://news.bitcoin.com/mining/bitcoins-mining-difficulty-drops-7-18-as-miners-fight-for-survival/",
-   "ad": false
-  },
-  {
-   "title": "Muneeb Ali Warns Scientists Won't Share Crypto Flaws With BTC",
-   "summary": "Stacks founder Muneeb Ali urges Bitcoin devs to upgrade security now, not wait for flaw proof.",
-   "source": "Bitcoin.com News",
-   "ts": 1797103800,
-   "url": "https://news.bitcoin.com/crypto-news/muneeb-ali-warns-scientists-wont-share-crypto-flaws-with-btc/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday…",
-   "summary": "Bitcoin and Hyperliquid funds were the only two of 15 categories to post weekly inflows, and U.S. spot crypto ETFs took in about $493.3 million combined.",
-   "source": "The Block",
-   "ts": 1797102062,
-   "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
-   "ad": false
-  },
-  {
-   "title": "$30B in Bitcoin Fled Quantum-Exposed Addresses in a Week, Chainalysis Reveals",
-   "summary": "Chainalysis says $30B in BTC left quantum-vulnerable addresses in a week, and Galaxy says five entities moved 604,431 BTC after the NSA warning.",
-   "source": "Bitcoin.com News",
-   "ts": 1797098400,
-   "url": "https://news.bitcoin.com/featured/chainalysis-30b-bitcoin-quantum-vulnerable-addresses-galaxy-604k-btc/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin's Sleeping Whales Stir as 2011 and 2013 Wallets Move $26M",
-   "summary": "Long-dormant bitcoin wallets dating back to 2011 and 2013 moved $26 million as December's historic wave of vintage BTC spending continues.",
-   "source": "Bitcoin.com News",
-   "ts": 1797089400,
-   "url": "https://news.bitcoin.com/crypto-news/bitcoins-sleeping-whales-stir-as-2011-and-2013-wallets-move-26m/",
-   "ad": false
-  },
-  {
-   "title": "Shinobi: Bitcoin's Post-Quantum Tripwire Design \"Coercive\" – Users MUST be Free to Choose",
-   "summary": "Bitcoin Magazine Shinobi: Bitcoin's Post-Quantum Tripwire Design \"Coercive\" – Users MUST be Free to Choose The core developers' post-quantum design includes a \"tripwire\" that could switch off elliptic curve spending. This post Shinobi: Bitcoin's Post-Quantum Tripwire Design \"Coercive\" – Users MUST be Free to Choose first…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797087616,
-   "url": "https://bitcoinmagazine.com/videos/shinobi-bitcoins-post-quantum-tripwire-design-coercive-users-must-be-free-to-choose",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin's Cryptographic Future Sparks Revolt Over Sidelining secp256k1",
-   "summary": "Bitcoiners challenge proposals sidelining secp256k1 as Gregory Maxwell, James O'Beirne and others debate cryptographic migration.",
-   "source": "Bitcoin.com News",
-   "ts": 1797084900,
-   "url": "https://news.bitcoin.com/featured/bitcoins-cryptographic-future-sparks-revolt-over-sidelining-secp256k1/",
-   "ad": false
-  },
-  {
-   "title": "Trump Media Sends Another 150 BTC to Binance as Its Wallet Shrinks by 39%",
-   "summary": "Trump Media moved another 150 BTC to Binance on Dec. 11, a week after an identical deposit. Its main wallet has shrunk about 39% since Dec. 3.",
-   "source": "Bitcoin.com News",
-   "ts": 1797076800,
-   "url": "https://news.bitcoin.com/crypto-news/trump-media-150-btc-binance-deposit-wallet-down-39-percent/",
    "ad": false
   }
  ]

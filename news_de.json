@@ -1,8 +1,56 @@
 {
- "updated": 1797128182,
+ "updated": 1797179824,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Bitcoin-Kryptographie geknackt? Elon Musk attackiert Bill Gates",
+   "summary": "Microsoft-Gründer Bill Gates behauptet, dass KI die Bitcoin-Kryptographie geknackt hätte. Warum die Reaktion nicht lange auf sich warten lässt – und Elon Musk in den Ring steigt. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797177600,
+   "url": "https://www.btc-echo.de/news/bitcoin-geknackt-elon-musk-attackiert-bill-gates-242461/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin unter Quanten-Schock: Diese Kryptowährungen haben bereits vorgesorgt",
+   "summary": "Nach der NSA-Warnung arbeiten Bitcoin-Entwickler an einem quantenresistenten Upgrade. Andere Kryptowährungen sind schon weiter, ganz geschützt sind aber auch sie nicht. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797166800,
+   "url": "https://www.btc-echo.de/news/diese-coins-sind-quantensicher-vor-bitcoin-242416/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin-Kurs unter 50.000 US-Dollar: Diese Investoren kaufen den Boden",
+   "summary": "Der Bitcoin-Bärenmarkt könnte antizyklischen Anlegern eine attraktive Einstiegschance bieten. Doch es sind nicht die Institutionellen, die jetzt zuschlagen. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797158220,
+   "url": "https://www.btc-echo.de/news/bitcoin-mit-60-prozent-rabatt-wer-jetzt-kauft-242452/",
+   "ad": false
+  },
+  {
+   "title": "Krypto zu Weihnachten: 5 Geschenkideen für echte Bitcoin-Fans",
+   "summary": "Krypto-Geschenke zu Weihnachten: 5 Ideen für Bitcoin-Fans, von der Hardware Wallet bis zur Steuersoftware. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797156000,
+   "url": "https://www.btc-echo.de/news/krypto-geschenke-fuer-weihnachten-242246/",
+   "ad": false
+  },
+  {
+   "title": "\"Bitcoin ist letztendlich Rattengift\"",
+   "summary": "Mit ungewöhnlich harten Worten teilt Starinvestor Michael Burry gegen Bitcoin aus. Warum er für die Kryptowährung keine rosigen Zeiten erwartet. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797143400,
+   "url": "https://www.btc-echo.de/news/bitcoin-ist-letztendlich-rattengift-242447/",
+   "ad": false
+  },
+  {
+   "title": "Vertrauen in Bitcoin verloren? Dieser Core-Entwickler erwägt den BTC-Verkauf",
+   "summary": "Ein Core-Entwickler, der seit 2011 Bitcoin hält, denkt über den Verkauf nach und setzt eine Frist. Dazu: die Zinserhöhung der Fed und neuer Ärger um die Haltefrist. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797130800,
+   "url": "https://www.btc-echo.de/news/vertrauen-in-bitcoin-verloren-dieser-core-entwickler-erwaegt-den-btc-verkauf-242406/",
+   "ad": false
+  },
   {
    "title": "Wie gefährdet ist Bitcoin wirklich? Neue Erkenntnisse und mehrere konkrete Upgrade-Vorschläge",
    "summary": "Wie gefährdet ist Bitcoin durch KI und Quantencomputer? Neue Erkenntnisse zur Kryptografie-Bedrohung und drei konkrete Upgrade-Vorschläge im Überblick.",
@@ -33,54 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1797073436,
    "url": "https://www.btc-echo.de/news/bitcoin-etfs-sammeln-571-millionen-dollar-ein-242438/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin ohne zentrale Uhr: Diese Idee von Satoshi Nakamoto hält das Netzwerk zusammen",
-   "summary": "Wer hat das Geld zuerst bekommen? Ohne zentrale Uhr und ohne Instanz, die Transaktionen sortiert, muss Bitcoin diese Frage trotzdem jedes Mal eindeutig beantworten. Möglich macht das eine Idee von Satoshi Nakamoto. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797069600,
-   "url": "https://www.btc-echo.de/news/bitcoin-zeitrechung-so-funktioniert-die-blockchain-242430/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Prognose bis Ende 2027: TD Cowen senkt das BTC-Kursziel",
-   "summary": "Eigentlich hatte die US-Investmentbank TD Cowen einen Bitcoin-Kurs von 159.000 US-Dollar bis Ende 2027 erwartet. Doch nun senkt sie ihre Krypto-Prognosen deutlich. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797063520,
-   "url": "https://www.btc-echo.de/news/bitcoin-prognose-ende-2027-td-cowen-senkt-das-btc-kursziel-242432/",
-   "ad": false
-  },
-  {
-   "title": "Wurde das Geheimnis um Satoshi Nakamoto gelüftet?",
-   "summary": "Die Gerüchteküche brodelt: Führt die Spur des Bitcoin-Erfinders Satoshi Nakamoto zu Ripple? Das behauptet Charles Hoskinson – und bekommt Gegenwind von Adam Back. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797044400,
-   "url": "https://www.btc-echo.de/news/wurde-das-geheimnis-um-satoshi-nakamoto-gelueftet-242357/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin auf null? Was vom Krypto-Space übrig bliebe",
-   "summary": "Was passiert, wenn der Bitcoin-Kurs auf null fällt? Ein Gedankenexperiment zeigt, welche Teile des Krypto-Markts überleben könnten. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797012000,
-   "url": "https://www.btc-echo.de/news/bitcoin-auf-null-was-vom-krypto-space-uebrig-bliebe-242343/",
-   "ad": false
-  },
-  {
-   "title": "\"KI wird dir deinen Job stehlen, lange bevor sie deine Bitcoin stiehlt\"",
-   "summary": "Der Bitcoin-Kurs zeigt leichte Erholungstendenzen, doch die Stimmung bleibt gedrückt. Nun äußert sich Michael Saylor zur Quantencomputer-Debatte – und warnt vor einem schwerwiegenden Fehler. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797004800,
-   "url": "https://www.btc-echo.de/news/ki-stiehlt-deinen-job-lange-vor-deinen-bitcoin-242333/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin kaufen oder warten? So geht ein Trading-Experte beim Vermögensaufbau vor",
-   "summary": "Kaufen, halten oder Gewinne sichern? Nach dem Kurseinbruch stellen sich viele Anleger diese Frage. Trading-Experte Florian Sondershausen verrät, nach welchen Regeln er bei Bitcoin ein- und aussteigt. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1796983200,
-   "url": "https://www.btc-echo.de/news/bitcoin-trading-im-crash-das-raet-ein-experte-242360/",
    "ad": false
   }
  ]

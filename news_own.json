@@ -1,7 +1,15 @@
 {
- "updated": 1797128182,
+ "updated": 1797179824,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "scaramucci-bitcoin-kurs-niedriger--67470",
+   "title": "Scaramucci warnt: Bitcoin könnte auf knapp über 30.000 US-Dollar fallen",
+   "summary": "Anthony Scaramucci erwartet weitere Bitcoin-Kapitulation bis in die niedrigen 30.000er. Sicherheit und ein mögliches Upgrade stehen im Fokus.",
+   "ts": 1797149755,
+   "url": "https://nerdminer.de/blogs/news/scaramucci-bitcoin-kurs-niedriger-30000er-bereich-verkaufswelle",
+   "author": "Yannic Fraebel"
+  },
   {
    "id": "td-cowen-senkt-bitcoin-prognose-20-fe8a2",
    "title": "TD Cowen senkt Bitcoin-Prognose für 2027 auf 104.038 US-Dollar – Quantenrisiken im Fokus",
@@ -233,14 +241,6 @@
    "ts": 1796152623,
    "url": "https://nerdminer.de/blogs/news/fireblocks-quantensichere-bitcoin-kostenreduktion",
    "author": "Micah Zimmerman Deutsche Übersetzung…"
-  },
-  {
-   "id": "blockstream-forscher-jonas-nick-bi-1e093",
-   "title": "Bitcoin 2027 quantensicher machen: Blockstream plant Upgrade mit SHRINCS+",
-   "summary": "Blockstream arbeitet an einem Bitcoin-Upgrade gegen Quantencomputer. Der Plan setzt auf SHRINCS+ und quantenresistente Adressen.",
-   "ts": 1796145065,
-   "url": "https://nerdminer.de/blogs/news/blockstream-forscher-jonas-nick-bitcoin-quantensicherheit-2027-vorschlag-shrincs-plus",
-   "author": "Yannic Fraebel"
   }
  ]
 }
