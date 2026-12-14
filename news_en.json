@@ -1,86 +1,86 @@
 {
- "updated": 1797179824,
+ "updated": 1797230773,
  "mode": "stichworte",
  "lang": "en",
  "items": [
   {
-   "title": "Dots Don't Panic: Saylor Signals More Bitcoin Buying Despite $23B Loss",
-   "summary": "Michael Saylor hints at another bitcoin purchase as Strategy faces $23.55 billion in unrealized losses and MSTR shares lose half their value.",
+   "title": "Bitcoin $100K in 2027: Grayscale Finds 28% Odds 'Strikingly Conservative'",
+   "summary": "Bitcoin options implied a 28% chance of touching $100,000 by the end of 2027. Grayscale viewed those odds as too conservative.",
    "source": "Bitcoin.com News",
-   "ts": 1797179400,
-   "url": "https://news.bitcoin.com/crypto-news/dots-dont-panic-saylor-signals-more-bitcoin-buying-despite-23b-loss/",
+   "ts": 1797229800,
+   "url": "https://news.bitcoin.com/featured/bitcoin-100k-in-2027-grayscale-finds-28-odds-strikingly-conservative/",
    "ad": false
   },
   {
-   "title": "Bitcoin Faces a $12B Christmas Options Expiry as Traders Turn Defensive",
-   "summary": "Bitcoin futures open interest hits $35.69 billion as options traders turn defensive ahead of a nearly $12 billion Christmas Day expiration.",
-   "source": "Bitcoin.com News",
-   "ts": 1797174000,
-   "url": "https://news.bitcoin.com/market-updates/bitcoin-faces-a-12b-christmas-options-expiry-as-traders-turn-defensive/",
+   "title": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy",
+   "summary": "The bitcoin OG received 3,901 BTC when the stack was valued at about $35.77 million in 2020., according to onchain data.",
+   "source": "The Block",
+   "ts": 1797222877,
+   "url": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
    "ad": false
   },
   {
-   "title": "Bitcoin's Quantum Defense, Polymarket Sues Utah, and More – Weekly Recap",
-   "summary": "The U.S. House vote to limit officials' stock trading came as Polymarket took Utah to court over whether prediction markets are protected speech. Both touch on how far regulators can reach.",
+   "title": "$672M in 'Lost' Bitcoin Moves in 3 Days, Chainalysis Data Shows",
+   "summary": "Bitcoin untouched for at least a decade left addresses vulnerable to quantum attacks, with most of the value moving over three days, Chainalysis data shows.",
    "source": "Bitcoin.com News",
-   "ts": 1797161400,
-   "url": "https://news.bitcoin.com/featured/bitcoins-quantum-defense-polymarket-sues-utah-and-more-weekly-recap/",
+   "ts": 1797222600,
+   "url": "https://news.bitcoin.com/featured/672m-in-lost-bitcoin-moves-in-3-days-chainalysis-data-shows/",
    "ad": false
   },
   {
-   "title": "Bitcoin Advocates Urge White House to Open AI Crypto Briefings",
-   "summary": "Finney Foundation urges White House to include Bitcoin devs in AI labs' cryptography briefings.",
-   "source": "Bitcoin.com News",
-   "ts": 1797157800,
-   "url": "https://news.bitcoin.com/security/bitcoin-advocates-urge-white-house-to-open-ai-crypto-briefings/",
-   "ad": false
-  },
-  {
-   "title": "Analyst Warns Quantum Threat Is Real, Not a Bitcoin Psyop",
-   "summary": "JPMorgan, Apple, and Cloudflare rush post-quantum upgrades, signaling a real threat to Bitcoin.",
-   "source": "Bitcoin.com News",
-   "ts": 1797151500,
-   "url": "https://news.bitcoin.com/security/analyst-warns-quantum-threat-is-real-not-a-bitcoin-psyop/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Long Liquidations Near $10 Billion. How Much Worse Can It Get?",
-   "summary": "Bitcoin long liquidations have approached $10 billion this quarter. Despite billions in forced closures, renewed futures exposure raises questions about whether the worst is behind Bitcoin.",
+   "title": "Bitcoin Price Finally Breaks 9-Week Losing Streak: Is the Worst Over?",
+   "summary": "Bitcoin has recorded its first weekly gain in ten weeks. A closer look at the recovery and ETF inflows shows how much ground BTC still needs to regain.",
    "source": "Bitcoinist",
-   "ts": 1797134293,
-   "url": "https://bitcoinist.com/bitcoin-long-liquidations-q4-2026/",
+   "ts": 1797220800,
+   "url": "https://bitcoinist.com/bitcoin-price-nine-week-losing-streak/",
    "ad": false
   },
   {
-   "title": "Bitcoin Spot Demand Hits 500,000 BTC. Why Is Price Still Below $50K?",
-   "summary": "Bitcoin spot demand has climbed to around 500,000 BTC, but weakness in the futures market and mixed ETF flows complicate the recovery.",
+   "title": "Bitcoin Quantum Threat: $30 Billion in BTC Moves to Safer Wallets",
+   "summary": "More than $30 billion in Bitcoin has moved out of quantum-vulnerable addresses, but millions of BTC remain exposed to potential future attacks.",
    "source": "Bitcoinist",
-   "ts": 1797133033,
-   "url": "https://bitcoinist.com/bitcoin-spot-demand-500000-btc-price-recovery/",
+   "ts": 1797219312,
+   "url": "https://bitcoinist.com/bitcoin-quantum-threat-30-billion-wallet-migration/",
    "ad": false
   },
   {
-   "title": "Interest in Satoshi Nakamoto Skyrockets Without Bitcoin's Creator Saying a Word",
-   "summary": "Satoshi Nakamoto dominates December's crypto conversation as ancient bitcoin moves, quantum fears mount, and prediction market wagers pile up.",
+   "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+   "summary": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis.",
+   "source": "Cointelegraph",
+   "ts": 1797215113,
+   "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin's Million-Block Countdown Begins With the 2028 Halving in Sight",
+   "summary": "Bitcoin is approaching a historic milestone, with roughly 20,000 blocks separating the network from block 1,000,000 as of Dec. 13, 2026. Meanwhile, fewer than 70,000 blocks remain until its fifth halving, which will reduce the issuance of new bitcoin by another 50%. Key TakeawaysBitcoin is projected to reach block 1,000,000…",
    "source": "Bitcoin.com News",
-   "ts": 1797129000,
-   "url": "https://news.bitcoin.com/featured/interest-in-satoshi-nakamoto-skyrockets-without-the-creator-saying-a-word/",
+   "ts": 1797208200,
+   "url": "https://news.bitcoin.com/featured/bitcoins-million-block-countdown-begins-with-the-2028-halving-in-sight/",
    "ad": false
   },
   {
-   "title": "Bitcoin Leverage Ratio on Binance Hits 4 Year Low: Is the Worst Over?",
-   "summary": "Binance's Bitcoin futures exposure relative to realized cap has dropped to its lowest level since June 2022. Wider futures data shows why the market is not necessarily out of trouble.",
-   "source": "Bitcoinist",
-   "ts": 1797128752,
-   "url": "https://bitcoinist.com/bitcoin-leverage-ratio-binance-four-year-low/",
+   "title": "Ledger Bug Fallout Deepens as Bitcoin Thefts Mount and $37M in KAS Moves",
+   "summary": "Ledger's signing flaw fallout expands as researchers document additional bitcoin and Ordinals thefts alongside a $37 million kaspa (KAS) transfer.",
+   "source": "Bitcoin.com News",
+   "ts": 1797201000,
+   "url": "https://news.bitcoin.com/security/ledger-bug-fallout-deepens-as-bitcoin-thefts-mount-and-37m-in-kas-moves/",
    "ad": false
   },
   {
-   "title": "Bitcoin Bears Take a Hit: Nearly 8,000 BTC in Shorts Liquidated on Binance",
-   "summary": "Binance recorded a reported average of 1,131 BTC in daily short liquidations over seven days. Nearly 8,000 BTC in forced closures raises questions over how much of Bitcoin's rebound can last.",
-   "source": "Bitcoinist",
-   "ts": 1797126522,
-   "url": "https://bitcoinist.com/bitcoin-short-liquidations-binance/",
+   "title": "Bitcoin Gains 2.6% in Turbulent Week as Zcash Reverses Quantum Scare Rally",
+   "summary": "Bitcoin finishes the week up 2.6% at $47,906 after a Fed rate hike and inflation data rattle crypto markets, while zcash tumbles 14.3% and TRON gains.",
+   "source": "Bitcoin.com News",
+   "ts": 1797198300,
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-gains-2-6-in-turbulent-week-as-zcash-reverses-quantum-scare-rally/",
+   "ad": false
+  },
+  {
+   "title": "Saylor hints at another bitcoin buy as Strategy's STRC buybacks top $2 billion this quarter",
+   "summary": "Nearly 92% of the money Strategy raised selling common stock in the week ending Dec. 6 went toward STRC buybacks.",
+   "source": "The Block",
+   "ts": 1797191359,
+   "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
    "ad": false
   }
  ]

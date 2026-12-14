@@ -1,8 +1,24 @@
 {
- "updated": 1797179824,
+ "updated": 1797230773,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Was für Bitcoin und Krypto diese Woche wichtig wird",
+   "summary": "Frische Daten zu den US-Erzeugerpreisen sowie die Zinsentscheide von EZB und BoJ könnten die Kursentwicklung von Bitcoin (BTC) maßgeblich beeinflussen. Was diese Woche wichtig wird. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797217200,
+   "url": "https://www.btc-echo.de/news/was-wird-fuer-bitcoin-und-krypto-diese-woche-wichtig-74-242429/",
+   "ad": false
+  },
+  {
+   "title": "\"Das ist kein Grund zur Panik\": Bitcoin-Experte nennt die echten KI-Risiken",
+   "summary": "KI und Quantencomputer bedrohen die Sicherheit von Bitcoin. Doch wie geht es nun weiter? Trezor-Experte Jan Matejek erklärt, wo die echten Gefahren lauern und wie sich Anleger darauf vorbereiten. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797184800,
+   "url": "https://www.btc-echo.de/news/kein-grund-zur-panik-bitcoin-experte-nennt-ki-risiken-242421/",
+   "ad": false
+  },
   {
    "title": "Bitcoin-Kryptographie geknackt? Elon Musk attackiert Bill Gates",
    "summary": "Microsoft-Gründer Bill Gates behauptet, dass KI die Bitcoin-Kryptographie geknackt hätte. Warum die Reaktion nicht lange auf sich warten lässt – und Elon Musk in den Ring steigt. Source: BTC-ECHO BTC-ECHO",
@@ -65,22 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1797091200,
    "url": "https://www.btc-echo.de/news/hat-bitcoin-den-boden-gefunden-arthur-hayes-kauft-bereits-zcash-242404/",
-   "ad": false
-  },
-  {
-   "title": "Nicht nur Bitcoin-Taproot betroffen: Diese Ledger-Nutzer sollten jetzt handeln",
-   "summary": "Ein Fehler bei der Erstellung von Signatur-Zufallszahlen gefährdet die Private Keys zahlreicher Ledger-Nutzer. Wie Betroffene ihre Coins jetzt retten. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797088873,
-   "url": "https://www.btc-echo.de/news/ledger-warnt-diese-krypto-anleger-sollten-jetzt-handeln-242444/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin ETFs sammeln 571 Millionen Dollar ein",
-   "summary": "BlackRock, Fidelity und Co. erzielen mit ihren Bitcoin ETFs wieder grüne Zahlen. Können die Wall-Street-Riesen eine nachhaltige Krypto-Erholung einleiten? Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797073436,
-   "url": "https://www.btc-echo.de/news/bitcoin-etfs-sammeln-571-millionen-dollar-ein-242438/",
    "ad": false
   }
  ]
