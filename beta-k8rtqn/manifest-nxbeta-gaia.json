@@ -1,6 +1,6 @@
 {
   "name": "NerdAxe Gaia (NerdX Beta-Software)",
-  "version": "Nerdminer-0.1.6-beta",
+  "version": "Nerdminer-0.1.10-beta",
   "new_install_prompt_erase": true,
   "builds": [ { "chipFamily": "ESP32-S3", "parts": [ { "path": "nerdx-beta-gaia.bin", "offset": 0 } ] } ]
 }
