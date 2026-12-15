@@ -1,0 +1,13 @@
+Fehlerhafte Zufallswerte gefährdeten Taproot-Signaturen
+
+Ledger hat eine Schwachstelle in der Ledger-OS-Funktion cx_bn_rng() entdeckt. Die sechs niedrigsten Zufallsbits blieben konstant, wodurch Apps im Random-Nonce-Modus Informationen über Bitcoin-Taproot-Private-Keys preisgeben konnten. Ein Angreifer hätte bei genügend öffentlichen Signaturen desselben Keys möglicherweise den privaten Schlüssel rekonstruieren können.
+
+Betroffene Apps und wichtige Entwarnungen
+
+Betroffen waren unter anderem die Apps für Bitcoin Taproot, Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi und Solar. Secret Recovery Phrases sowie der echte Hardware-Zufallszahlengenerator waren nicht betroffen. Die Bitcoin-App ab Version 2.6.0 nutzt bereits aus anderen Gründen synthetische Nonces.
+
+Ledger empfiehlt Updates und den Umzug von Guthaben
+
+Nutzer, die seit dem 12. November 2026 Bitcoin von Taproot-Konten mit bc1p -Adresse über eine ältere Bitcoin-App versendet haben, sollten das Konto als potenziell kompromittiert betrachten. Nano-S-Nutzer sollen auf Ledger OS 2.1.0 aktualisieren, ihre Apps neu installieren und Guthaben auf ein Native-SegWit-Konto mit bc1q -Adresse verschieben. Ledger veröffentlichte am 11. Dezember einen Fix und will künftige Ledger-OS-Releases durch zusätzliche statistische Tests absichern.
+
+Dein Bitcoin-Miner für zu Hause

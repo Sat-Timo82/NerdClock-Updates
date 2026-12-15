@@ -1,8 +1,48 @@
 {
- "updated": 1797305417,
+ "updated": 1797378350,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Historischer Bärenmarkt: Kann Bitcoin auch diese Krise meistern?",
+   "summary": "Bitcoin erlebt einen außergewöhnlichen Stresstest. Wieso der Bärenmarkt anders ist und wie sich die Herausforderungen in Chancen verwandeln könnten.",
+   "source": "Blocktrainer",
+   "ts": 1797364759,
+   "url": "https://www.blocktrainer.de/blog/historischer-baerenmarkt-kann-bitcoin-auch-diese-krise-meistern",
+   "ad": false
+  },
+  {
+   "title": "Hat sich Strategy mit STRC verkalkuliert? Saylors Firma räumt Fehler ein",
+   "summary": "Strategy gibt erstmals offen zu, bei seiner Vorzugsaktie STRC übertrieben zu haben. Die Folgen tragen vor allem die Aktionäre. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797356500,
+   "url": "https://www.btc-echo.de/news/hat-sich-strategy-mit-strc-verkalkuliert-saylors-firma-raeumt-fehler-ein-242572/",
+   "ad": false
+  },
+  {
+   "title": "Quanten-Angst bei Bitcoin: Strike CEO sieht \"Gelegenheit, den Dip zu kaufen\"",
+   "summary": "Während der Markt die Quantengefahr fürchtet, sieht Strike-CEO Jack Mallers eine Kaufgelegenheit. Ein Upgrade braucht Bitcoin trotzdem, aber nicht um jeden Preis. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797336349,
+   "url": "https://www.btc-echo.de/news/quanten-angst-bei-bitcoin-strike-ceo-sieht-gelegenheit-den-dip-zu-kaufen-242525/",
+   "ad": false
+  },
+  {
+   "title": "Trump Media in der Bitcoin-Falle: Droht jetzt der Zwangsverkauf?",
+   "summary": "Bitcoin notiert wieder dort, wo Trump Media Anfang Dezember Geld nachschießen musste. Seitdem wandern regelmäßig BTC zur Krypto-Börse Binance. Trennt sich der Konzern jetzt von seinen Bitcoin? Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797328401,
+   "url": "https://www.btc-echo.de/news/trump-media-in-der-bitcoin-falle-droht-jetzt-der-zwangsverkauf-242514/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin fällt unter 45.000 USD: Dollar-Rally und ETF-Abflüsse bringen neuen Gegenwind",
+   "summary": "Der Bitcoin-Kurs fällt unter 45.000 US-Dollar. Insbesondere ein starker Dollar sowie die Nettoabflüsse bei den Spot ETFs belasten derzeit den Markt. Diese Termine zählen jetzt. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797318535,
+   "url": "https://www.btc-echo.de/news/bitcoin-faellt-unter-45-000-usd-dollar-rally-und-china-schwaeche-belasten-242512/",
+   "ad": false
+  },
   {
    "title": "Wie krisenfest ist Michael Saylors Bitcoin-Imperium?",
    "summary": "Die MSTR-Aktie hat in drei Wochen fast ein Drittel verloren, Michael Saylor gibt sich dennoch gelassen. Hinter der Fassade hat Strategy seinen Kurs allerdings längst geändert. Source: BTC-ECHO BTC-ECHO",
@@ -41,46 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1797255032,
    "url": "https://www.btc-echo.de/news/michael-saylor-kauft-500-bitcoin-nach-trotz-milliardenverlusten-242492/",
-   "ad": false
-  },
-  {
-   "title": "Wale entdecken Litecoin wieder: Gelingt dem Krypto-Urgestein der Ausbruch?",
-   "summary": "Litecoin wird 15 Jahre alt und bekommt neue Aufmerksamkeit. Coinbase schichtet seine LTC-Bestände um und große Wallets kaufen zu. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797253200,
-   "url": "https://www.btc-echo.de/news/grossanleger-entdecken-ltc-wieder-242479/",
-   "ad": false
-  },
-  {
-   "title": "Weniger Emissionen beim Bitcoin-Mining als Ende 2019 trotz zehnfacher Hashrate",
-   "summary": "Die Treibhausgasemissionen des Bitcoin-Netzwerks liegen trotz zehnfacher Hashrate unter dem Niveau von 2019. Der Energiemix wird zunehmend nachhaltiger.",
-   "source": "Blocktrainer",
-   "ts": 1797246900,
-   "url": "https://www.blocktrainer.de/blog/weniger-emissionen-beim-bitcoin-mining-als-ende-2019-trotz-zehnfacher-hashrate",
-   "ad": false
-  },
-  {
-   "title": "\"Bitcoin eher der Kaviar\": Wie Investmentpunk Gerald Hörhan sein Vermögen aufbaut",
-   "summary": "Bitcoin ist für ihn eine Ergänzung, das Fundament seines Vermögens sind Immobilien. Im exklusiven Interview mit BTC-ECHO erklärt Investmentpunk Gerald Hörhan, warum er Bitcoin trotz Überzeugung nicht an erste Stelle setzt und welche Denkfehler Anleger teuer zu stehen kommen. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797242400,
-   "url": "https://www.btc-echo.de/news/investment-experte-erklaert-bitcoin-strategie-242415/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Erholung verliert an Dynamik: Drei weitere Zinserhöhungen stehen bevor",
-   "summary": "Der US-Dollar steigt seit sieben Wochen ohne Pause und Japan steuert auf den höchsten Leitzins seit 1995 zu. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797231617,
-   "url": "https://www.btc-echo.de/news/bitcoin-erholung-verliert-an-dynamik-drei-weitere-zinserhoehungen-stehen-bevor-242467/",
-   "ad": false
-  },
-  {
-   "title": "Was für Bitcoin und Krypto diese Woche wichtig wird",
-   "summary": "Frische Daten zu den US-Erzeugerpreisen sowie die Zinsentscheide von EZB und BoJ könnten die Kursentwicklung von Bitcoin (BTC) maßgeblich beeinflussen. Was diese Woche wichtig wird. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797217200,
-   "url": "https://www.btc-echo.de/news/was-wird-fuer-bitcoin-und-krypto-diese-woche-wichtig-74-242429/",
    "ad": false
   }
  ]

@@ -1,7 +1,23 @@
 {
- "updated": 1797305417,
+ "updated": 1797378350,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "ledger-os-zufallsbits-fehler-leakt-80adf",
+   "title": "Ledger warnt: Wallet-Bug gefährdete Bitcoin-Taproot-Keys",
+   "summary": "Ein Ledger-Bug konnte Taproot-Private-Keys gefährden. Betroffene Nutzer sollten Apps aktualisieren und ihre Bitcoin auf neue bc1q-Adressen verschieben.",
+   "ts": 1797345961,
+   "url": "https://nerdminer.de/blogs/news/ledger-os-zufallsbits-fehler-leakt-bitcoin-taproot-privatschluessel",
+   "author": "Yannic Fraebel"
+  },
+  {
+   "id": "bitcoin-kryptografie-gegen-gold-an-06028",
+   "title": "Peter Schiff zweifelt an Bitcoins Post-Quanten-Zukunft – ist Gold im Vorteil?",
+   "summary": "Peter Schiff warnt, dass fortgeschrittene Computer Bitcoins Kryptografie knacken könnten. Die Debatte stellt Bitcoin und Gold gegenüber.",
+   "ts": 1797292191,
+   "url": "https://nerdminer.de/blogs/news/bitcoin-kryptografie-gegen-gold-anpassungsfaehigkeit",
+   "author": "Patrick Green Deutsche Übersetzung…"
+  },
   {
    "id": "strategy-kauft-500-bitcoin-auf-853-7571b",
    "title": "Strategy kauft 500 BTC: Bitcoin beendet neunwöchige Verlustserie",
@@ -225,22 +241,6 @@
    "ts": 1796224741,
    "url": "https://nerdminer.de/blogs/news/bitcoin-faellt-auf-tiefsten-monatsstand-seit-2022",
    "author": "Micah Zimmerman Deutsche Übersetzung…"
-  },
-  {
-   "id": "bitcoin-fast-61000-rally-zinsen-10-2aba7",
-   "title": "Bitcoin hält bei $60.500 – 10-jährige Treasury Yields über 5%, Miner & Coinbase im Fokus",
-   "summary": "Bitcoin stabil bei rund $60.500, während 10-jährige Treasury Yields über 5% steigen. Miner, Coinbase und Tokenization sorgen für positiven Ausblick.",
-   "ts": 1796164618,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-fast-61000-rally-zinsen-10jahr-ueber-5",
-   "author": "Micah Zimmerman Deutsche Übersetzung…"
-  },
-  {
-   "id": "bitcoin-erholung-verliert-schwung--f37ea",
-   "title": "Bitcoin stagniert bei 61.000 Dollar: Nahost-Spannungen treiben Ölpreis",
-   "summary": "Bitcoin erholt sich nur kurz auf 61.000 Dollar. ETF-Abflüsse, extreme Angst und neue Nahost-Spannungen setzen den Kryptomarkt unter Druck.",
-   "ts": 1796157058,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-erholung-verliert-schwung-etf-abflusse",
-   "author": "Yannic Fraebel"
   }
  ]
 }
