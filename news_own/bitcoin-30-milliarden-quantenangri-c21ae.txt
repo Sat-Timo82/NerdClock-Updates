@@ -1,0 +1,13 @@
+Bitcoin fließt aus potenziell gefährdeten Adressen
+
+Innerhalb von rund einer Woche nach einer Warnung der NSA wurden Bitcoin im Wert von mehr als 30 Mrd. US-Dollar aus Adressen bewegt, die künftig durch Quantencomputer gefährdet sein könnten. Bei über 610.000 Transaktionen sank der Anteil der Coins in solchen Adressen von 35,9 auf 33 Prozent.
+
+Börsen und Wallets verschieben große BTC-Bestände
+
+Non-Custodial-Wallets transferierten 7,6-mal mehr Bitcoin als üblich in sicherere Adressen, während Börsen und andere Services ihre Transfers etwa vervierfachten. Fünf Unternehmen bewegten zusammen mindestens 604.431 BTC, darunter Binance mit 340.525 BTC, Upbit mit 200.940 BTC und River mit 32.231,62 BTC in einer einzelnen Transaktion.
+
+Auch alte Bitcoin-Bestände werden aktiviert
+
+Fast 1 Mrd. US-Dollar in lange ruhenden Bitcoin wurde ebenfalls bewegt, darunter Coins aus der Mining-Frühzeit ab etwa 2009. Galaxy Research identifizierte 19.860 BTC aus 397 frühen Block-Rewards, die nicht mit Satoshi Nakamoto verbunden waren; nur 3 Prozent davon flossen direkt zu Börsen. Von den geschätzten 3,61 Millionen verlorenen Bitcoin liegen rund 2 Millionen in potenziell gefährdeten Adressen, doch während des Untersuchungszeitraums wurde nur etwa 1 Prozent dieser Bestände bewegt.
+
+Dein Bitcoin-Miner für zu Hause

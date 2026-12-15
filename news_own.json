@@ -1,7 +1,23 @@
 {
- "updated": 1797230773,
+ "updated": 1797305417,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "strategy-kauft-500-bitcoin-auf-853-7571b",
+   "title": "Strategy kauft 500 BTC: Bitcoin beendet neunwöchige Verlustserie",
+   "summary": "Strategy kauft 500 BTC, während Bitcoin die neunwöchige Verlustserie beendet. ETF-Zuflüsse stärken die Hoffnung auf eine Erholung.",
+   "ts": 1797260035,
+   "url": "https://nerdminer.de/blogs/news/strategy-kauft-500-bitcoin-auf-853500-btc",
+   "author": "Yannic Fraebel"
+  },
+  {
+   "id": "bitcoin-30-milliarden-quantenangri-c21ae",
+   "title": "Chainalysis: Bitcoin im Wert von 30 Mrd. US-Dollar flieht aus Quantenrisiko-Adressen",
+   "summary": "Nach einer NSA-Warnung wurden Bitcoin im Wert von über 30 Mrd. US-Dollar aus potenziell quantengefährdeten Adressen verschoben.",
+   "ts": 1797247794,
+   "url": "https://nerdminer.de/blogs/news/bitcoin-30-milliarden-quantenangriffsgefaehrdete-adressen",
+   "author": "Yannic Fraebel"
+  },
   {
    "id": "scaramucci-bitcoin-kurs-niedriger--67470",
    "title": "Scaramucci warnt: Bitcoin könnte auf knapp über 30.000 US-Dollar fallen",
@@ -225,22 +241,6 @@
    "ts": 1796157058,
    "url": "https://nerdminer.de/blogs/news/bitcoin-erholung-verliert-schwung-etf-abflusse",
    "author": "Yannic Fraebel"
-  },
-  {
-   "id": "bitcoin-testet-support-zone-54000--d5550",
-   "title": "Glassnode: Bitcoin testet Support-Zone bei 54.000 bis 59.000 US-Dollar nach acht Verlustwochen",
-   "summary": "Bitcoin hält eine kritische Support-Zone bei 54.000 bis 59.000 US-Dollar. Glassnode bleibt vorsichtig bullish, warnt aber vor einem tieferen Abverkauf.",
-   "ts": 1796157058,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-testet-support-zone-54000-59000-tieferer-absturz",
-   "author": "Yannic Fraebel"
-  },
-  {
-   "id": "fireblocks-quantensichere-bitcoin--cf990",
-   "title": "Fireblocks: Quantum-Safe Bitcoin-Transaktionen jetzt für nur ~$3",
-   "summary": "Fireblocks senkt Post-Quantum-Bitcoin-Transaktionskosten von ~$60 auf ~$3. Hybrid ECDSA+Hash, NIST-konform, aber non-standard – Miner-Broadcast nötig.",
-   "ts": 1796152623,
-   "url": "https://nerdminer.de/blogs/news/fireblocks-quantensichere-bitcoin-kostenreduktion",
-   "author": "Micah Zimmerman Deutsche Übersetzung…"
   }
  ]
 }

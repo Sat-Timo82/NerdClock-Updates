@@ -1,86 +1,86 @@
 {
- "updated": 1797230773,
+ "updated": 1797305417,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Wie krisenfest ist Michael Saylors Bitcoin-Imperium?",
+   "summary": "Die MSTR-Aktie hat in drei Wochen fast ein Drittel verloren, Michael Saylor gibt sich dennoch gelassen. Hinter der Fassade hat Strategy seinen Kurs allerdings längst geändert. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797303600,
+   "url": "https://www.btc-echo.de/news/wie-lange-reicht-saylors-polster-die-strategy-bilanz-nach-dem-bitcoin-crash-242482/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin-Haltefrist vorerst gerettet? Dieses Jahr kommt das Gesetz nicht mehr",
+   "summary": "Erst der 9., dann der 16. Dezember, und nun soll es in diesem Jahr gar nichts mehr werden. Für Klingbeils Krypto-Steuer wird damit vor allem ein Datum zum Problem. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797273000,
+   "url": "https://www.btc-echo.de/news/bitcoin-haltefrist-vorerst-gerettet-dieses-jahr-kommt-das-gesetz-nicht-mehr-242507/",
+   "ad": false
+  },
+  {
+   "title": "\"Das erste Mal seit vielen, vielen Jahren\": Warum Lars Erichsen jetzt wieder auf Bitcoin setzt",
+   "summary": "Lars Erichsen nutzt die Bitcoin-Schwäche zum ersten langfristigen Einstieg seit Jahren. Altcoins sind für ihn dagegen nur Spekulation. Im Interview erklärt der Investor seine Strategie. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797271200,
+   "url": "https://www.btc-echo.de/news/lars-erichsen-bitcoin-prognose-242485/",
+   "ad": false
+  },
+  {
+   "title": "Ist der Bitcoin-Boden erreicht – oder müssen Anleger weiter zittern?",
+   "summary": "Der jüngste Ausverkauf hat die Besitzverhältnisse am Markt kräftig durcheinandergewirbelt. Onchain-Daten zeigen, wer verkauft hat und was gegen eine schnelle Erholung spricht. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797264000,
+   "url": "https://www.btc-echo.de/news/ist-der-bitcoin-boden-erreicht-oder-muessen-anleger-weiter-zittern-242474/",
+   "ad": false
+  },
+  {
+   "title": "Michael Saylor kauft 500 Bitcoin nach – trotz Milliardenverlusten",
+   "summary": "Für jeden Dollar in Bitcoin fließen bei Strategy gut fünf Dollar in Aktienrückkäufe. Michael Saylor verfolgt offenbar neue Prioritäten. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797255032,
+   "url": "https://www.btc-echo.de/news/michael-saylor-kauft-500-bitcoin-nach-trotz-milliardenverlusten-242492/",
+   "ad": false
+  },
+  {
+   "title": "Wale entdecken Litecoin wieder: Gelingt dem Krypto-Urgestein der Ausbruch?",
+   "summary": "Litecoin wird 15 Jahre alt und bekommt neue Aufmerksamkeit. Coinbase schichtet seine LTC-Bestände um und große Wallets kaufen zu. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797253200,
+   "url": "https://www.btc-echo.de/news/grossanleger-entdecken-ltc-wieder-242479/",
+   "ad": false
+  },
+  {
+   "title": "Weniger Emissionen beim Bitcoin-Mining als Ende 2019 trotz zehnfacher Hashrate",
+   "summary": "Die Treibhausgasemissionen des Bitcoin-Netzwerks liegen trotz zehnfacher Hashrate unter dem Niveau von 2019. Der Energiemix wird zunehmend nachhaltiger.",
+   "source": "Blocktrainer",
+   "ts": 1797246900,
+   "url": "https://www.blocktrainer.de/blog/weniger-emissionen-beim-bitcoin-mining-als-ende-2019-trotz-zehnfacher-hashrate",
+   "ad": false
+  },
+  {
+   "title": "\"Bitcoin eher der Kaviar\": Wie Investmentpunk Gerald Hörhan sein Vermögen aufbaut",
+   "summary": "Bitcoin ist für ihn eine Ergänzung, das Fundament seines Vermögens sind Immobilien. Im exklusiven Interview mit BTC-ECHO erklärt Investmentpunk Gerald Hörhan, warum er Bitcoin trotz Überzeugung nicht an erste Stelle setzt und welche Denkfehler Anleger teuer zu stehen kommen. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797242400,
+   "url": "https://www.btc-echo.de/news/investment-experte-erklaert-bitcoin-strategie-242415/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin-Erholung verliert an Dynamik: Drei weitere Zinserhöhungen stehen bevor",
+   "summary": "Der US-Dollar steigt seit sieben Wochen ohne Pause und Japan steuert auf den höchsten Leitzins seit 1995 zu. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797231617,
+   "url": "https://www.btc-echo.de/news/bitcoin-erholung-verliert-an-dynamik-drei-weitere-zinserhoehungen-stehen-bevor-242467/",
+   "ad": false
+  },
   {
    "title": "Was für Bitcoin und Krypto diese Woche wichtig wird",
    "summary": "Frische Daten zu den US-Erzeugerpreisen sowie die Zinsentscheide von EZB und BoJ könnten die Kursentwicklung von Bitcoin (BTC) maßgeblich beeinflussen. Was diese Woche wichtig wird. Source: BTC-ECHO BTC-ECHO",
    "source": "BTC-ECHO",
    "ts": 1797217200,
    "url": "https://www.btc-echo.de/news/was-wird-fuer-bitcoin-und-krypto-diese-woche-wichtig-74-242429/",
-   "ad": false
-  },
-  {
-   "title": "\"Das ist kein Grund zur Panik\": Bitcoin-Experte nennt die echten KI-Risiken",
-   "summary": "KI und Quantencomputer bedrohen die Sicherheit von Bitcoin. Doch wie geht es nun weiter? Trezor-Experte Jan Matejek erklärt, wo die echten Gefahren lauern und wie sich Anleger darauf vorbereiten. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797184800,
-   "url": "https://www.btc-echo.de/news/kein-grund-zur-panik-bitcoin-experte-nennt-ki-risiken-242421/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Kryptographie geknackt? Elon Musk attackiert Bill Gates",
-   "summary": "Microsoft-Gründer Bill Gates behauptet, dass KI die Bitcoin-Kryptographie geknackt hätte. Warum die Reaktion nicht lange auf sich warten lässt – und Elon Musk in den Ring steigt. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797177600,
-   "url": "https://www.btc-echo.de/news/bitcoin-geknackt-elon-musk-attackiert-bill-gates-242461/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin unter Quanten-Schock: Diese Kryptowährungen haben bereits vorgesorgt",
-   "summary": "Nach der NSA-Warnung arbeiten Bitcoin-Entwickler an einem quantenresistenten Upgrade. Andere Kryptowährungen sind schon weiter, ganz geschützt sind aber auch sie nicht. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797166800,
-   "url": "https://www.btc-echo.de/news/diese-coins-sind-quantensicher-vor-bitcoin-242416/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Kurs unter 50.000 US-Dollar: Diese Investoren kaufen den Boden",
-   "summary": "Der Bitcoin-Bärenmarkt könnte antizyklischen Anlegern eine attraktive Einstiegschance bieten. Doch es sind nicht die Institutionellen, die jetzt zuschlagen. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797158220,
-   "url": "https://www.btc-echo.de/news/bitcoin-mit-60-prozent-rabatt-wer-jetzt-kauft-242452/",
-   "ad": false
-  },
-  {
-   "title": "Krypto zu Weihnachten: 5 Geschenkideen für echte Bitcoin-Fans",
-   "summary": "Krypto-Geschenke zu Weihnachten: 5 Ideen für Bitcoin-Fans, von der Hardware Wallet bis zur Steuersoftware. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797156000,
-   "url": "https://www.btc-echo.de/news/krypto-geschenke-fuer-weihnachten-242246/",
-   "ad": false
-  },
-  {
-   "title": "\"Bitcoin ist letztendlich Rattengift\"",
-   "summary": "Mit ungewöhnlich harten Worten teilt Starinvestor Michael Burry gegen Bitcoin aus. Warum er für die Kryptowährung keine rosigen Zeiten erwartet. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797143400,
-   "url": "https://www.btc-echo.de/news/bitcoin-ist-letztendlich-rattengift-242447/",
-   "ad": false
-  },
-  {
-   "title": "Vertrauen in Bitcoin verloren? Dieser Core-Entwickler erwägt den BTC-Verkauf",
-   "summary": "Ein Core-Entwickler, der seit 2011 Bitcoin hält, denkt über den Verkauf nach und setzt eine Frist. Dazu: die Zinserhöhung der Fed und neuer Ärger um die Haltefrist. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797130800,
-   "url": "https://www.btc-echo.de/news/vertrauen-in-bitcoin-verloren-dieser-core-entwickler-erwaegt-den-btc-verkauf-242406/",
-   "ad": false
-  },
-  {
-   "title": "Wie gefährdet ist Bitcoin wirklich? Neue Erkenntnisse und mehrere konkrete Upgrade-Vorschläge",
-   "summary": "Wie gefährdet ist Bitcoin durch KI und Quantencomputer? Neue Erkenntnisse zur Kryptografie-Bedrohung und drei konkrete Upgrade-Vorschläge im Überblick.",
-   "source": "Blocktrainer",
-   "ts": 1797091783,
-   "url": "https://www.blocktrainer.de/blog/wie-gefaehrdet-ist-bitcoin-wirklich-neue-erkenntnisse-und-mehrere-konkrete-upgrade-vorschlaege",
-   "ad": false
-  },
-  {
-   "title": "Hat Bitcoin den Boden gefunden? Arthur Hayes kauft bereits Zcash",
-   "summary": "Für Arthur Hayes ist der jüngste Bitcoin-Absturz eine Überreaktion, hinter der er sogar Absicht vermutet. Seine Rechnung hat allerdings eine Lücke und die kam am selben Tag aus Washington. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797091200,
-   "url": "https://www.btc-echo.de/news/hat-bitcoin-den-boden-gefunden-arthur-hayes-kauft-bereits-zcash-242404/",
    "ad": false
   }
  ]
