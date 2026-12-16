@@ -1,86 +1,86 @@
 {
- "updated": 1797378350,
+ "updated": 1797421291,
  "mode": "stichworte",
  "lang": "fr",
  "items": [
+  {
+   "title": "Saylor's Strategy Sinks to $57, but One analyst Still Sees $435",
+   "summary": "Strategy stock closed at $56.76, almost 90% below its record. StoneX's Mark Palmer still sees $435 as Saylor serves pizza to skeptics.",
+   "source": "Bitcoin.com News",
+   "ts": 1797417000,
+   "url": "https://news.bitcoin.com/featured/saylor-strategy-mstr-stock-57-analyst-435-target/",
+   "ad": false
+  },
+  {
+   "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+   "summary": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
+   "source": "Cointelegraph",
+   "ts": 1797415534,
+   "url": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Below $30,000 Could Mean a 'Path to Zero,' Cryptoquant CEO Says",
+   "summary": "Cryptoquant CEO Ki Young Ju sees bitcoin bottoming at $40,000, with $30,000 as the worst case. ETF buyers are already down 42%.",
+   "source": "Bitcoin.com News",
+   "ts": 1797413400,
+   "url": "https://news.bitcoin.com/price-predictions/bitcoin-below-30-000-could-mean-a-path-to-zero-cryptoquant-ceo-says/",
+   "ad": false
+  },
+  {
+   "title": "Metaplanet Moves $379M in Bitcoin in 18 Hours, 52% Now at Coinbase",
+   "summary": "Metaplanet has sent a net 21,900 BTC, 52% of its bitcoin, to Coinbase Prime this month, over 3 times the amount it said it might sell.",
+   "source": "Bitcoin.com News",
+   "ts": 1797409800,
+   "url": "https://news.bitcoin.com/crypto-news/metaplanet-sends-over-half-bitcoin-coinbase-prime-21900-btc/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI's bank…",
+   "summary": "In today's newsletter, share of bitcoin supply held at a loss hits 11-year high; senators step up scrutiny of World Liberty Financial's bank charter; and more.",
+   "source": "The Block",
+   "ts": 1797399600,
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Lows From $170 to $15,500 Back Scaramucci's Case for Holding",
+   "summary": "Each of the three bitcoin crashes that Skybridge Capital's founder cited ended at a higher price than the previous one. He argued for holding through steep drops and warned that selling leaves investors guessing when to buy back.",
+   "source": "Bitcoin.com News",
+   "ts": 1797399000,
+   "url": "https://news.bitcoin.com/featured/bitcoin-lows-from-170-to-15-500-back-scaramuccis-case-for-holding/",
+   "ad": false
+  },
+  {
+   "title": "Peter Schiff Predicts Bitcoin Price Crash to $25,000 Before 2027",
+   "summary": "Peter Schiff says Bitcoin could fall to $25,000 by year-end. Bitcoin ETF flows and the risks of loans backed by BTC help put that warning in context.",
+   "source": "Bitcoinist",
+   "ts": 1797398299,
+   "url": "https://bitcoinist.com/peter-schiff-bitcoin-price-25000/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Security Scare Calls for Two-Step Upgrade, Samson Mow Says",
+   "summary": "Concerns about Bitcoin's cryptography have led JAN3 CEO Samson Mow to call for a two-step upgrade to the network's transaction signatures.",
+   "source": "Bitcoin.com News",
+   "ts": 1797395400,
+   "url": "https://news.bitcoin.com/security/bitcoin-security-scare-calls-for-two-step-upgrade-samson-mow-says/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Retests Its Crash Low With $40K Key to a Double Bottom: Bitrue",
+   "summary": "Bitcoin has lost most of its December rebound, but Bitrue expects the latest decline to stop above the crash low. A daily close below $40,000 would rule out the double bottom it sees forming.",
+   "source": "Bitcoin.com News",
+   "ts": 1797391800,
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-retests-its-crash-low-with-40k-key-to-a-double-bottom-bitrue/",
+   "ad": false
+  },
   {
    "title": "Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe",
    "summary": "Bitcoin Magazine Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe Yale cryptographer and Espresso Systems CEO Ben Fisch reveals how to make Bitcoin quantum-safe today by adding a second lock with no consensus change. This post Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe first…",
    "source": "Bitcoin Magazine",
    "ts": 1797375652,
    "url": "https://bitcoinmagazine.com/videos/yale-cryptographer-reveals-new-method-to-make-your-bitcoin-quantum-safe",
-   "ad": false
-  },
-  {
-   "title": "SEC Staff Opens Door to $16T ETF Market Moving Onchain With WisdomTree Letter",
-   "summary": "A landmark SEC staff no-action letter to WisdomTree could pave the way for the $16 trillion U.S. ETF industry to issue fund shares directly on blockchain networks.",
-   "source": "Bitcoin.com News",
-   "ts": 1797373800,
-   "url": "https://news.bitcoin.com/regulation-and-legal/sec-staff-opens-door-16t-etf-market-moving-onchain-wisdomtree-letter/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-   "summary": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
-   "source": "Cointelegraph",
-   "ts": 1797372140,
-   "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_",
-   "ad": false
-  },
-  {
-   "title": "Lyn Alden on Bitcoin & AI Hacking's Threat to Markets",
-   "summary": "Bitcoin Magazine Lyn Alden on Bitcoin & AI Hacking's Threat to Markets Lyn Alden, founder of Lyn Alden Investment Strategy, says the hacks on Bitcoin are still alleged, while Microsoft and other companies face real security issues. This post Lyn Alden on Bitcoin & AI Hacking's Threat to Markets first appeared on Bitcoin…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797364853,
-   "url": "https://bitcoinmagazine.com/videos/lyn-alden-on-bitcoin-ai-hackings-threat-to-markets",
-   "ad": false
-  },
-  {
-   "title": "Gemini May Sell Bitcoin as Shares Plunge Below $1",
-   "summary": "Crypto exchange Gemini has disclosed that it could sell bitcoin to repay investors in a proposed $50 million yield product designed to finance leveraged crypto trading. The revelation comes as Gemini shares plunge nearly 98% from their 2025 peak to a fresh low under $1, raising questions about the company's financial position…",
-   "source": "Bitcoin.com News",
-   "ts": 1797364500,
-   "url": "https://news.bitcoin.com/exchanges/gemini-may-sell-bitcoin-shares-plunge/",
-   "ad": false
-  },
-  {
-   "title": "Strategy Executive Admits STRC Overissuance as Bitcoin Losses Hit $26 Billion",
-   "summary": "Strategy executive Chaitanya Jain admits STRC overissuance as bitcoin losses reach $26 billion and preferred stock obligations strain company finances.",
-   "source": "Bitcoin.com News",
-   "ts": 1797360850,
-   "url": "https://news.bitcoin.com/featured/strategy-executive-admits-strc-overissuance-bitcoin-losses-hit-26-billion/",
-   "ad": false
-  },
-  {
-   "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
-   "summary": "The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with the token serving as the actual fund share.",
-   "source": "Decrypt",
-   "ts": 1797360363,
-   "url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
-   "ad": false
-  },
-  {
-   "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
-   "summary": "Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.",
-   "source": "Cointelegraph",
-   "ts": 1797357812,
-   "url": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campa",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin.com Named Official Media Partner of Cayman Crypto Week 2027",
-   "summary": "Bitcoin.com is an official media partner of Cayman Crypto Week 2027, running February 1–5 in Grand Cayman. Readers can save 10% with code BTCW10.",
-   "source": "Bitcoin.com News",
-   "ts": 1797357600,
-   "url": "https://news.bitcoin.com/press-releases/bitcoin-com-named-official-media-partner-of-cayman-crypto-week-2027/",
-   "ad": false
-  },
-  {
-   "title": "Nakamoto and UTXO Report Explains Bitcoin's Proposed Quantum Upgrade Built on SHRINCS",
-   "summary": "The first installment of a Nakamoto and UTXO research series said about 7.16 million BTC, or 35.6% of all unspent bitcoin, sits behind public keys that are visible on the blockchain. This post Nakamoto and UTXO Report Explains Bitcoin's Proposed Quantum Upgrade Built on SHRINCS first appeared on Bitcoin Magazine and is written…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797356167,
-   "url": "https://bitcoinmagazine.com/news/nakamoto-and-utxo-report-explains-bitcoins",
    "ad": false
   }
  ]

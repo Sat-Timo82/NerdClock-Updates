@@ -1,8 +1,32 @@
 {
- "updated": 1797378350,
+ "updated": 1797421291,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Kein Kabinettsbeschluss in diesem Jahr: Bleibt die Bitcoin-Haltefrist bestehen?",
+   "summary": "Auch bei der letzten Kabinettsitzung des Jahres kam es, anders als vorgesehen, zu keinem Beschluss der neuen Krypto-Steuer. Gutes Zeichen für die Bitcoin-Haltefrist?",
+   "source": "Blocktrainer",
+   "ts": 1797420640,
+   "url": "https://www.blocktrainer.de/blog/kein-kabinettsbeschluss-in-diesem-jahr-bleibt-die-bitcoin-haltefrist-bestehen",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin-Prognose 2027: Warum Analysten wieder mit über 100.000 US-Dollar rechnen",
+   "summary": "Ist der nächste Bitcoin-Bullenmarkt näher, als viele Anleger denken? Der Schweizer Krypto-Dienstleister Bitcoin Suisse sieht einige Parallelen zu vergangenen Marktzyklen. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797414959,
+   "url": "https://www.btc-echo.de/news/bitcoin-prognose-2027-warum-analysten-wieder-mit-ueber-100-000-us-dollar-rechnen-242598/",
+   "ad": false
+  },
+  {
+   "title": "Ölpreis auf Viermonatstief: Hilft das Bitcoin-Anlegern gegen steigende Zinsen?",
+   "summary": "Nur wenige Tage nach der jüngsten Zinserhöhung rechnen Anleger bereits mit dem nächsten Schritt der Federal Reserve. Für den Krypto-Markt bleibt das eine schwierige Ausgangslage. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797405928,
+   "url": "https://www.btc-echo.de/news/oelpreis-auf-viermonatstief-hilft-das-bitcoin-anlegern-gegen-steigende-zinsen-242587/",
+   "ad": false
+  },
   {
    "title": "Historischer Bärenmarkt: Kann Bitcoin auch diese Krise meistern?",
    "summary": "Bitcoin erlebt einen außergewöhnlichen Stresstest. Wieso der Bärenmarkt anders ist und wie sich die Herausforderungen in Chancen verwandeln könnten.",
@@ -57,30 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1797273000,
    "url": "https://www.btc-echo.de/news/bitcoin-haltefrist-vorerst-gerettet-dieses-jahr-kommt-das-gesetz-nicht-mehr-242507/",
-   "ad": false
-  },
-  {
-   "title": "\"Das erste Mal seit vielen, vielen Jahren\": Warum Lars Erichsen jetzt wieder auf Bitcoin setzt",
-   "summary": "Lars Erichsen nutzt die Bitcoin-Schwäche zum ersten langfristigen Einstieg seit Jahren. Altcoins sind für ihn dagegen nur Spekulation. Im Interview erklärt der Investor seine Strategie. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797271200,
-   "url": "https://www.btc-echo.de/news/lars-erichsen-bitcoin-prognose-242485/",
-   "ad": false
-  },
-  {
-   "title": "Ist der Bitcoin-Boden erreicht – oder müssen Anleger weiter zittern?",
-   "summary": "Der jüngste Ausverkauf hat die Besitzverhältnisse am Markt kräftig durcheinandergewirbelt. Onchain-Daten zeigen, wer verkauft hat und was gegen eine schnelle Erholung spricht. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797264000,
-   "url": "https://www.btc-echo.de/news/ist-der-bitcoin-boden-erreicht-oder-muessen-anleger-weiter-zittern-242474/",
-   "ad": false
-  },
-  {
-   "title": "Michael Saylor kauft 500 Bitcoin nach – trotz Milliardenverlusten",
-   "summary": "Für jeden Dollar in Bitcoin fließen bei Strategy gut fünf Dollar in Aktienrückkäufe. Michael Saylor verfolgt offenbar neue Prioritäten. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797255032,
-   "url": "https://www.btc-echo.de/news/michael-saylor-kauft-500-bitcoin-nach-trotz-milliardenverlusten-242492/",
    "ad": false
   }
  ]

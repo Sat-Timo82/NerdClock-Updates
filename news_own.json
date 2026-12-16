@@ -1,7 +1,15 @@
 {
- "updated": 1797378350,
+ "updated": 1797421291,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "strategy-strc-zu-viele-vorzugsakti-5d58a",
+   "title": "Strategy räumt STRC-Überemission ein und hätte mehr Cash halten sollen",
+   "summary": "Strategy verkaufte zu viele STRC-Aktien und investierte fast alle Erlöse in Bitcoin. Nun setzt das Unternehmen auf Rückkäufe und Cash-Reserven.",
+   "ts": 1797420231,
+   "url": "https://nerdminer.de/blogs/news/strategy-strc-zu-viele-vorzugsaktien-verkauft",
+   "author": "Yannic Fraebel"
+  },
   {
    "id": "ledger-os-zufallsbits-fehler-leakt-80adf",
    "title": "Ledger warnt: Wallet-Bug gefährdete Bitcoin-Taproot-Keys",
@@ -233,14 +241,6 @@
    "ts": 1796229180,
    "url": "https://nerdminer.de/blogs/news/metaplanet-uebertraegt-2100-bitcoin-25-millionen-dollar-bargeld-superplanet-supa",
    "author": "Yannic Fraebel"
-  },
-  {
-   "id": "bitcoin-faellt-auf-tiefsten-monats-f4e29",
-   "title": "Bitcoin-Kurs unter 60.000 Dollar: Wetten auf Fed-Zinserhöhung nehmen zu",
-   "summary": "Bitcoin fällt unter 60.000 Dollar. Steigende Renditen, Fed-Zinserwartungen und Abflüsse aus Bitcoin-ETFs belasten den Kryptomarkt.",
-   "ts": 1796224741,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-faellt-auf-tiefsten-monatsstand-seit-2022",
-   "author": "Micah Zimmerman Deutsche Übersetzung…"
   }
  ]
 }
