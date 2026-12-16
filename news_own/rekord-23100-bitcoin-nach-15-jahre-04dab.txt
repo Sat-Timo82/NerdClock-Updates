@@ -1,0 +1,13 @@
+Rekordbewegung alter Bitcoin-Bestände
+
+Innerhalb von 30 Tagen bis zum 14. Dezember wurden 23.100 BTC bewegt, die mindestens 15 Jahre lang inaktiv waren. Damit lag das Volumen rund zehnmal über dem bisherigen Rekord. Insgesamt wechselten 128.773 BTC mit einer Inaktivität von mindestens fünf Jahren ihre Adressen – Börsen und bekannte Custodians ausgenommen.
+
+OG Miner statt Satoshi Nakamoto
+
+Auf Coins aus 405 Block Rewards aus den Jahren 2009 und 2010 entfielen 20.250 BTC. Galaxy Research ordnet davon 19.860 BTC aus 397 frühen Block Rewards einem unbekannten "OG Miner" zu. Entgegen Behauptungen in sozialen Medien gibt es keine Hinweise, dass die Coins von Satoshi Nakamoto stammen oder an Börsen gesendet wurden.
+
+Bitcoin-Adressen und Quantum-Risiken
+
+Die BTC wurden überwiegend auf neuere Address-Typen verschoben. Galaxy beobachtete zudem, dass mehrere Entities Funds aus Adressen mit offengelegten Public Keys migrierten. In derselben Phase bewegte Binance 340.525 BTC, über Upbit liefen 200.940 BTC und River transferierte 32.231,62 BTC im Zuge einer Änderung seines Custody-Systems. Die hohe Aktivität führte laut Galaxy zur größten Zahl an zerstörten Coin Days in der Bitcoin-Geschichte und senkte den als potenziell anfällig für künftige Quantum-Angriffe geltenden Supply-Anteil von 36 auf 33 Prozent.
+
+Dein Bitcoin-Miner für zu Hause

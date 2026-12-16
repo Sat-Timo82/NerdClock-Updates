@@ -1,7 +1,15 @@
 {
- "updated": 1797421291,
+ "updated": 1797454790,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "rekord-23100-bitcoin-nach-15-jahre-04dab",
+   "title": "Galaxy: 23.100 BTC nach 15 Jahren bewegt – zehnmal größer als bisheriger Rekord",
+   "summary": "23.100 BTC aus frühen Bitcoin-Jahren wurden bewegt. Galaxy Research analysiert Dormant Coins, OG Miner und mögliche Quantum-Risiken.",
+   "ts": 1797420231,
+   "url": "https://nerdminer.de/blogs/news/rekord-23100-bitcoin-nach-15-jahren-bewegt-onchain",
+   "author": "Yannic Fraebel"
+  },
   {
    "id": "strategy-strc-zu-viele-vorzugsakti-5d58a",
    "title": "Strategy räumt STRC-Überemission ein und hätte mehr Cash halten sollen",
@@ -233,14 +241,6 @@
    "ts": 1796236740,
    "url": "https://nerdminer.de/blogs/news/wankums-quellenarchiv-zu-bitcoin-und-immobilien",
    "author": "Bitcoin Magazine Deutsche Übersetzung…"
-  },
-  {
-   "id": "metaplanet-uebertraegt-2100-bitcoi-03787",
-   "title": "Metaplanet bringt Superplanet mit 2.155 Bitcoin an die Nasdaq",
-   "summary": "Superplanet startet am 3. Dezember an der Nasdaq: Metaplanet überträgt 2.100 BTC und hält insgesamt 2.155 Bitcoin.",
-   "ts": 1796229180,
-   "url": "https://nerdminer.de/blogs/news/metaplanet-uebertraegt-2100-bitcoin-25-millionen-dollar-bargeld-superplanet-supa",
-   "author": "Yannic Fraebel"
   }
  ]
 }

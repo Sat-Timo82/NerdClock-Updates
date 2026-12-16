@@ -1,8 +1,32 @@
 {
- "updated": 1797421291,
+ "updated": 1797454790,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Zu viele Aktien ausgegeben: Strategy räumt Fehler bei Bitcoin-Strategie ein",
+   "summary": "Michael Saylor galt lange als kompromisslosester Bitcoin-Käufer der Welt. Jetzt denkt sein Unternehmen um. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797440400,
+   "url": "https://www.btc-echo.de/news/zu-viele-aktien-ausgegeben-strategy-raeumt-fehler-bei-bitcoin-strategie-ein-242650/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin oder Banken? Wer im KI-Zeitalter gefährdeter ist",
+   "summary": "Während die Sorge um die Sicherheit von Bitcoin wächst, häufen sich Cyberangriffe auf das traditionelle Finanzsystem. Wer ist im KI-Zeitalter wirklich gefährdeter?",
+   "source": "Blocktrainer",
+   "ts": 1797437470,
+   "url": "https://www.blocktrainer.de/blog/bitcoin-oder-banken-wer-im-ki-zeitalter-gefaehrdeter-ist",
+   "ad": false
+  },
+  {
+   "title": "Agentic Payment ist jetzt live auf BTCECHO – so funktioniert es",
+   "summary": "Ab sofort können KI-Agenten BTC-ECHO lesen und für Plus+-Inhalte selbst bezahlen. Die Technik dahinter stammt von AllUnity. Was man dafür braucht und wie es funktioniert, erklären wir hier. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797433200,
+   "url": "https://www.btc-echo.de/news/agentic-payment-ist-jetzt-live-auf-btc-echo-so-funktioniert-es-242262/",
+   "ad": false
+  },
   {
    "title": "Kein Kabinettsbeschluss in diesem Jahr: Bleibt die Bitcoin-Haltefrist bestehen?",
    "summary": "Auch bei der letzten Kabinettsitzung des Jahres kam es, anders als vorgesehen, zu keinem Beschluss der neuen Krypto-Steuer. Gutes Zeichen für die Bitcoin-Haltefrist?",
@@ -57,30 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1797328401,
    "url": "https://www.btc-echo.de/news/trump-media-in-der-bitcoin-falle-droht-jetzt-der-zwangsverkauf-242514/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin fällt unter 45.000 USD: Dollar-Rally und ETF-Abflüsse bringen neuen Gegenwind",
-   "summary": "Der Bitcoin-Kurs fällt unter 45.000 US-Dollar. Insbesondere ein starker Dollar sowie die Nettoabflüsse bei den Spot ETFs belasten derzeit den Markt. Diese Termine zählen jetzt. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797318535,
-   "url": "https://www.btc-echo.de/news/bitcoin-faellt-unter-45-000-usd-dollar-rally-und-china-schwaeche-belasten-242512/",
-   "ad": false
-  },
-  {
-   "title": "Wie krisenfest ist Michael Saylors Bitcoin-Imperium?",
-   "summary": "Die MSTR-Aktie hat in drei Wochen fast ein Drittel verloren, Michael Saylor gibt sich dennoch gelassen. Hinter der Fassade hat Strategy seinen Kurs allerdings längst geändert. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797303600,
-   "url": "https://www.btc-echo.de/news/wie-lange-reicht-saylors-polster-die-strategy-bilanz-nach-dem-bitcoin-crash-242482/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Haltefrist vorerst gerettet? Dieses Jahr kommt das Gesetz nicht mehr",
-   "summary": "Erst der 9., dann der 16. Dezember, und nun soll es in diesem Jahr gar nichts mehr werden. Für Klingbeils Krypto-Steuer wird damit vor allem ein Datum zum Problem. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797273000,
-   "url": "https://www.btc-echo.de/news/bitcoin-haltefrist-vorerst-gerettet-dieses-jahr-kommt-das-gesetz-nicht-mehr-242507/",
    "ad": false
   }
  ]
