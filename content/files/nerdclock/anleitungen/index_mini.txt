@@ -16,4 +16,4 @@ candy|Candy Dispenser|10|280|280|assist
 nerdnode_neu|NerdNode (neue NerdNode)|17|280|280|assist
 nerdnode_vorhanden|NerdNode auf vorhandener Node|15|280|280|assist
 nerdclock_mini|NerdClock Mini|7|280|280|assist
-nerdclock_mini_funktionen|NerdClock Mini Anleitung|18|760|1075|doc|uhr
+nerdclock_mini_funktionen|NerdClock Mini Anleitung|36|760|540|doc|uhr
