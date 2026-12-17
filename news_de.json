@@ -1,8 +1,32 @@
 {
- "updated": 1797471945,
+ "updated": 1797495634,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Gegenwind für Bitcoin: EZB vor dritter Zinserhöhung im laufenden Jahr",
+   "summary": "Die EZB entscheidet heute über die dritte Zinserhöhung 2026, die Fed hat bereits angezogen. Was das für Bitcoin und den Krypto-Markt bedeutet. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797494328,
+   "url": "https://www.btc-echo.de/news/gegenwind-fuer-bitcoin-ezb-vor-dritter-zinserhoehung-im-laufenden-jahr-242663/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin erholt sich: Strategy-CEO bekräftigt Vier-Jahres-Zyklus",
+   "summary": "Bitcoin erholt sich über Nacht auf 45.000 US-Dollar, doch die Angst bleibt. Aus diesem Grund könnte Strategy auf knapp 1.900 Dollar steigen. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797490228,
+   "url": "https://www.btc-echo.de/news/bitcoin-erholt-sich-strategy-ceo-bekraeftigt-vier-jahres-zyklus-242662/",
+   "ad": false
+  },
+  {
+   "title": "Während Bitcoin noch diskutiert: Zcash rüstet sich gegen Quantencomputer",
+   "summary": "Mit Bonsai bekommt Zcash erstmals quantensichere Adressen. Für die anonymen Coins gilt das aber noch nicht. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797478200,
+   "url": "https://www.btc-echo.de/news/waehrend-bitcoin-noch-diskutiert-zcash-ruestet-sich-gegen-quantencomputer-242659/",
+   "ad": false
+  },
   {
    "title": "Zu viele Aktien ausgegeben: Strategy räumt Fehler bei Bitcoin-Strategie ein",
    "summary": "Michael Saylor galt lange als kompromisslosester Bitcoin-Käufer der Welt. Jetzt denkt sein Unternehmen um. Source: BTC-ECHO BTC-ECHO",
@@ -57,30 +81,6 @@
    "source": "Blocktrainer",
    "ts": 1797364759,
    "url": "https://www.blocktrainer.de/blog/historischer-baerenmarkt-kann-bitcoin-auch-diese-krise-meistern",
-   "ad": false
-  },
-  {
-   "title": "Hat sich Strategy mit STRC verkalkuliert? Saylors Firma räumt Fehler ein",
-   "summary": "Strategy gibt erstmals offen zu, bei seiner Vorzugsaktie STRC übertrieben zu haben. Die Folgen tragen vor allem die Aktionäre. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797356500,
-   "url": "https://www.btc-echo.de/news/hat-sich-strategy-mit-strc-verkalkuliert-saylors-firma-raeumt-fehler-ein-242572/",
-   "ad": false
-  },
-  {
-   "title": "Quanten-Angst bei Bitcoin: Strike CEO sieht \"Gelegenheit, den Dip zu kaufen\"",
-   "summary": "Während der Markt die Quantengefahr fürchtet, sieht Strike-CEO Jack Mallers eine Kaufgelegenheit. Ein Upgrade braucht Bitcoin trotzdem, aber nicht um jeden Preis. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797336349,
-   "url": "https://www.btc-echo.de/news/quanten-angst-bei-bitcoin-strike-ceo-sieht-gelegenheit-den-dip-zu-kaufen-242525/",
-   "ad": false
-  },
-  {
-   "title": "Trump Media in der Bitcoin-Falle: Droht jetzt der Zwangsverkauf?",
-   "summary": "Bitcoin notiert wieder dort, wo Trump Media Anfang Dezember Geld nachschießen musste. Seitdem wandern regelmäßig BTC zur Krypto-Börse Binance. Trennt sich der Konzern jetzt von seinen Bitcoin? Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797328401,
-   "url": "https://www.btc-echo.de/news/trump-media-in-der-bitcoin-falle-droht-jetzt-der-zwangsverkauf-242514/",
    "ad": false
   }
  ]

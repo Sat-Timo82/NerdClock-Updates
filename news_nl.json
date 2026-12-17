@@ -1,8 +1,32 @@
 {
- "updated": 1797471945,
+ "updated": 1797495634,
  "mode": "stichworte",
  "lang": "nl",
  "items": [
+  {
+   "title": "Bitcoin Could Hit $300K or Fall to Zero, Scaramucci Says Network Security Will Decide",
+   "summary": "A breach could wipe out bitcoin's value, the founder of Skybridge Capital said, while stronger safeguards could send it to $300,000.",
+   "source": "Bitcoin.com News",
+   "ts": 1797492600,
+   "url": "https://news.bitcoin.com/featured/bitcoin-could-hit-300k-or-fall-to-zero-scaramucci-says-network-security-will-decide/",
+   "ad": false
+  },
+  {
+   "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break…",
+   "summary": "In today's newsletter, bitcoin's quantum-exposed supply falls by 919,000 BTC, per CryptoQuant; AI research claims a theoretical but impractical way to break Bitcoin's cryptography; and more.",
+   "source": "The Block",
+   "ts": 1797482100,
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Could Crash to $25K Within Weeks, Peter Schiff Warns of 'Real Risk'",
+   "summary": "The December sell-off has divided bitcoin forecasters. Longtime bitcoin critic Peter Schiff warns of another crash before year-end, while research firms see paths to a 2027 recovery ranging from a gradual rebound to a new record.",
+   "source": "Bitcoin.com News",
+   "ts": 1797474600,
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-could-crash-to-25k-within-weeks-peter-schiff-warns-of-real-risk/",
+   "ad": false
+  },
   {
    "title": "Why Bitcoin's Post-Quantum Migration Could Wipe Out Billions Even If Nodes Agree",
    "summary": "QANplatform CTO Johann Polecsak warns Bitcoin's post-quantum migration faces massive wallet lockouts, governance clashes, and migration scams.",
@@ -57,30 +81,6 @@
    "source": "Bitcoin.com News",
    "ts": 1797445200,
    "url": "https://news.bitcoin.com/featured/strategy-shifts-1-18b-bitcoin-23-47b-moves-across-100-blocks/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
-   "summary": "Most of the drop came from Binance and Upbit, which moved over 700,000 BTC to addresses with hidden public keys, CryptoQuant said.",
-   "source": "The Block",
-   "ts": 1797444733,
-   "url": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
-   "ad": false
-  },
-  {
-   "title": "Why Bitcoin is The Cybersecurity Highground",
-   "summary": "Bitcoin Magazine Why Bitcoin is The Cybersecurity Highground AI hacking is heating up, from nuclear labs and NASA to federal courts, the Patent Office and local governments in 24 states. This post Why Bitcoin is The Cybersecurity Highground first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "source": "Bitcoin Magazine",
-   "ts": 1797442218,
-   "url": "https://bitcoinmagazine.com/videos/why-bitcoin-is-the-cybersecurity-highground",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Price Slides Toward $42K as $485 Million in Crypto Bets Wiped Out",
-   "summary": "Bitcoin fell over 5% between 6 p.m. EST Tuesday and 6 p.m. EST Wednesday, dropping from a late-night high near $45,000 down to roughly $42,500–$42,700 and briefly dragging its market cap below $860 billion.",
-   "source": "Bitcoin.com News",
-   "ts": 1797440281,
-   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-slides-toward-42k-485-million-crypto-bets-wiped-out/",
    "ad": false
   }
  ]
