@@ -1,0 +1,1 @@
+nerdclock_mini|NerdClock Mini|18|760|1075|doc|uhr

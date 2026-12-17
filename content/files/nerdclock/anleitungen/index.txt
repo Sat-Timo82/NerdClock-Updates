@@ -16,3 +16,4 @@ bitbox|BitBox02|7|280|280|assist
 candy|Candy Dispenser|10|280|280|assist
 nerdnode_neu|NerdNode (neue NerdNode)|17|280|280|assist
 nerdnode_vorhanden|NerdNode auf vorhandener Node|15|280|280|assist
+nerdclock_funktionen|NerdClock Anleitung|18|760|1075|doc|uhr
