@@ -1,7 +1,23 @@
 {
- "updated": 1797537416,
+ "updated": 1797550468,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "cleanspark-verkauft-7442-bitcoin-h-94883",
+   "title": "CleanSpark verkauft 7.442 Bitcoin für 372 Mio. US-Dollar und erhält grünes Licht für Texas",
+   "summary": "CleanSpark verkauft 7.442 Bitcoin für 372 Mio. US-Dollar und sichert sich ERCOT-Stromkapazitäten für seine Texas-Rechenzentren.",
+   "ts": 1797532194,
+   "url": "https://nerdminer.de/blogs/news/cleanspark-verkauft-7442-bitcoin-haelt-7543",
+   "author": "Yannic Fraebel"
+  },
+  {
+   "id": "onramp-research-bitcoin-anstieg-na-e2c21",
+   "title": "Bitcoin nach 68%-Kursrückgang vor Erholung: Onramp erwartet höhere Kurse",
+   "summary": "Onramp Research erwartet steigende Bitcoin-Kurse trotz 68% Drawdown und nennt ETF-Abflüsse, Defizite, Custody-Risiken und mögliche Boden-Signale.",
+   "ts": 1797532194,
+   "url": "https://nerdminer.de/blogs/news/onramp-research-bitcoin-anstieg-nach-68-prozent-kursrueckgang",
+   "author": "Yannic Fraebel"
+  },
   {
    "id": "bitcoin-entwickler-protokoll-upgra-f1b0c",
    "title": "Fidelity-Report: Bitcoin entwickelt sich trotz 67 % Kursverlust weiter",
@@ -225,22 +241,6 @@
    "ts": 1796373660,
    "url": "https://nerdminer.de/blogs/news/trump-unterzeichnet-bipartisan-american-affordability-and-jobs-act-krypto-mining-stromkosten",
    "author": "Yannic Fraebel"
-  },
-  {
-   "id": "bitcoin-tiefstand-seit-august-2024-fd040",
-   "title": "Strive-Aktie stürzt 20 % ab: Krypto-Aktien unter Druck wegen Quantenangst",
-   "summary": "Bitcoin fällt auf rund 51.300 US-Dollar, während Strive und andere Krypto-Aktien nach Sorgen um Quantencomputer deutlich nachgeben.",
-   "ts": 1796332980,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-tiefstand-seit-august-2024-quantenrisiko",
-   "author": "Micah Zimmerman Deutsche Übersetzung…"
-  },
-  {
-   "id": "alte-mining-belohnungen-bewegen-80-b2482",
-   "title": "Uralte Bitcoin-Wallets bewegen 800 BTC – steckt Quantenangst dahinter?",
-   "summary": "16 seit 2009 ruhende Bitcoin-Adressen verschieben 800 BTC. Was über die Wallets, Quantenrisiken und den Kursrückgang bekannt ist.",
-   "ts": 1796320981,
-   "url": "https://nerdminer.de/blogs/news/alte-mining-belohnungen-bewegen-800-bitcoin",
-   "author": "Micah Zimmerman Deutsche Übersetzung…"
   }
  ]
 }

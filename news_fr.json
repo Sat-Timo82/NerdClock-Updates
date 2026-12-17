@@ -1,8 +1,48 @@
 {
- "updated": 1797537416,
+ "updated": 1797550468,
  "mode": "stichworte",
  "lang": "fr",
  "items": [
+  {
+   "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker's Reviews Vendor",
+   "summary": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company's support staff.",
+   "source": "Decrypt",
+   "ts": 1797548381,
+   "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+   "ad": false
+  },
+  {
+   "title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
+   "summary": "Bitcoin Magazine Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin BitHedge founder and managing partner Daniel Holbrook explains why stress in commercial real estate could push capital toward Bitcoin. This post Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin first appeared…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797546434,
+   "url": "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
+   "ad": false
+  },
+  {
+   "title": "Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the \"Fastest Horse\" in 2027",
+   "summary": "Bitcoin Magazine Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the \"Fastest Horse\" in 2027 Theya head of growth Joe Consorti warns the Fed risks a massive policy error by hiking rates to fight oil-driven inflation. This post Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the \"Fastest Horse\" in 2027…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797539738,
+   "url": "https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027",
+   "ad": false
+  },
+  {
+   "title": "JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears",
+   "summary": "Several of JPMorgan's bitcoin positioning and flow indicators have moved into \"extreme bearish territory\" amid concerns over the threat quantum computing could pose to Bitcoin.",
+   "source": "The Block",
+   "ts": 1797538920,
+   "url": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
+   "ad": false
+  },
+  {
+   "title": "Brazil's Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+   "summary": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
+   "source": "Decrypt",
+   "ts": 1797537941,
+   "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+   "ad": false
+  },
   {
    "title": "Cleanspark Sells 7,442 Bitcoin for $372M as Texas Power Plans Advance",
    "summary": "Cleanspark sells 7,442 BTC for $372 million and secures final ERCOT power classifications for 585 MW as bitcoin miners accelerate treasury sales.",
@@ -41,46 +81,6 @@
    "source": "Bitcoin.com News",
    "ts": 1797531900,
    "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etf-outflows-hit-1-06b-holdings-sink-19-month-low/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-   "summary": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
-   "source": "Decrypt",
-   "ts": 1797530518,
-   "url": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
-   "source": "Cointelegraph",
-   "ts": 1797528938,
-   "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Price Rebounds Above $46K, but Analysts Warn of Another Potential Sell-Off",
-   "summary": "The price of bitcoin rebounded nearly 9% from $42,456 to $46,247 on Dec. 17 before retreating to nearly $45,900, up more than 6% over the past 24 hours.",
-   "source": "Bitcoin.com News",
-   "ts": 1797527426,
-   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-rebounds-above-46k-analysts-warns-another-sell-off/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Price Reclaims $45,000 After $500M Liquidation Wave",
-   "summary": "Bitcoin climbed back above $45,000 after a wave of forced closures on crypto exchanges. A sharp reversal in liquidation activity and fresh ETF withdrawals put the recovery in perspective.",
-   "source": "Bitcoinist",
-   "ts": 1797527122,
-   "url": "https://bitcoinist.com/bitcoin-price-500m-liquidation-wave/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
-   "summary": "Bitcoin rose 6.3% over the past 24 hours to climb back above $45,500, with at least $500 million in crypto derivative liquidations.",
-   "source": "The Block",
-   "ts": 1797524422,
-   "url": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
    "ad": false
   }
  ]

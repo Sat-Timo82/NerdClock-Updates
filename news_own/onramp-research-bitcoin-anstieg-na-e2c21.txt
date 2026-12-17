@@ -1,0 +1,17 @@
+Bitcoin bleibt trotz 68% Drawdown robust
+
+Onramp Research erwartet, dass Bitcoin in den kommenden 12 bis 18 Monaten wieder höhere Kurse erreicht. Die feste Supply, die Netzwerkregeln und die Settlement-Historie blieben trotz des Rückgangs intakt. Nach einem Allzeithoch von 126.296 US-Dollar im Oktober 2025 fiel der Bitcoin-Kurs bis zum 5. Dezember auf 40.811 US-Dollar – weniger stark als in früheren Zyklen.
+
+Verkaufsdruck durch Holder, ETFs und Miner
+
+Der Abverkauf begann laut Bericht mit Gewinnmitnahmen langfristiger Holder und erfasste anschließend Hedgefonds, Miner und Treasury-Unternehmen. Im November verzeichneten Spot-Bitcoin-ETFs Rekordabflüsse von 6,2 Milliarden US-Dollar. Gleichzeitig verkauften öffentliche Miner mehr als 32.000 BTC, während sich die ETF-Besitzerstruktur von gehebelten Hedgefonds hin zu Advisors verschob.
+
+Makrotreiber und technische Stabilität
+
+Onramp verweist auf ein US-Bundesdefizit von 2,0 Billionen US-Dollar und Zinskosten von 1,05 Billionen US-Dollar im Fiskaljahr 2026 als mögliche Treiber für eine steigende Dollar-Supply. Das Bitcoin-Netzwerk produzierte auch nach einem Hashrate-Rückgang von 17% weiterhin Blocks. Nach Sorgen über kryptografische Schwachstellen legten Entwickler innerhalb einer Woche ein Upgrade-Konzept vor.
+
+Custody-Risiken und mögliche Bodenbildung
+
+Als größte Schwäche nennt Onramp die Verwahrung: Mehr als 80% der Spot-ETF-Assets liegen bei einem einzigen Custodian, zudem wird für 2027 ein noch größerer Diebstahl als der Binance-Hack über 6,36 Milliarden US-Dollar befürchtet. Ein konkretes Kursziel nennt die Research-Firma nicht, verweist jedoch auf ein MVRV-Verhältnis von 0,82, einen Fear-and-Greed-Index von 5 und einen Bitcoin-Kurs unter dem Realized Price – Kennzahlen, die in früheren Zyklen mit Bodenbildungen verbunden waren.
+
+Dein Bitcoin-Miner für zu Hause
