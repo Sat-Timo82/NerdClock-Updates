@@ -1,7 +1,31 @@
 {
- "updated": 1797495634,
+ "updated": 1797520861,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "niederlaendischer-senat-box-3-steu-f11e0",
+   "title": "Niederländischer Senat besteuert Bitcoin-Wallets ab 2029 auf Buchgewinne",
+   "summary": "Niederlande besteuern direkt gehaltene Bitcoin- und Krypto-Assets ab 2029 jährlich auf Wertzuwächse – auch ohne Verkauf.",
+   "ts": 1797507349,
+   "url": "https://nerdminer.de/blogs/news/niederlaendischer-senat-box-3-steuer-2029-direkt-crypto-unrealisierte-gewinne",
+   "author": "Yannic Fraebel"
+  },
+  {
+   "id": "gemini-koennte-unbelastete-digital-4e8b8",
+   "title": "Gemini könnte Bitcoin für 50-Millionen-Dollar-Yield-Notes verkaufen",
+   "summary": "Gemini darf für ein 50-Millionen-Dollar-Yield-Notes-Programm Bitcoin und andere Assets verkaufen. Anleger erhalten variable monatliche Zinsen.",
+   "ts": 1797507349,
+   "url": "https://nerdminer.de/blogs/news/gemini-koennte-unbelastete-digitale-assets-fuer-premium-yield-notes-verkaufen",
+   "author": "Yannic Fraebel"
+  },
+  {
+   "id": "nemesiis-sicherheitsluecke-angriff-28998",
+   "title": "KI-gestützte Cyberangriffe treffen Notfallwarnsystem des US-Justizministeriums",
+   "summary": "Eine kritische IIS-Sicherheitslücke könnte Daten von US-Justizmitarbeitern offengelegt haben. Was über den Angriff und mögliche Krypto-Bezüge bekannt ist.",
+   "ts": 1797464991,
+   "url": "https://nerdminer.de/blogs/news/nemesiis-sicherheitsluecke-angriff-justiz-notfallwarnsystem",
+   "author": "Micah Zimmerman Deutsche Übersetzung…"
+  },
   {
    "id": "rekord-23100-bitcoin-nach-15-jahre-04dab",
    "title": "Galaxy: 23.100 BTC nach 15 Jahren bewegt – zehnmal größer als bisheriger Rekord",
@@ -216,30 +240,6 @@
    "summary": "Stacks Bond 4 erreicht 1.045 BTC. Erfahre mehr über Bitcoin-Rendite, die bisherigen Onchain-Auszahlungen und den Einstieg von 21Shares und Bullish.",
    "ts": 1796320981,
    "url": "https://nerdminer.de/blogs/news/stacks-anleihe-4-sammelt-1045-btc-ein-staking-summe-2780",
-   "author": "Bitcoin Magazine Deutsche Übersetzung…"
-  },
-  {
-   "id": "bitcoin-sturz-naehert-zweijahrestief",
-   "title": "Bitcoin fällt 6 %: NSA-Warnung vor Quantenrisiken belastet den Krypto-Markt",
-   "summary": "Bitcoin fällt auf 56.169 US-Dollar. NSA-Warnungen zu Quantenrisiken, ETF-Abflüsse und schwache Marktstimmung erhöhen den Verkaufsdruck.",
-   "ts": 1796301419,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-sturz-naehert-zweijahrestief",
-   "author": "Yannic Fraebel"
-  },
-  {
-   "id": "bitcoin-abverkauf-november-dollar--f40da",
-   "title": "Bitcoin-Ausblick von Fundstrat: Sean Farrell will nicht zu spät bearish werden",
-   "summary": "Sean Farrell erklärt den Bitcoin-Absturz im November, ETF-Abflüsse und mögliche Zinssignale – und ordnet Chancen und Risiken für BTC ein.",
-   "ts": 1796260745,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-abverkauf-november-dollar-hochzins-etf-abfluesse",
-   "author": "Patrick Green Deutsche Übersetzung…"
-  },
-  {
-   "id": "wankums-quellenarchiv-zu-bitcoin-u-1fc94",
-   "title": "Bitcoin und Immobilien: Digital Real Estate startet kostenlose Online-Bibliothek",
-   "summary": "Leon A. Wankum veröffentlicht einen kostenlosen Online-Anhang zu Bitcoin und Immobilien – mit Quellen aus 20 Kapiteln, auf Deutsch und Englisch.",
-   "ts": 1796236740,
-   "url": "https://nerdminer.de/blogs/news/wankums-quellenarchiv-zu-bitcoin-und-immobilien",
    "author": "Bitcoin Magazine Deutsche Übersetzung…"
   }
  ]

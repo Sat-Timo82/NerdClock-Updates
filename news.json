@@ -1,8 +1,32 @@
 {
- "updated": 1797495634,
+ "updated": 1797520861,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Bitcoin-Kurs nach dem EZB-Zinsentscheid: So reagiert der Markt auf die Erhöhung",
+   "summary": "Die Europäische Zentralbank hat ihre letzte Zinsentscheidung für dieses Jahr getroffen. Für Bitcoin-Anleger dürfte ein anderer Termin von größerer Bedeutung sein. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797519469,
+   "url": "https://www.btc-echo.de/news/bitcoin-kurs-nach-dem-ezb-zinsentscheid-so-reagiert-der-markt-auf-die-erhoehung-242706/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin als Anlageklasse: Sygnum-Investmentchef nennt Gründe für den Wandel",
+   "summary": "Banken öffnen sich immer stärker für Bitcoin. Sygnum-Investmentchef Fabian Dori erklärt, was hinter dem Sinneswandel steckt. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797501600,
+   "url": "https://www.btc-echo.de/news/investmentchef-gibt-einblicke-bei-bitcoin-und-banken-242626/",
+   "ad": false
+  },
+  {
+   "title": "Strategy in der \"Todesspirale\"? Peter Schiff legt nach",
+   "summary": "Peter Schiff sieht Strategy in einer Todesspirale, die Aktie verliert in einer Woche 20 Prozent. Geht es für Michael Saylors Bitcoin-Unternehmen weiter abwärts? Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797500497,
+   "url": "https://www.btc-echo.de/news/strategy-in-der-todesspirale-peter-schiff-legt-nach-242665/",
+   "ad": false
+  },
   {
    "title": "Gegenwind für Bitcoin: EZB vor dritter Zinserhöhung im laufenden Jahr",
    "summary": "Die EZB entscheidet heute über die dritte Zinserhöhung 2026, die Fed hat bereits angezogen. Was das für Bitcoin und den Krypto-Markt bedeutet. Source: BTC-ECHO BTC-ECHO",
@@ -57,30 +81,6 @@
    "source": "Blocktrainer",
    "ts": 1797420640,
    "url": "https://www.blocktrainer.de/blog/kein-kabinettsbeschluss-in-diesem-jahr-bleibt-die-bitcoin-haltefrist-bestehen",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Prognose 2027: Warum Analysten wieder mit über 100.000 US-Dollar rechnen",
-   "summary": "Ist der nächste Bitcoin-Bullenmarkt näher, als viele Anleger denken? Der Schweizer Krypto-Dienstleister Bitcoin Suisse sieht einige Parallelen zu vergangenen Marktzyklen. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797414959,
-   "url": "https://www.btc-echo.de/news/bitcoin-prognose-2027-warum-analysten-wieder-mit-ueber-100-000-us-dollar-rechnen-242598/",
-   "ad": false
-  },
-  {
-   "title": "Ölpreis auf Viermonatstief: Hilft das Bitcoin-Anlegern gegen steigende Zinsen?",
-   "summary": "Nur wenige Tage nach der jüngsten Zinserhöhung rechnen Anleger bereits mit dem nächsten Schritt der Federal Reserve. Für den Krypto-Markt bleibt das eine schwierige Ausgangslage. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797405928,
-   "url": "https://www.btc-echo.de/news/oelpreis-auf-viermonatstief-hilft-das-bitcoin-anlegern-gegen-steigende-zinsen-242587/",
-   "ad": false
-  },
-  {
-   "title": "Historischer Bärenmarkt: Kann Bitcoin auch diese Krise meistern?",
-   "summary": "Bitcoin erlebt einen außergewöhnlichen Stresstest. Wieso der Bärenmarkt anders ist und wie sich die Herausforderungen in Chancen verwandeln könnten.",
-   "source": "Blocktrainer",
-   "ts": 1797364759,
-   "url": "https://www.blocktrainer.de/blog/historischer-baerenmarkt-kann-bitcoin-auch-diese-krise-meistern",
    "ad": false
   }
  ]

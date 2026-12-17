@@ -1,8 +1,64 @@
 {
- "updated": 1797495634,
+ "updated": 1797520861,
  "mode": "stichworte",
  "lang": "en",
  "items": [
+  {
+   "title": "SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws",
+   "summary": "The SEC's Division of Corporation Finance said permissionless lending pools for bitcoin and other non-security crypto assets do not involve securities offerings when no one can change what lenders earn. This post SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws first appeared on…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797519480,
+   "url": "https://bitcoinmagazine.com/news/sec-staff-says-permissionless-lending",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Price Rebounds to $45,800 From Wednesday's $42,450 Low as Chip Stocks Rally",
+   "summary": "The bitcoin price climbed to $45,800 at 6:10 a.m. ET Thursday, its highest level since Tuesday afternoon, after bouncing about 7.9% from Wednesday's low of $42,450 as a chip-led stock rally extended into a second day. This post Bitcoin Price Rebounds to $45,800 From Wednesday's $42,450 Low as Chip Stocks Rally first appeared…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797516050,
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-to-45800-from",
+   "ad": false
+  },
+  {
+   "title": "CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers",
+   "summary": "CleanSpark (CLSK) sold about 7,442 BTC since Sept. 30 for about $372 million to fund data center development, leaving it with 7,543 BTC as of Dec. 15, with most of those coins covered by put protection near $45,000. This post CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers first appeared on…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797515620,
+   "url": "https://bitcoinmagazine.com/news/cleanspark-clsk-sells-7442-bitcoin",
+   "ad": false
+  },
+  {
+   "title": "Onramp Says Bitcoin's 68% Drop Came From Weak Support Around It, Not Bitcoin Itself",
+   "summary": "Onramp's year-end report said the five sources of support that weakened in 2026 were never features of bitcoin itself, and it forecast \"the largest theft in human history\" in 2027. This post Onramp Says Bitcoin's 68% Drop Came From Weak Support Around It, Not Bitcoin Itself first appeared on Bitcoin Magazine and is written by…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797514200,
+   "url": "https://bitcoinmagazine.com/news/onramp-says-bitcoins-68-drop",
+   "ad": false
+  },
+  {
+   "title": "Santiment: Bitcoin Could Bottom Before the Fed Starts Cutting Rates",
+   "summary": "Santiment says historical bitcoin bottoms have coincided with U.S. dollar peaks, offering clues about a potential crypto market recovery in 2027.",
+   "source": "Bitcoin.com News",
+   "ts": 1797514200,
+   "url": "https://news.bitcoin.com/featured/santiment-bitcoin-could-bottom-before-the-fed-starts-cutting-rates/",
+   "ad": false
+  },
+  {
+   "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "summary": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
+   "source": "Cointelegraph",
+   "ts": 1797513197,
+   "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Capitulation Deepens: $74.3 Billion in BTC Hits Exchanges",
+   "summary": "Short-term Bitcoin holders moved nearly 1.4 million BTC to exchanges during loss-making periods over 30 days. Fresh data on holder profitability and ETF flows offers context.",
+   "source": "Bitcoinist",
+   "ts": 1797507822,
+   "url": "https://bitcoinist.com/bitcoin-capitulation-exchange-inflows/",
+   "ad": false
+  },
   {
    "title": "Bitcoin Could Hit $300K or Fall to Zero, Scaramucci Says Network Security Will Decide",
    "summary": "A breach could wipe out bitcoin's value, the founder of Skybridge Capital said, while stronger safeguards could send it to $300,000.",
@@ -25,62 +81,6 @@
    "source": "Bitcoin.com News",
    "ts": 1797474600,
    "url": "https://news.bitcoin.com/market-updates/bitcoin-could-crash-to-25k-within-weeks-peter-schiff-warns-of-real-risk/",
-   "ad": false
-  },
-  {
-   "title": "Why Bitcoin's Post-Quantum Migration Could Wipe Out Billions Even If Nodes Agree",
-   "summary": "QANplatform CTO Johann Polecsak warns Bitcoin's post-quantum migration faces massive wallet lockouts, governance clashes, and migration scams.",
-   "source": "Bitcoin.com News",
-   "ts": 1797464700,
-   "url": "https://news.bitcoin.com/featured/why-bitcoins-post-quantum-migration-could-wipe-out-billions-nodes-agree/",
-   "ad": false
-  },
-  {
-   "title": "Alex Thorn: \"People Will Be Shocked\" at Speed of Bitcoin's Post-Quantum Upgrade",
-   "summary": "Bitcoin Magazine Alex Thorn: \"People Will Be Shocked\" at Speed of Bitcoin's Post-Quantum Upgrade Galaxy Digital head of firmwide research Alex Thorn says people will be shocked at how fast Bitcoin's post-quantum upgrade arrives. This post Alex Thorn: \"People Will Be Shocked\" at Speed of Bitcoin's Post-Quantum Upgrade first…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797456612,
-   "url": "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade",
-   "ad": false
-  },
-  {
-   "title": "Willem Middelkoop Sees Bitcoin Bottom at $35K Before \"Unbelievable Moves to the Upside\"",
-   "summary": "Bitcoin Magazine Willem Middelkoop Sees Bitcoin Bottom at $35K Before \"Unbelievable Moves to the Upside\" Commodity Discovery Fund founder Willem Middelkoop sees Bitcoin bottoming near $35,000 before a potential surge into hard assets. This post Willem Middelkoop Sees Bitcoin Bottom at $35K Before \"Unbelievable Moves to the…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797454820,
-   "url": "https://bitcoinmagazine.com/videos/willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-upside",
-   "ad": false
-  },
-  {
-   "title": "The Coin Toss: Kalshi Traders See 48% Odds of Bitcoin Hitting $25K Before $100K",
-   "summary": "Kalshi traders assign a 48% probability to bitcoin hitting $25,000 before $100,000 as prediction markets favor further downside over recovery.",
-   "source": "Bitcoin.com News",
-   "ts": 1797454500,
-   "url": "https://news.bitcoin.com/price-predictions/coin-toss-kalshi-traders-see-48-odds-bitcoin-hitting-25k-before-100k/",
-   "ad": false
-  },
-  {
-   "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography–Should Holders Be Worried?",
-   "summary": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
-   "source": "Decrypt",
-   "ts": 1797453363,
-   "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
-   "ad": false
-  },
-  {
-   "title": "Matt Cole: Bitcoin's Upgrade a \"Buy The News\" Event",
-   "summary": "Bitcoin Magazine Matt Cole: Bitcoin's Upgrade a \"Buy The News\" Event Strive Chairman and CEO Matt Cole explains why Bitcoin's quantum-resistant upgrade will be a \"buy the news\" event rather than a sell-off. This post Matt Cole: Bitcoin's Upgrade a \"Buy The News\" Event first appeared on Bitcoin Magazine and is written by…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797451837,
-   "url": "https://bitcoinmagazine.com/videos/matt-cole-bitcoins-upgrade-a-buy-the-news-event",
-   "ad": false
-  },
-  {
-   "title": "Strategy Shifts $1.18B in Bitcoin as $23.47B Moves Across 100 Blocks",
-   "summary": "Strategy moves 26,967 BTC in an apparent security-driven custody reshuffle as Bitcoin records $23.47 billion in gross onchain activity.",
-   "source": "Bitcoin.com News",
-   "ts": 1797445200,
-   "url": "https://news.bitcoin.com/featured/strategy-shifts-1-18b-bitcoin-23-47b-moves-across-100-blocks/",
    "ad": false
   }
  ]

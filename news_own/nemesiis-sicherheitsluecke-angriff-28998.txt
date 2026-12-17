@@ -1,0 +1,13 @@
+Angriff über kritische IIS-Sicherheitslücke
+
+Hacker nutzten die NemesIIS-Sicherheitslücke in Microsofts IIS-Webserver, um das Notfallwarnsystem für Beschäftigte des US-Justizministeriums anzugreifen. Die Schwachstelle ermöglicht Codeausführung mit einer einzigen Webanfrage und ohne Passwort. Das auf einem AWS-GovCloud-Server gehostete System wurde nach dem Angriff offline genommen.
+
+Möglicher Zugriff auf Mitarbeiterdaten
+
+Geleakte Hacker-Logs deuten darauf hin, dass Angreifer Datenbanken mit Telefonnummern und Textnachrichten von Regierungsbeschäftigten aufgerufen haben. Laut einer mit dem Vorfall vertrauten Quelle könnten auch Daten von Bundespolizisten gestohlen worden sein. Das Justizministerium hat einen Datenabfluss bislang nicht bestätigt und untersucht die Auswirkungen der Schwachstelle.
+
+KI im Angriff und getrennte Krypto-Vorfälle
+
+Die Schwachstelle wurde mithilfe von KI-Modellen entdeckt und später bei Angriffen mit ARTEX ausgenutzt, einem Tool, das mehrere KI-Modelle einsetzt. Sicherheitsfirmen meldeten Angriffe auf Hunderte Server und Organisationen; Bundesbehörden sollten die Lücke bis zum 12. Dezember schließen, und Berichten zufolge waren mehr als 20 Behörden betroffen. Ein Zusammenhang mit Bitcoin oder anderen Kryptowährungen wurde nicht gemeldet, doch separate Angriffe über dieselbe Schwachstelle installierten Krypto-Mining-Software auf Servern.
+
+Dein Bitcoin-Miner für zu Hause
