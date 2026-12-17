@@ -1,8 +1,32 @@
 {
- "updated": 1797454790,
+ "updated": 1797471945,
  "mode": "stichworte",
  "lang": "fr",
  "items": [
+  {
+   "title": "Why Bitcoin's Post-Quantum Migration Could Wipe Out Billions Even If Nodes Agree",
+   "summary": "QANplatform CTO Johann Polecsak warns Bitcoin's post-quantum migration faces massive wallet lockouts, governance clashes, and migration scams.",
+   "source": "Bitcoin.com News",
+   "ts": 1797464700,
+   "url": "https://news.bitcoin.com/featured/why-bitcoins-post-quantum-migration-could-wipe-out-billions-nodes-agree/",
+   "ad": false
+  },
+  {
+   "title": "Alex Thorn: \"People Will Be Shocked\" at Speed of Bitcoin's Post-Quantum Upgrade",
+   "summary": "Bitcoin Magazine Alex Thorn: \"People Will Be Shocked\" at Speed of Bitcoin's Post-Quantum Upgrade Galaxy Digital head of firmwide research Alex Thorn says people will be shocked at how fast Bitcoin's post-quantum upgrade arrives. This post Alex Thorn: \"People Will Be Shocked\" at Speed of Bitcoin's Post-Quantum Upgrade first…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797456612,
+   "url": "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade",
+   "ad": false
+  },
+  {
+   "title": "Willem Middelkoop Sees Bitcoin Bottom at $35K Before \"Unbelievable Moves to the Upside\"",
+   "summary": "Bitcoin Magazine Willem Middelkoop Sees Bitcoin Bottom at $35K Before \"Unbelievable Moves to the Upside\" Commodity Discovery Fund founder Willem Middelkoop sees Bitcoin bottoming near $35,000 before a potential surge into hard assets. This post Willem Middelkoop Sees Bitcoin Bottom at $35K Before \"Unbelievable Moves to the…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797454820,
+   "url": "https://bitcoinmagazine.com/videos/willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-upside",
+   "ad": false
+  },
   {
    "title": "The Coin Toss: Kalshi Traders See 48% Odds of Bitcoin Hitting $25K Before $100K",
    "summary": "Kalshi traders assign a 48% probability to bitcoin hitting $25,000 before $100,000 as prediction markets favor further downside over recovery.",
@@ -17,6 +41,14 @@
    "source": "Decrypt",
    "ts": 1797453363,
    "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+   "ad": false
+  },
+  {
+   "title": "Matt Cole: Bitcoin's Upgrade a \"Buy The News\" Event",
+   "summary": "Bitcoin Magazine Matt Cole: Bitcoin's Upgrade a \"Buy The News\" Event Strive Chairman and CEO Matt Cole explains why Bitcoin's quantum-resistant upgrade will be a \"buy the news\" event rather than a sell-off. This post Matt Cole: Bitcoin's Upgrade a \"Buy The News\" Event first appeared on Bitcoin Magazine and is written by…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797451837,
+   "url": "https://bitcoinmagazine.com/videos/matt-cole-bitcoins-upgrade-a-buy-the-news-event",
    "ad": false
   },
   {
@@ -49,38 +81,6 @@
    "source": "Bitcoin.com News",
    "ts": 1797440281,
    "url": "https://news.bitcoin.com/market-updates/bitcoin-price-slides-toward-42k-485-million-crypto-bets-wiped-out/",
-   "ad": false
-  },
-  {
-   "title": "AI-Built Paper Claims New Method for Bitcoin's Elliptic Curve Keys, Author Sees No Practical…",
-   "summary": "Kaiyi Zhang of Tsinghua University posted a preprint, built with OpenAI's Codex, claiming a classical algorithm for the math behind bitcoin's elliptic curve keys, and wrote that none of his new algorithms poses a practical threat to real-world cryptography. This post AI-Built Paper Claims New Method for Bitcoin's Elliptic…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797439494,
-   "url": "https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-   "summary": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
-   "source": "Cointelegraph",
-   "ts": 1797438255,
-   "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_i",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-   "summary": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
-   "source": "Decrypt",
-   "ts": 1797437889,
-   "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
-   "ad": false
-  },
-  {
-   "title": "Cracking a Single Bitcoin Key Could Cost $520T Even if Security Is Weakened: Report",
-   "summary": "Upbit finds no practical attack against Bitcoin's cryptography, estimating $520 trillion in electricity costs per key even at reduced 100-bit security.",
-   "source": "Bitcoin.com News",
-   "ts": 1797436500,
-   "url": "https://news.bitcoin.com/technology/cracking-single-bitcoin-key-could-cost-520t-even-security-weakened/",
    "ad": false
   }
  ]
