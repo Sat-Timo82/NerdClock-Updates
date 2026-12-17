@@ -1,7 +1,15 @@
 {
- "updated": 1797520861,
+ "updated": 1797537416,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "bitcoin-entwickler-protokoll-upgra-f1b0c",
+   "title": "Fidelity-Report: Bitcoin entwickelt sich trotz 67 % Kursverlust weiter",
+   "summary": "Fidelity analysiert Bitcoin 2026: Protocol-Upgrades, Quantum-Security und stabile Netzwerkleistung trotz Bärenmarkt und 67 % Kursverlust.",
+   "ts": 1797532194,
+   "url": "https://nerdminer.de/blogs/news/bitcoin-entwickler-protokoll-upgrades-baerenmarkt-2026",
+   "author": "Yannic Fraebel"
+  },
   {
    "id": "niederlaendischer-senat-box-3-steu-f11e0",
    "title": "Niederländischer Senat besteuert Bitcoin-Wallets ab 2029 auf Buchgewinne",
@@ -233,14 +241,6 @@
    "ts": 1796320981,
    "url": "https://nerdminer.de/blogs/news/alte-mining-belohnungen-bewegen-800-bitcoin",
    "author": "Micah Zimmerman Deutsche Übersetzung…"
-  },
-  {
-   "id": "stacks-anleihe-4-sammelt-1045-btc--d07cd",
-   "title": "Stacks Bond 4 mit 1.045 BTC gefüllt – 21Shares und Bullish sind wieder dabei",
-   "summary": "Stacks Bond 4 erreicht 1.045 BTC. Erfahre mehr über Bitcoin-Rendite, die bisherigen Onchain-Auszahlungen und den Einstieg von 21Shares und Bullish.",
-   "ts": 1796320981,
-   "url": "https://nerdminer.de/blogs/news/stacks-anleihe-4-sammelt-1045-btc-ein-staking-summe-2780",
-   "author": "Bitcoin Magazine Deutsche Übersetzung…"
   }
  ]
 }

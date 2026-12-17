@@ -1,0 +1,17 @@
+Bitcoin-Entwicklung trotz Bärenmarkt
+
+Laut Fidelity Digital Assets machten Bitcoin-Entwickler 2026 trotz des Bärenmarkts deutliche Fortschritte bei wichtigen Protocol-Upgrades. Der Bitcoin-Kurs fiel 67 % vom Oktober-Hoch 2025 bei 126.000 US-Dollar, während das Netzwerk stabil weiterlief. Im Fokus standen Dezentralisierung, Privacy, Mining-Effizienz und Schutz vor Quantencomputern.
+
+Neue Tools und Fortschritte bei der Skalierbarkeit
+
+Zu den wichtigsten Entwicklungen zählte Mandacaru, ein leichtgewichtiger Validator-Node für Android. Außerdem soll Bitcoin Core v32 die Effizienz des initialen Blockchain-Downloads um mindestens 18 % verbessern. Obwohl einige große Energieproduzenten angesichts des fallenden Bitcoin-Preises Rechenkapazitäten vom Mining auf künstliche Intelligenz verlagerten, stieg die Hashrate nach dem Kurstief im Juni 2026 wieder an.
+
+Quantum-Security und Bedeutung des Konsens
+
+Fidelity verwies auf Vorschläge für private und quantenresistente Transaktionen, darunter Shielded Bitcoin, Shielded CSV, Compact Shielded CSV und SHRINCS. Bitcoin-Core-Entwickler wollen bis Ende Januar 2027 weitere Vorschläge zur Quantum-Security ausarbeiten. Zwei wenig genutzte Forks unterstrichen laut Fidelity, dass fehlender breiter Konsens eine Blockchain wirtschaftlich irrelevant machen kann. Gleichzeitig blieb Bitcoin ohne Unterbrechung in Betrieb und behauptete seine Marktführerschaft.
+
+Risiken durch Intermediäre
+
+Der Report beleuchtet auch Risiken zentraler Vermittler. Dazu gehören rund 91 Millionen US-Dollar, die Kunden nach dem Kauf von Ledger-Geräten über einen südostasiatischen Reseller gestohlen wurden, sowie ein Social-Engineering-Angriff auf Binance im Umfang von 6 Milliarden US-Dollar, der Nordkorea zugeschrieben wird.
+
+Dein Bitcoin-Miner für zu Hause

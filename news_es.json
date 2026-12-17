@@ -1,86 +1,86 @@
 {
- "updated": 1797520861,
+ "updated": 1797537416,
  "mode": "stichworte",
  "lang": "es",
  "items": [
   {
-   "title": "SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws",
-   "summary": "The SEC's Division of Corporation Finance said permissionless lending pools for bitcoin and other non-security crypto assets do not involve securities offerings when no one can change what lenders earn. This post SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws first appeared on…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797519480,
-   "url": "https://bitcoinmagazine.com/news/sec-staff-says-permissionless-lending",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Price Rebounds to $45,800 From Wednesday's $42,450 Low as Chip Stocks Rally",
-   "summary": "The bitcoin price climbed to $45,800 at 6:10 a.m. ET Thursday, its highest level since Tuesday afternoon, after bouncing about 7.9% from Wednesday's low of $42,450 as a chip-led stock rally extended into a second day. This post Bitcoin Price Rebounds to $45,800 From Wednesday's $42,450 Low as Chip Stocks Rally first appeared…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797516050,
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-to-45800-from",
-   "ad": false
-  },
-  {
-   "title": "CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers",
-   "summary": "CleanSpark (CLSK) sold about 7,442 BTC since Sept. 30 for about $372 million to fund data center development, leaving it with 7,543 BTC as of Dec. 15, with most of those coins covered by put protection near $45,000. This post CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers first appeared on…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797515620,
-   "url": "https://bitcoinmagazine.com/news/cleanspark-clsk-sells-7442-bitcoin",
-   "ad": false
-  },
-  {
-   "title": "Onramp Says Bitcoin's 68% Drop Came From Weak Support Around It, Not Bitcoin Itself",
-   "summary": "Onramp's year-end report said the five sources of support that weakened in 2026 were never features of bitcoin itself, and it forecast \"the largest theft in human history\" in 2027. This post Onramp Says Bitcoin's 68% Drop Came From Weak Support Around It, Not Bitcoin Itself first appeared on Bitcoin Magazine and is written by…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797514200,
-   "url": "https://bitcoinmagazine.com/news/onramp-says-bitcoins-68-drop",
-   "ad": false
-  },
-  {
-   "title": "Santiment: Bitcoin Could Bottom Before the Fed Starts Cutting Rates",
-   "summary": "Santiment says historical bitcoin bottoms have coincided with U.S. dollar peaks, offering clues about a potential crypto market recovery in 2027.",
+   "title": "Cleanspark Sells 7,442 Bitcoin for $372M as Texas Power Plans Advance",
+   "summary": "Cleanspark sells 7,442 BTC for $372 million and secures final ERCOT power classifications for 585 MW as bitcoin miners accelerate treasury sales.",
    "source": "Bitcoin.com News",
-   "ts": 1797514200,
-   "url": "https://news.bitcoin.com/featured/santiment-bitcoin-could-bottom-before-the-fed-starts-cutting-rates/",
+   "ts": 1797537000,
+   "url": "https://news.bitcoin.com/mining/cleanspark-sells-7442-bitcoin-372m-texas-power-plans-advance/",
    "ad": false
   },
   {
-   "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-   "summary": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
+   "title": "Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%",
+   "summary": "The bitcoin price held above $46,000 Thursday afternoon after reaching $46,444.44 at 1:15 p.m. ET, as Strategy and Strive rose about 10% and a chip-led rally lifted the S&P 500 2.8%. This post Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10% first appeared on Bitcoin Magazine and is written by…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797535148,
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000",
+   "ad": false
+  },
+  {
+   "title": "Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin's Smallest Rigs Beat Long Odds",
+   "summary": "A solo miner running a Bitaxe, an open-source home mining device, found Bitcoin block 980,373 through Public Pool at 12:56 a.m. ET on Wednesday and collected the full reward of 3.13790601 BTC, worth about $141,000 at the time, against odds of about 1 in 402 million per block. The reward is the 3.125 BTC block subsidy plus […]…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797534548,
+   "url": "https://bitcoinmagazine.com/news/solo-bitcoin-miner-wins-3-1379-btc-block",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin's \"Existential Crisis\" is A Buying Opportunity | Frank Corva",
+   "summary": "Bitcoin Magazine Bitcoin's \"Existential Crisis\" is A Buying Opportunity | Frank Corva Bitcoin journalist and Fedi content producer Frank Corva explains why the Bitcoin community feels like it is in an existential crisis. This post Bitcoin's \"Existential Crisis\" is A Buying Opportunity | Frank Corva first appeared on Bitcoin…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797532529,
+   "url": "https://bitcoinmagazine.com/videos/bitcoins-existential-crisis-is-a-buying-opportunity-frank-corva",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin ETF Outflows Hit $1.06B as Holdings Sink to 19-Month Low",
+   "summary": "U.S. spot bitcoin ETFs lost another $281.63 million on Wednesday, extending their withdrawal streak to five sessions and pushing cumulative losses above $1.06 billion during the stretch.",
+   "source": "Bitcoin.com News",
+   "ts": 1797531900,
+   "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etf-outflows-hit-1-06b-holdings-sink-19-month-low/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+   "summary": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
+   "source": "Decrypt",
+   "ts": 1797530518,
+   "url": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
    "source": "Cointelegraph",
-   "ts": 1797513197,
-   "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "ts": 1797528938,
+   "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss",
    "ad": false
   },
   {
-   "title": "Bitcoin Capitulation Deepens: $74.3 Billion in BTC Hits Exchanges",
-   "summary": "Short-term Bitcoin holders moved nearly 1.4 million BTC to exchanges during loss-making periods over 30 days. Fresh data on holder profitability and ETF flows offers context.",
+   "title": "Bitcoin Price Rebounds Above $46K, but Analysts Warn of Another Potential Sell-Off",
+   "summary": "The price of bitcoin rebounded nearly 9% from $42,456 to $46,247 on Dec. 17 before retreating to nearly $45,900, up more than 6% over the past 24 hours.",
+   "source": "Bitcoin.com News",
+   "ts": 1797527426,
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-rebounds-above-46k-analysts-warns-another-sell-off/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Price Reclaims $45,000 After $500M Liquidation Wave",
+   "summary": "Bitcoin climbed back above $45,000 after a wave of forced closures on crypto exchanges. A sharp reversal in liquidation activity and fresh ETF withdrawals put the recovery in perspective.",
    "source": "Bitcoinist",
-   "ts": 1797507822,
-   "url": "https://bitcoinist.com/bitcoin-capitulation-exchange-inflows/",
+   "ts": 1797527122,
+   "url": "https://bitcoinist.com/bitcoin-price-500m-liquidation-wave/",
    "ad": false
   },
   {
-   "title": "Bitcoin Could Hit $300K or Fall to Zero, Scaramucci Says Network Security Will Decide",
-   "summary": "A breach could wipe out bitcoin's value, the founder of Skybridge Capital said, while stronger safeguards could send it to $300,000.",
-   "source": "Bitcoin.com News",
-   "ts": 1797492600,
-   "url": "https://news.bitcoin.com/featured/bitcoin-could-hit-300k-or-fall-to-zero-scaramucci-says-network-security-will-decide/",
-   "ad": false
-  },
-  {
-   "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break…",
-   "summary": "In today's newsletter, bitcoin's quantum-exposed supply falls by 919,000 BTC, per CryptoQuant; AI research claims a theoretical but impractical way to break Bitcoin's cryptography; and more.",
+   "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
+   "summary": "Bitcoin rose 6.3% over the past 24 hours to climb back above $45,500, with at least $500 million in crypto derivative liquidations.",
    "source": "The Block",
-   "ts": 1797482100,
-   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Could Crash to $25K Within Weeks, Peter Schiff Warns of 'Real Risk'",
-   "summary": "The December sell-off has divided bitcoin forecasters. Longtime bitcoin critic Peter Schiff warns of another crash before year-end, while research firms see paths to a 2027 recovery ranging from a gradual rebound to a new record.",
-   "source": "Bitcoin.com News",
-   "ts": 1797474600,
-   "url": "https://news.bitcoin.com/market-updates/bitcoin-could-crash-to-25k-within-weeks-peter-schiff-warns-of-real-risk/",
+   "ts": 1797524422,
+   "url": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
    "ad": false
   }
  ]
