@@ -17,5 +17,6 @@
 79507	3c42b8063b1fdd8a2ee7bd190d10ccc4fd34c49329ca1497db6148def30b5eec	/.nerdclock/ed/apex/d17.jpg	files/ed/apex/d17.jpg.enc
 67747	a15794d142b02a34f3840fdbfd325266267739161144df5321b4965e69c419a2	/.nerdclock/ed/apex/d18.jpg	files/ed/apex/d18.jpg.enc
 49098	90ba570914d941582755d2a1a4b65e5d5ab0cc610a7a192f142b58d9f03cc7e4	/.nerdclock/ed/apex/d19.jpg	files/ed/apex/d19.jpg.enc
-3355	9505b5b48d26822b4d7b2a76e1baf591714f0d5b44e794c2555106d11f851fe0	/.nerdclock/ed/apex/bild.jpg	files/ed/apex/bild.jpg.enc
+1500	da3b5fa1bc472c26bcd4e5f3ed154ea5a2008762639a76129e6206b05b58b118	/.nerdclock/ed/apex/bild.jpg	files/ed/apex/bild.jpg.enc
+11624	54eba616dfd7c91ad5acb9ae1f404a1f6c733aa3787b17294daa5009c11e2578	/.nerdclock/ed/apex/titel.jpg	files/ed/apex/titel.jpg.enc
 53	e59b908d9a576bae22a060e2d66c2df46d2fb10174b82e21f164a231684104bd	/.nerdclock/ed/apex/index.txt	files/ed/apex/index.txt.enc

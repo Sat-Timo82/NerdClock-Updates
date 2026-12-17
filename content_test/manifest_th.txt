@@ -16,5 +16,6 @@
 79517	f2a59132e639c9a35fa59b3746aaa0f62811d21731f5524567d6f7e29f608942	/.nerdclock/ed/th/d16.jpg	files/ed/th/d16.jpg.enc
 67735	61ef746856f9cc949b16319cb0396fa8e9407bf49a47d50b50f47d70a2a62739	/.nerdclock/ed/th/d17.jpg	files/ed/th/d17.jpg.enc
 49107	b08122c22a41f7e39cc00d971fff09f3438f03aef49d3a91218cc4bb62d1ad31	/.nerdclock/ed/th/d18.jpg	files/ed/th/d18.jpg.enc
-3355	9505b5b48d26822b4d7b2a76e1baf591714f0d5b44e794c2555106d11f851fe0	/.nerdclock/ed/th/bild.jpg	files/ed/th/bild.jpg.enc
+1500	da3b5fa1bc472c26bcd4e5f3ed154ea5a2008762639a76129e6206b05b58b118	/.nerdclock/ed/th/bild.jpg	files/ed/th/bild.jpg.enc
+11624	54eba616dfd7c91ad5acb9ae1f404a1f6c733aa3787b17294daa5009c11e2578	/.nerdclock/ed/th/titel.jpg	files/ed/th/titel.jpg.enc
 55	807e37edee2c29cfd7c7cbd9557b0bf6e38fa2e4d12ba55e5376771ad92d23b2	/.nerdclock/ed/th/index.txt	files/ed/th/index.txt.enc
