@@ -1,0 +1,13 @@
+1,82 Millionen Bitcoin mit offengelegten Public Keys
+
+River schätzt, dass 1,82 Millionen Bitcoin – rund 9 % des maximalen Angebots von 21 Millionen BTC – offengelegte Public Keys haben und bei einer Umstellung auf neue Kryptografie voraussichtlich nicht bewegt werden. Darunter befinden sich etwa 850.000 verlorene Bitcoin sowie rund 970.000 BTC, die Satoshi Nakamoto zugerechnet werden. Aktive Holder könnten ihre Bestände auf quantenresistente Adressen übertragen, während verlorene Coins wahrscheinlich gefährdet blieben.
+
+Wie Bitcoin-Adressen exponiert werden
+
+Public Keys werden unter anderem durch frühe Mining-Rewards, die Wiederverwendung von Adressen und Taproot offengelegt. Glassnode zufolge haben 6,36 Millionen Bitcoin beziehungsweise 30,3 % des aktuellen Angebots exponierte Keys, darunter etwa 4,49 Millionen BTC aus wiederverwendeten Adressen und rund 1,83 Millionen BTC auf Börsen. River schätzt die Zahl der verlorenen Bitcoin ohne Satoshis Bestände auf 1,97 Millionen, mit einer möglichen Spanne von 1,38 bis 2,48 Millionen BTC.
+
+Risiko eines Bitcoin-Angebotsschocks
+
+Von 2,6 Millionen Bitcoin, die seit mehr als zehn Jahren inaktiv sind, könnten laut River rund 1,7 Millionen verloren sein. Insgesamt liegen schätzungsweise 1,12 Millionen verlorene Coins auf Adressen, deren Keys bislang nie offengelegt wurden. Sollte ein technologischer Durchbruch Bitcoins Elliptic-Curve-Kryptografie brechen, könnten laut Galaxy Research 99,6 % des Bitcoin-Werts innerhalb von etwa 16 Tagen nach einem Upgrade migrieren; zurückbleibende exponierte Coins könnten bei einem Verkauf einen Angebotsschock von bis zu 9 % des Gesamtangebots auslösen.
+
+Dein Bitcoin-Miner für zu Hause

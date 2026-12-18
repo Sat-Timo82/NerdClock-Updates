@@ -1,7 +1,15 @@
 {
- "updated": 1797561734,
+ "updated": 1797609387,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "bitcoin-offentliche-schlussel-quan-413be",
+   "title": "River Report: 1,82 Mio. Bitcoin könnten nach Krypto-Upgrade exponiert bleiben",
+   "summary": "River warnt: 1,82 Mio. Bitcoin könnten nach einem Krypto-Upgrade gefährdet bleiben. Verlorene Coins und Satoshi-Bestände im Fokus.",
+   "ts": 1797582303,
+   "url": "https://nerdminer.de/blogs/news/bitcoin-offentliche-schlussel-quantum-risiko",
+   "author": "Yannic Fraebel"
+  },
   {
    "id": "cleanspark-verkauft-7442-bitcoin-h-94883",
    "title": "CleanSpark verkauft 7.442 Bitcoin für 372 Mio. US-Dollar und erhält grünes Licht für Texas",
@@ -232,14 +240,6 @@
    "summary": "Metaplanet könnte bis zu 15 % seiner Bitcoin verkaufen und verabschiedet sich vom Ziel von 100.000 BTC bis Ende 2026.",
    "ts": 1796385779,
    "url": "https://nerdminer.de/blogs/news/metaplanet-erlaubt-stufenweisen-verkauf-von-15-prozent-bitcoin-bestand",
-   "author": "Yannic Fraebel"
-  },
-  {
-   "id": "trump-unterzeichnet-bipartisan-ame-ce595",
-   "title": "Trump-Gesetz: Bitcoin-Miner und Data Center müssen künftig Netzkosten vollständig tragen",
-   "summary": "Ein neues US-Gesetz verpflichtet Bitcoin-Miner und Data Center, Strom- und Infrastrukturkosten selbst zu tragen und schützt Haushalte vor Umlagen.",
-   "ts": 1796373660,
-   "url": "https://nerdminer.de/blogs/news/trump-unterzeichnet-bipartisan-american-affordability-and-jobs-act-krypto-mining-stromkosten",
    "author": "Yannic Fraebel"
   }
  ]

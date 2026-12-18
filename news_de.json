@@ -1,8 +1,48 @@
 {
- "updated": 1797586013,
+ "updated": 1797609387,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Bitcoin und Co. im Visier: EU investiert drei Millionen Euro in KI-gestützte…",
+   "summary": "Die EU investiert knapp drei Millionen Euro in die KI-gestützte Blockchain-Überwachung. Was bedeutet das für die Privatsphäre von Bitcoin-Nutzern?",
+   "source": "Blocktrainer",
+   "ts": 1797604378,
+   "url": "https://www.blocktrainer.de/blog/bitcoin-und-co-im-visier-eu-investiert-drei-millionen-euro-in-ki-gestuetzte-blockchain-ueberwachung",
+   "ad": false
+  },
+  {
+   "title": "13 Jahre HODL: Wie ein betrunkener Bitcoin-Anleger Krypto-Geschichte schrieb",
+   "summary": "Als 2013 alle verkauften, entschied sich ein User fürs Durchhalten. Sein Tippfehler wurde zum Leitspruch der Szene. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797604200,
+   "url": "https://www.btc-echo.de/news/13-jahre-hodl-wie-ein-betrunkener-bitcoin-anleger-krypto-geschichte-schrieb-242770/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin schon Mitte 2027 quantensicher? Entwickler stellen neues \"Waystone\"-Upgrade vor",
+   "summary": "Kommt der Quantenschutz für Bitcoin schon Mitte 2027? Die Entwickler präsentieren mit \"Waystone\" einen überarbeiteten Vorschlag.",
+   "source": "Blocktrainer",
+   "ts": 1797598560,
+   "url": "https://www.blocktrainer.de/blog/waystone-bitcoin-entwickler-streichen-umstrittenen-abschaltmechanismus-aus-kryptografie-upgrade",
+   "ad": false
+  },
+  {
+   "title": "Liquidierung bei 16.152 US-Dollar? Ab welchem Bitcoin-Kurs es für Strategy wirklich…",
+   "summary": "Strategy sitzt auf unrealisierten Verlusten von über 26 Milliarden US-Dollar. Ab welchem Bitcoin-Kurs drohen dem Unternehmen von Michael Saylor Zwangsverkäufe?",
+   "source": "Blocktrainer",
+   "ts": 1797597898,
+   "url": "https://www.blocktrainer.de/blog/ab-welchem-bitcoin-kurs-es-fuer-strategy-wirklich-gefaehrlich-wird",
+   "ad": false
+  },
+  {
+   "title": "Satoshis 1,1 Millionen Bitcoin akut bedroht? \"Keine bekannte Rettung\"",
+   "summary": "Vor allem Satoshi Nakamotos 1,1 Millionen Bitcoin könnten durch Quantencomputer gefährdet sein. Trezor-Experte Jan Matejek erklärt, warum eine Rettung schwierig wäre und was Anleger wissen müssen. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797588000,
+   "url": "https://www.btc-echo.de/news/satoshis-bitcoin-bedroht-keine-bekannte-rettung-242671/",
+   "ad": false
+  },
   {
    "title": "964 Millionen US-Dollar: US-Justiz geht gegen Bitcoin-Konzern von Jack Dorsey vor",
    "summary": "Block hat bewusst Kontrollmechanismen abgeschaltet, um schneller zu wachsen. Jetzt wird diese Rechnung teuer. Source: BTC-ECHO BTC-ECHO",
@@ -41,46 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1797500497,
    "url": "https://www.btc-echo.de/news/strategy-in-der-todesspirale-peter-schiff-legt-nach-242665/",
-   "ad": false
-  },
-  {
-   "title": "Gegenwind für Bitcoin: EZB vor dritter Zinserhöhung im laufenden Jahr",
-   "summary": "Die EZB entscheidet heute über die dritte Zinserhöhung 2026, die Fed hat bereits angezogen. Was das für Bitcoin und den Krypto-Markt bedeutet. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797494328,
-   "url": "https://www.btc-echo.de/news/gegenwind-fuer-bitcoin-ezb-vor-dritter-zinserhoehung-im-laufenden-jahr-242663/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin erholt sich: Strategy-CEO bekräftigt Vier-Jahres-Zyklus",
-   "summary": "Bitcoin erholt sich über Nacht auf 45.000 US-Dollar, doch die Angst bleibt. Aus diesem Grund könnte Strategy auf knapp 1.900 Dollar steigen. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797490228,
-   "url": "https://www.btc-echo.de/news/bitcoin-erholt-sich-strategy-ceo-bekraeftigt-vier-jahres-zyklus-242662/",
-   "ad": false
-  },
-  {
-   "title": "Während Bitcoin noch diskutiert: Zcash rüstet sich gegen Quantencomputer",
-   "summary": "Mit Bonsai bekommt Zcash erstmals quantensichere Adressen. Für die anonymen Coins gilt das aber noch nicht. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797478200,
-   "url": "https://www.btc-echo.de/news/waehrend-bitcoin-noch-diskutiert-zcash-ruestet-sich-gegen-quantencomputer-242659/",
-   "ad": false
-  },
-  {
-   "title": "Zu viele Aktien ausgegeben: Strategy räumt Fehler bei Bitcoin-Strategie ein",
-   "summary": "Michael Saylor galt lange als kompromisslosester Bitcoin-Käufer der Welt. Jetzt denkt sein Unternehmen um. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797440400,
-   "url": "https://www.btc-echo.de/news/zu-viele-aktien-ausgegeben-strategy-raeumt-fehler-bei-bitcoin-strategie-ein-242650/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin oder Banken? Wer im KI-Zeitalter gefährdeter ist",
-   "summary": "Während die Sorge um die Sicherheit von Bitcoin wächst, häufen sich Cyberangriffe auf das traditionelle Finanzsystem. Wer ist im KI-Zeitalter wirklich gefährdeter?",
-   "source": "Blocktrainer",
-   "ts": 1797437470,
-   "url": "https://www.blocktrainer.de/blog/bitcoin-oder-banken-wer-im-ki-zeitalter-gefaehrdeter-ist",
    "ad": false
   }
  ]
