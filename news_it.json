@@ -1,8 +1,16 @@
 {
- "updated": 1797550468,
+ "updated": 1797561734,
  "mode": "stichworte",
  "lang": "it",
  "items": [
+  {
+   "title": "'No longer just a crypto company': Coinbase CEO Brian Armstrong declares agentic finance as…",
+   "summary": "Coinbase has already rolled out its in-app AI agents and a feature allowing users to connect their agents to the trading app.",
+   "source": "The Block",
+   "ts": 1797561409,
+   "url": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+   "ad": false
+  },
   {
    "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker's Reviews Vendor",
    "summary": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company's support staff.",
@@ -73,14 +81,6 @@
    "source": "Bitcoin Magazine",
    "ts": 1797532529,
    "url": "https://bitcoinmagazine.com/videos/bitcoins-existential-crisis-is-a-buying-opportunity-frank-corva",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin ETF Outflows Hit $1.06B as Holdings Sink to 19-Month Low",
-   "summary": "U.S. spot bitcoin ETFs lost another $281.63 million on Wednesday, extending their withdrawal streak to five sessions and pushing cumulative losses above $1.06 billion during the stretch.",
-   "source": "Bitcoin.com News",
-   "ts": 1797531900,
-   "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etf-outflows-hit-1-06b-holdings-sink-19-month-low/",
    "ad": false
   }
  ]
