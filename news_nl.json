@@ -1,8 +1,16 @@
 {
- "updated": 1797625727,
+ "updated": 1797637952,
  "mode": "stichworte",
  "lang": "nl",
  "items": [
+  {
+   "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+   "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
+   "source": "Cointelegraph",
+   "ts": 1797628162,
+   "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_camp",
+   "ad": false
+  },
   {
    "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
    "summary": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
@@ -73,14 +81,6 @@
    "source": "Bitcoin Magazine",
    "ts": 1797602637,
    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron",
-   "ad": false
-  },
-  {
-   "title": "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
-   "summary": "JPMorgan analysts said bitcoin positioning gauges reached record bearish levels amid quantum fears, before Reuters reported that CEO Jamie Dimon told bank CEOs the bank targets July 1, 2027, for post-quantum encryption. This post JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target first…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797602090,
-   "url": "https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish",
    "ad": false
   }
  ]
