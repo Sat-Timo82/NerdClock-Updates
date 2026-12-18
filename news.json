@@ -1,8 +1,24 @@
 {
- "updated": 1797561734,
+ "updated": 1797586013,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "964 Millionen US-Dollar: US-Justiz geht gegen Bitcoin-Konzern von Jack Dorsey vor",
+   "summary": "Block hat bewusst Kontrollmechanismen abgeschaltet, um schneller zu wachsen. Jetzt wird diese Rechnung teuer. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797581557,
+   "url": "https://www.btc-echo.de/news/964-millionen-us-dollar-us-justiz-geht-gegen-bitcoin-konzern-von-jack-dorsey-vor-242741/",
+   "ad": false
+  },
+  {
+   "title": "Japan hebt Leitzins auf 31-Jahres-Hoch: Bitcoin ETFs mit Abflüssen",
+   "summary": "Nvidia springt um fast zwölf Prozent und die Wall Street feiert. Bei Bitcoin fehlt dagegen bislang noch das Geld der Großanleger. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797577134,
+   "url": "https://www.btc-echo.de/news/japan-hebt-leitzins-auf-31-jahres-hoch-bitcoin-etfs-mit-abfluessen-242740/",
+   "ad": false
+  },
   {
    "title": "Bitcoin-Kurs nach dem EZB-Zinsentscheid: So reagiert der Markt auf die Erhöhung",
    "summary": "Die Europäische Zentralbank hat ihre letzte Zinsentscheidung für dieses Jahr getroffen. Für Bitcoin-Anleger dürfte ein anderer Termin von größerer Bedeutung sein. Source: BTC-ECHO BTC-ECHO",
@@ -65,22 +81,6 @@
    "source": "Blocktrainer",
    "ts": 1797437470,
    "url": "https://www.blocktrainer.de/blog/bitcoin-oder-banken-wer-im-ki-zeitalter-gefaehrdeter-ist",
-   "ad": false
-  },
-  {
-   "title": "Agentic Payment ist jetzt live auf BTCECHO – so funktioniert es",
-   "summary": "Ab sofort können KI-Agenten BTC-ECHO lesen und für Plus+-Inhalte selbst bezahlen. Die Technik dahinter stammt von AllUnity. Was man dafür braucht und wie es funktioniert, erklären wir hier. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797433200,
-   "url": "https://www.btc-echo.de/news/agentic-payment-ist-jetzt-live-auf-btc-echo-so-funktioniert-es-242262/",
-   "ad": false
-  },
-  {
-   "title": "Kein Kabinettsbeschluss in diesem Jahr: Bleibt die Bitcoin-Haltefrist bestehen?",
-   "summary": "Auch bei der letzten Kabinettsitzung des Jahres kam es, anders als vorgesehen, zu keinem Beschluss der neuen Krypto-Steuer. Gutes Zeichen für die Bitcoin-Haltefrist?",
-   "source": "Blocktrainer",
-   "ts": 1797420640,
-   "url": "https://www.blocktrainer.de/blog/kein-kabinettsbeschluss-in-diesem-jahr-bleibt-die-bitcoin-haltefrist-bestehen",
    "ad": false
   }
  ]

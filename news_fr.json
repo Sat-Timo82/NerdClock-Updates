@@ -1,8 +1,40 @@
 {
- "updated": 1797561734,
+ "updated": 1797586013,
  "mode": "stichworte",
  "lang": "fr",
  "items": [
+  {
+   "title": "Bitcoin Bulls Torch $399M in Shorts as Kalshi Bets $100K Beats $25K",
+   "summary": "Kalshi traders now favor bitcoin hitting $100K before $25K after $399M in shorts were liquidated. Japan's rate hike to 1.5% tests the rebound.",
+   "source": "Bitcoin.com News",
+   "ts": 1797582600,
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-kalshi-odds-100k-before-25k-shorts-liquidated/",
+   "ad": false
+  },
+  {
+   "title": "JPMorgan says quantum fears turn bitcoin traders 'extremely bearish', Justin Drake warns of a…",
+   "summary": "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and more.",
+   "source": "The Block",
+   "ts": 1797572400,
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptograp",
+   "ad": false
+  },
+  {
+   "title": "The Fed Is Fighting the Wrong Inflation: Why Bitcoin Enters 2027 Oversold",
+   "summary": "Op-ed: The Iran war oil shock drops out of CPI comparisons in March 2027. Algoz's Stephen Wundke argues that disinflation sets up a Bitcoin rebound.",
+   "source": "Bitcoin.com News",
+   "ts": 1797571800,
+   "url": "https://news.bitcoin.com/opinion-and-analysis/the-fed-is-fighting-the-wrong-inflation-why-bitcoin-enters-2027-oversold/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin developers publish revised 'Waystone' quantum upgrade proposal following community…",
+   "summary": "Bitcoin developers released the revised 'Waystone' proposal, removing the Tripwire feature and expected disabling.",
+   "source": "The Block",
+   "ts": 1797569053,
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
+   "ad": false
+  },
   {
    "title": "'No longer just a crypto company': Coinbase CEO Brian Armstrong declares agentic finance as…",
    "summary": "Coinbase has already rolled out its in-app AI agents and a feature allowing users to connect their agents to the trading app.",
@@ -36,14 +68,6 @@
    "ad": false
   },
   {
-   "title": "JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears",
-   "summary": "Several of JPMorgan's bitcoin positioning and flow indicators have moved into \"extreme bearish territory\" amid concerns over the threat quantum computing could pose to Bitcoin.",
-   "source": "The Block",
-   "ts": 1797538920,
-   "url": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
-   "ad": false
-  },
-  {
    "title": "Brazil's Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "summary": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
    "source": "Decrypt",
@@ -52,35 +76,11 @@
    "ad": false
   },
   {
-   "title": "Cleanspark Sells 7,442 Bitcoin for $372M as Texas Power Plans Advance",
-   "summary": "Cleanspark sells 7,442 BTC for $372 million and secures final ERCOT power classifications for 585 MW as bitcoin miners accelerate treasury sales.",
-   "source": "Bitcoin.com News",
-   "ts": 1797537000,
-   "url": "https://news.bitcoin.com/mining/cleanspark-sells-7442-bitcoin-372m-texas-power-plans-advance/",
-   "ad": false
-  },
-  {
    "title": "Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%",
    "summary": "The bitcoin price held above $46,000 Thursday afternoon after reaching $46,444.44 at 1:15 p.m. ET, as Strategy and Strive rose about 10% and a chip-led rally lifted the S&P 500 2.8%. This post Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10% first appeared on Bitcoin Magazine and is written by…",
    "source": "Bitcoin Magazine",
    "ts": 1797535148,
    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000",
-   "ad": false
-  },
-  {
-   "title": "Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin's Smallest Rigs Beat Long Odds",
-   "summary": "A solo miner running a Bitaxe, an open-source home mining device, found Bitcoin block 980,373 through Public Pool at 12:56 a.m. ET on Wednesday and collected the full reward of 3.13790601 BTC, worth about $141,000 at the time, against odds of about 1 in 402 million per block. The reward is the 3.125 BTC block subsidy plus […]…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797534548,
-   "url": "https://bitcoinmagazine.com/news/solo-bitcoin-miner-wins-3-1379-btc-block",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin's \"Existential Crisis\" is A Buying Opportunity | Frank Corva",
-   "summary": "Bitcoin Magazine Bitcoin's \"Existential Crisis\" is A Buying Opportunity | Frank Corva Bitcoin journalist and Fedi content producer Frank Corva explains why the Bitcoin community feels like it is in an existential crisis. This post Bitcoin's \"Existential Crisis\" is A Buying Opportunity | Frank Corva first appeared on Bitcoin…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797532529,
-   "url": "https://bitcoinmagazine.com/videos/bitcoins-existential-crisis-is-a-buying-opportunity-frank-corva",
    "ad": false
   }
  ]
