@@ -1,8 +1,56 @@
 {
- "updated": 1797609387,
+ "updated": 1797625727,
  "mode": "stichworte",
  "lang": "fr",
  "items": [
+  {
+   "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+   "summary": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
+   "source": "Decrypt",
+   "ts": 1797622562,
+   "url": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
+   "ad": false
+  },
+  {
+   "title": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades",
+   "summary": "Bitcoin Magazine Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades UTXO Management co-founder and CIO Tyler Evans says a lot of institutional capital is sitting on the sidelines waiting on Bitcoin's post-quantum upgrade. This post Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797621372,
+   "url": "https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+   "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
+   "source": "Cointelegraph",
+   "ts": 1797615644,
+   "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_cam",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Price Battles $46K Resistance as Crypto Liquidations Top $500 Million",
+   "summary": "The price of bitcoin rebounded above $45,600 after briefly falling below $44,000 on Friday, but persistent resistance at $46,000 continues to limit its recovery.",
+   "source": "Bitcoin.com News",
+   "ts": 1797613863,
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-battles-46k-resistance-crypto-liquidations-top-500-million/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+   "summary": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.",
+   "source": "Decrypt",
+   "ts": 1797613724,
+   "url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+   "ad": false
+  },
+  {
+   "title": "UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin",
+   "summary": "UTXO Management said dropping the built-in Tripwire from Bitcoin's revised cryptography proposal removed its most contentious piece and showed institutions that developers chose consensus over speed. This post UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin first appeared on Bitcoin Magazine and…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797612900,
+   "url": "https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire",
+   "ad": false
+  },
   {
    "title": "VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation",
    "summary": "VanEck's ChainCheck read 1.01 million BTC of aged coins moving in 30 days as a shift to newer address types, and Matthew Sigel said a chart of whale accumulation was \"Not accumulation.\" This post VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation first appeared on Bitcoin Magazine and is written by Micah…",
@@ -33,54 +81,6 @@
    "source": "Bitcoin Magazine",
    "ts": 1797602090,
    "url": "https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish",
-   "ad": false
-  },
-  {
-   "title": "Trump Backed American Bitcoin Could See 70% of Its Mining Rigs Go Dark",
-   "summary": "Eric Trump's American Bitcoin could enter 2027 with most of its mining rigs offline. A deal worth up to $460 million may ease financial pressure while the company seeks new hosting sites.",
-   "source": "Bitcoinist",
-   "ts": 1797600184,
-   "url": "https://bitcoinist.com/american-bitcoin-mining-rigs-shutdown/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Price Could Be Stuck Near $40,000 Well Into 2027",
-   "summary": "Bitcoin is showing signs of a market bottom, but a lasting recovery may take months. Historical bear markets, holder costs and ETF flows put the $40,000 scenario to the test.",
-   "source": "Bitcoinist",
-   "ts": 1797598692,
-   "url": "https://bitcoinist.com/bitcoin-price-40000-bottom/",
-   "ad": false
-  },
-  {
-   "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
-   "summary": "Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago.",
-   "source": "Decrypt",
-   "ts": 1797598558,
-   "url": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
-   "ad": false
-  },
-  {
-   "title": "2011 Bitcoin Whale Wakes With $22.9M as Vaneck Flags $1M BTC Shuffle",
-   "summary": "A 15.6-year-old bitcoin wallet moved 500 BTC worth $22.9 million as Vaneck said 1.01M aged BTC moved in 30 days, mostly to new address types.",
-   "source": "Bitcoin.com News",
-   "ts": 1797597000,
-   "url": "https://news.bitcoin.com/crypto-news/2011-bitcoin-whale-500-btc-vaneck-aged-coins-quantum-migration/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-   "summary": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
-   "source": "Decrypt",
-   "ts": 1797594030,
-   "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-   "ad": false
-  },
-  {
-   "title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a…",
-   "summary": "Four dormant Bitcoin addresses moved nearly $92 million worth of BTC originally received in 2011 and 2016.",
-   "source": "The Block",
-   "ts": 1797590528,
-   "url": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-45609",
    "ad": false
   }
  ]

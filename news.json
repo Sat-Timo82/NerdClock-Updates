@@ -1,14 +1,30 @@
 {
- "updated": 1797609387,
+ "updated": 1797625727,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Jetzt Bitcoin kaufen? Diese 3 Gründe sprechen dagegen",
+   "summary": "Ein Bitcoin-Einstieg scheint derzeit so attraktiv wie schon lange nicht mehr. Aber nicht jeder sollte jetzt in die Kryptowährung investieren. Welche drei Gründe gegen einen Kauf sprechen. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797616800,
+   "url": "https://www.btc-echo.de/news/jetzt-bitcoin-kaufen-diese-3-gruende-sprechen-dagegen-242687/",
+   "ad": false
+  },
+  {
+   "title": "Neuer JPMorgan-Bericht: Short-Interesse bei BlackRocks Bitcoin-ETF erreicht Rekordniveau",
+   "summary": "JPMorgan-Analysten identifizieren eine extrem bärische Positionierung am Bitcoin-Markt. Während Sicherheitsbedenken belasten, macht die Großbank auch etwas Hoffnung.",
+   "source": "Blocktrainer",
+   "ts": 1797608924,
+   "url": "https://www.blocktrainer.de/blog/neue-jpmorgan-bericht-short-interesse-bei-blackrocks-bitcoin-etf-erreicht-rekordniveau",
+   "ad": false
+  },
   {
    "title": "Bitcoin und Co. im Visier: EU investiert drei Millionen Euro in KI-gestützte…",
    "summary": "Die EU investiert knapp drei Millionen Euro in die KI-gestützte Blockchain-Überwachung. Was bedeutet das für die Privatsphäre von Bitcoin-Nutzern?",
    "source": "Blocktrainer",
    "ts": 1797604378,
-   "url": "https://www.blocktrainer.de/blog/bitcoin-und-co-im-visier-eu-investiert-drei-millionen-euro-in-ki-gestuetzte-blockchain-ueberwachung",
+   "url": "https://www.blocktrainer.de/blog/eu-investiert-drei-millionen-euro-in-ki-gestuetzte-blockchain-ueberwachung",
    "ad": false
   },
   {
@@ -65,22 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1797519469,
    "url": "https://www.btc-echo.de/news/bitcoin-kurs-nach-dem-ezb-zinsentscheid-so-reagiert-der-markt-auf-die-erhoehung-242706/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin als Anlageklasse: Sygnum-Investmentchef nennt Gründe für den Wandel",
-   "summary": "Banken öffnen sich immer stärker für Bitcoin. Sygnum-Investmentchef Fabian Dori erklärt, was hinter dem Sinneswandel steckt. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797501600,
-   "url": "https://www.btc-echo.de/news/investmentchef-gibt-einblicke-bei-bitcoin-und-banken-242626/",
-   "ad": false
-  },
-  {
-   "title": "Strategy in der \"Todesspirale\"? Peter Schiff legt nach",
-   "summary": "Peter Schiff sieht Strategy in einer Todesspirale, die Aktie verliert in einer Woche 20 Prozent. Geht es für Michael Saylors Bitcoin-Unternehmen weiter abwärts? Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797500497,
-   "url": "https://www.btc-echo.de/news/strategy-in-der-todesspirale-peter-schiff-legt-nach-242665/",
    "ad": false
   }
  ]
