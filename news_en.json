@@ -1,8 +1,16 @@
 {
- "updated": 1797709582,
+ "updated": 1797721072,
  "mode": "stichworte",
  "lang": "en",
  "items": [
+  {
+   "title": "Bitcoin's 10 Biggest Headwinds and Tailwinds Heading Into 2027",
+   "summary": "Bitcoin faces 10 major risks and 10 potential catalysts in 2027, as prediction markets weigh the odds of its next major price move.",
+   "source": "Bitcoin.com News",
+   "ts": 1797719400,
+   "url": "https://news.bitcoin.com/featured/bitcoins-10-biggest-headwinds-and-tailwinds-heading-into-2027/",
+   "ad": false
+  },
   {
    "title": "McGlone Doubles Down on $10K Bitcoin Crash Call for 2027",
    "summary": "Bloomberg's Mike McGlone warns Bitcoin may hit $10K in 2027 and Strategy could go to zero.",
@@ -73,14 +81,6 @@
    "source": "Decrypt",
    "ts": 1797622562,
    "url": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
-   "ad": false
-  },
-  {
-   "title": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades",
-   "summary": "Bitcoin Magazine Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades UTXO Management co-founder and CIO Tyler Evans says a lot of institutional capital is sitting on the sidelines waiting on Bitcoin's post-quantum upgrade. This post Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797621372,
-   "url": "https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades",
    "ad": false
   }
  ]
