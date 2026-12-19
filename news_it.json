@@ -1,8 +1,24 @@
 {
- "updated": 1797656334,
+ "updated": 1797676865,
  "mode": "stichworte",
  "lang": "it",
  "items": [
+  {
+   "title": "Bitcoin Price Retakes $47K as Record 14-Day Fear Streak Finally Ends",
+   "summary": "Bitcoin price hit $47,279 as $400M in shorts were wiped out and a record 14-day run of single-digit fear ended. Kalshi odds now favor $60K over $30K.",
+   "source": "Bitcoin.com News",
+   "ts": 1797667200,
+   "url": "https://news.bitcoin.com/crypto-news/bitcoin-price-47k-record-fear-streak-ends-shorts-liquidated/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin's 'Waystone' quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+   "summary": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
+   "source": "The Block",
+   "ts": 1797658200,
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-",
+   "ad": false
+  },
   {
    "title": "Dormant Bitcoin Whale Movements Exceed $343 Million in Roughly 45 Hours",
    "summary": "Dormant bitcoin addresses move $343.63 million in 45 hours, with 95.6% originating from wallets named in the Noah Doe lawsuit.",
@@ -44,14 +60,6 @@
    "ad": false
   },
   {
-   "title": "Bitcoin Price Battles $46K Resistance as Crypto Liquidations Top $500 Million",
-   "summary": "The price of bitcoin rebounded above $45,600 after briefly falling below $44,000 on Friday, but persistent resistance at $46,000 continues to limit its recovery.",
-   "source": "Bitcoin.com News",
-   "ts": 1797613863,
-   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-battles-46k-resistance-crypto-liquidations-top-500-million/",
-   "ad": false
-  },
-  {
    "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
    "summary": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.",
    "source": "Decrypt",
@@ -73,14 +81,6 @@
    "source": "Bitcoin Magazine",
    "ts": 1797605361,
    "url": "https://bitcoinmagazine.com/news/vaneck-says-bitcoin-whale-buying",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
-   "summary": "The bitcoin price fell to $43,773.67 at 8:36 a.m. ET Friday, its lowest level since Wednesday evening, as Micron shares dropped 6.7% in premarket trading after its results and Strategy and Strive shares slid more than 6%. This post Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates first appeared…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797602637,
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron",
    "ad": false
   }
  ]

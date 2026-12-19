@@ -1,8 +1,24 @@
 {
- "updated": 1797656334,
+ "updated": 1797676865,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Bitcoin verschenken: Warum BTC dieses Jahr ein besonders günstiges Weihnachtsgeschenk ist",
+   "summary": "Bitcoin kostet so wenig wie lange nicht mehr. Wer zu Weihnachten BTC verschenkt, bekommt dieses Jahr deutlich mehr fürs Geld. So gelingt die Übergabe per Börse, QR-Code oder Hardware Wallet – und das gilt bei der Steuer. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797674400,
+   "url": "https://www.btc-echo.de/news/so-verschenkst-du-bitcoin-an-weihnachten-242781/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin-Entwickler streichen umstrittene Tripwire-Regel aus Quanten-Upgrade",
+   "summary": "Eine Regel hätte im Ernstfall automatisch Bitcoin-Ausgabewege gesperrt. Nach heftiger Kritik ist sie jetzt vom Tisch. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797671967,
+   "url": "https://www.btc-echo.de/news/bitcoin-entwickler-streichen-umstrittene-tripwire-regel-aus-quanten-upgrade-242796/",
+   "ad": false
+  },
   {
    "title": "Peter Schiff kritisiert Bitcoin: Was macht Michael Saylor, wenn BTC auf 10.000 USD fällt?",
    "summary": "Kaum ein Tag vergeht, an dem Peter Schiff nicht Bitcoin, Strategy und Co. kritisiert. Mit einer Prognose hat der Goldbug jedoch nicht ganz unrecht – und erhält sogar in der Bitcoin-Community Zustimmung. Source: BTC-ECHO BTC-ECHO",
@@ -65,22 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1797588000,
    "url": "https://www.btc-echo.de/news/satoshis-bitcoin-bedroht-keine-bekannte-rettung-242671/",
-   "ad": false
-  },
-  {
-   "title": "964 Millionen US-Dollar: US-Justiz geht gegen Bitcoin-Konzern von Jack Dorsey vor",
-   "summary": "Block hat bewusst Kontrollmechanismen abgeschaltet, um schneller zu wachsen. Jetzt wird diese Rechnung teuer. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797581557,
-   "url": "https://www.btc-echo.de/news/964-millionen-us-dollar-us-justiz-geht-gegen-bitcoin-konzern-von-jack-dorsey-vor-242741/",
-   "ad": false
-  },
-  {
-   "title": "Japan hebt Leitzins auf 31-Jahres-Hoch: Bitcoin ETFs mit Abflüssen",
-   "summary": "Nvidia springt um fast zwölf Prozent und die Wall Street feiert. Bei Bitcoin fehlt dagegen bislang noch das Geld der Großanleger. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797577134,
-   "url": "https://www.btc-echo.de/news/japan-hebt-leitzins-auf-31-jahres-hoch-bitcoin-etfs-mit-abfluessen-242740/",
    "ad": false
   }
  ]
