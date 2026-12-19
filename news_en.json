@@ -1,8 +1,16 @@
 {
- "updated": 1797637952,
+ "updated": 1797656334,
  "mode": "stichworte",
  "lang": "en",
  "items": [
+  {
+   "title": "Dormant Bitcoin Whale Movements Exceed $343 Million in Roughly 45 Hours",
+   "summary": "Dormant bitcoin addresses move $343.63 million in 45 hours, with 95.6% originating from wallets named in the Noah Doe lawsuit.",
+   "source": "Bitcoin.com News",
+   "ts": 1797645600,
+   "url": "https://news.bitcoin.com/featured/dormant-bitcoin-movements-exceed-343-million-in-roughly-45-hours/",
+   "ad": false
+  },
   {
    "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
@@ -65,14 +73,6 @@
    "source": "Bitcoin Magazine",
    "ts": 1797605361,
    "url": "https://bitcoinmagazine.com/news/vaneck-says-bitcoin-whale-buying",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin's Revised Cryptography Proposal Reignites Developer Debate",
-   "summary": "Bitcoin's Waystone proposal removes Tripwire, but developers remain divided over secp256k1 restrictions, quantum preparedness and user choice.",
-   "source": "Bitcoin.com News",
-   "ts": 1797605100,
-   "url": "https://news.bitcoin.com/technology/bitcoins-revised-cryptography-proposal-reignites-developer-debate/",
    "ad": false
   },
   {

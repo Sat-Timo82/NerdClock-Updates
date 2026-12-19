@@ -1,8 +1,16 @@
 {
- "updated": 1797637952,
+ "updated": 1797656334,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Peter Schiff kritisiert Bitcoin: Was macht Michael Saylor, wenn BTC auf 10.000 USD fällt?",
+   "summary": "Kaum ein Tag vergeht, an dem Peter Schiff nicht Bitcoin, Strategy und Co. kritisiert. Mit einer Prognose hat der Goldbug jedoch nicht ganz unrecht – und erhält sogar in der Bitcoin-Community Zustimmung. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797649200,
+   "url": "https://www.btc-echo.de/news/peter-schiff-kritisiert-bitcoin-auf-10-000-usd-242744/",
+   "ad": false
+  },
   {
    "title": "Jetzt Bitcoin kaufen? Diese 3 Gründe sprechen dagegen",
    "summary": "Ein Bitcoin-Einstieg scheint derzeit so attraktiv wie schon lange nicht mehr. Aber nicht jeder sollte jetzt in die Kryptowährung investieren. Welche drei Gründe gegen einen Kauf sprechen. Source: BTC-ECHO BTC-ECHO",
@@ -73,14 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1797577134,
    "url": "https://www.btc-echo.de/news/japan-hebt-leitzins-auf-31-jahres-hoch-bitcoin-etfs-mit-abfluessen-242740/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Kurs nach dem EZB-Zinsentscheid: So reagiert der Markt auf die Erhöhung",
-   "summary": "Die Europäische Zentralbank hat ihre letzte Zinsentscheidung für dieses Jahr getroffen. Für Bitcoin-Anleger dürfte ein anderer Termin von größerer Bedeutung sein. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797519469,
-   "url": "https://www.btc-echo.de/news/bitcoin-kurs-nach-dem-ezb-zinsentscheid-so-reagiert-der-markt-auf-die-erhoehung-242706/",
    "ad": false
   }
  ]
