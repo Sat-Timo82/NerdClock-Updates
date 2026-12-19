@@ -1,8 +1,24 @@
 {
- "updated": 1797676865,
+ "updated": 1797695477,
  "mode": "stichworte",
  "lang": "es",
  "items": [
+  {
+   "title": "Cobra Sparks Debate Over Fate of Satoshi's 1.1M Bitcoin",
+   "summary": "Bitcoin community debates freezing Satoshi's 1.1M BTC amid rising cryptography security fears.",
+   "source": "Bitcoin.com News",
+   "ts": 1797694200,
+   "url": "https://news.bitcoin.com/crypto-news/cobra-sparks-debate-over-fate-of-satoshis-1-1m-bitcoin/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin's Weekend Price Rally Above $47K Masks Mounting Christmas Selling Pressure",
+   "summary": "Bitcoin climbs 7.4% as ETF outflows reverse and short sellers face liquidations, but analysts remain skeptical of a lasting market recovery.",
+   "source": "Bitcoin.com News",
+   "ts": 1797690600,
+   "url": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/",
+   "ad": false
+  },
   {
    "title": "Bitcoin Price Retakes $47K as Record 14-Day Fear Streak Finally Ends",
    "summary": "Bitcoin price hit $47,279 as $400M in shorts were wiped out and a record 14-day run of single-digit fear ended. Kalshi odds now favor $60K over $30K.",
@@ -20,27 +36,11 @@
    "ad": false
   },
   {
-   "title": "Dormant Bitcoin Whale Movements Exceed $343 Million in Roughly 45 Hours",
-   "summary": "Dormant bitcoin addresses move $343.63 million in 45 hours, with 95.6% originating from wallets named in the Noah Doe lawsuit.",
-   "source": "Bitcoin.com News",
-   "ts": 1797645600,
-   "url": "https://news.bitcoin.com/featured/dormant-bitcoin-movements-exceed-343-million-in-roughly-45-hours/",
-   "ad": false
-  },
-  {
    "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
    "source": "Cointelegraph",
    "ts": 1797628162,
    "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_camp",
-   "ad": false
-  },
-  {
-   "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-   "summary": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
-   "source": "Decrypt",
-   "ts": 1797622562,
-   "url": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
    "ad": false
   },
   {
@@ -60,14 +60,6 @@
    "ad": false
   },
   {
-   "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-   "summary": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.",
-   "source": "Decrypt",
-   "ts": 1797613724,
-   "url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
-   "ad": false
-  },
-  {
    "title": "UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin",
    "summary": "UTXO Management said dropping the built-in Tripwire from Bitcoin's revised cryptography proposal removed its most contentious piece and showed institutions that developers chose consensus over speed. This post UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin first appeared on Bitcoin Magazine and…",
    "source": "Bitcoin Magazine",
@@ -81,6 +73,14 @@
    "source": "Bitcoin Magazine",
    "ts": 1797605361,
    "url": "https://bitcoinmagazine.com/news/vaneck-says-bitcoin-whale-buying",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
+   "summary": "The bitcoin price fell to $43,773.67 at 8:36 a.m. ET Friday, its lowest level since Wednesday evening, as Micron shares dropped 6.7% in premarket trading after its results and Strategy and Strive shares slid more than 6%. This post Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates first appeared…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797602637,
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron",
    "ad": false
   }
  ]

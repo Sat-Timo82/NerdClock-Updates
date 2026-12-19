@@ -1,8 +1,16 @@
 {
- "updated": 1797676865,
+ "updated": 1797695477,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Bitcoin-Boden bei 40.000 US-Dollar? CryptoQuant-CEO hält auch 30.000 für möglich",
+   "summary": "Die Stimmung am Krypto-Markt ist so schlecht wie selten. Zwei Analysehäuser haben ausgerechnet, wo der Bitcoin-Boden liegen könnte. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797679800,
+   "url": "https://www.btc-echo.de/news/bitcoin-boden-bei-40-000-us-dollar-cryptoquant-ceo-haelt-auch-30-000-fuer-moeglich-242793/",
+   "ad": false
+  },
   {
    "title": "Bitcoin verschenken: Warum BTC dieses Jahr ein besonders günstiges Weihnachtsgeschenk ist",
    "summary": "Bitcoin kostet so wenig wie lange nicht mehr. Wer zu Weihnachten BTC verschenkt, bekommt dieses Jahr deutlich mehr fürs Geld. So gelingt die Übergabe per Börse, QR-Code oder Hardware Wallet – und das gilt bei der Steuer. Source: BTC-ECHO BTC-ECHO",
@@ -73,14 +81,6 @@
    "source": "Blocktrainer",
    "ts": 1797597898,
    "url": "https://www.blocktrainer.de/blog/ab-welchem-bitcoin-kurs-es-fuer-strategy-wirklich-gefaehrlich-wird",
-   "ad": false
-  },
-  {
-   "title": "Satoshis 1,1 Millionen Bitcoin akut bedroht? \"Keine bekannte Rettung\"",
-   "summary": "Vor allem Satoshi Nakamotos 1,1 Millionen Bitcoin könnten durch Quantencomputer gefährdet sein. Trezor-Experte Jan Matejek erklärt, warum eine Rettung schwierig wäre und was Anleger wissen müssen. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797588000,
-   "url": "https://www.btc-echo.de/news/satoshis-bitcoin-bedroht-keine-bekannte-rettung-242671/",
    "ad": false
   }
  ]
