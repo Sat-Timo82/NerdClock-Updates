@@ -428,7 +428,7 @@ footer b{color:var(--red);}
           <button class="nmf-btn" data-manifest="manifest-nqaxeplus.json" data-kind="nx">NerdQAxe++ installieren</button>
         </div>
       </div>
-      <div class="flash-note">Nach dem Aufspielen erscheint das WLAN <strong>NerdAxe_…</strong>: Verbinde dich damit, tippe auf die <strong>Lupe</strong>, wähle <strong>dein WLAN</strong>, gib das WLAN-Passwort ein, speichere und starte neu (<strong>Restart</strong>). Danach erreichst du das Dashboard über die <strong>IP-Adresse</strong> des Miners (steht im Router). Dort unter <strong>Einstellungen</strong> trägst du <strong>deine BTC-Adresse</strong> ein (Feld „meine BTC-Adresse“ ersetzen) und kannst den Pool ändern. Primary und Fallback Pool sind auf Pool.Nerdminer.de voreingestellt.</div>
+      <div class="flash-note">Nach dem Aufspielen erscheint das WLAN <strong>NerdAxe_…</strong>: Verbinde dich damit, tippe auf die <strong>Lupe</strong>, wähle <strong>dein WLAN</strong>, gib das WLAN-Passwort und <strong>deine BTC-Adresse</strong> ein, speichere und starte neu (<strong>Restart</strong>). Den Pool kannst du später im Dashboard ändern (IP-Adresse des Miners, steht im Router). Primary und Fallback Pool sind auf Pool.Nerdminer.de voreingestellt.</div>
     </div>
   </div>
 
@@ -751,7 +751,7 @@ async function start(btn) {
   busy = false;
   const next = mode === "up"
     ? "Dein Gerät startet neu und läuft mit deinen bisherigen Einstellungen weiter."
-    : (kind === "nx" ? "Dein Miner startet neu. Verbinde dich mit dem WLAN <b>NerdAxe_…</b>, tippe auf die <b>Lupe</b>, wähle dein WLAN, gib das Passwort ein, speichere und starte neu (Restart). Danach öffnest du das Dashboard über die IP-Adresse des Miners und trägst unter <b>Einstellungen</b> deine BTC-Adresse ein."
+    : (kind === "nx" ? "Dein Miner startet neu. Verbinde dich mit dem WLAN <b>NerdAxe_…</b>, tippe auf die <b>Lupe</b>, wähle dein WLAN, gib das Passwort und deine BTC-Adresse ein, speichere und starte neu (Restart). Die BTC-Adresse trägst du schon hier ein, nicht erst im Dashboard."
                      : kind === "bx" ? "Dein Miner startet neu. Verbinde dich mit dem WLAN <b>Bitaxe_…</b>, tippe auf die <b>Lupe</b>, wähle dein WLAN, gib das Passwort ein, speichere und starte neu (Restart). Danach öffnest du das Dashboard über die IP-Adresse des Miners und trägst unter <b>Einstellungen</b> deine BTC-Adresse ein."
                      : kind === "bn" ? "Dein Nano startet neu. Verbinde dich mit seinem WLAN-Zugang (Hotspot), tippe auf die <b>Lupe</b>, wähle dein WLAN, gib das Passwort ein und speichere. Dann auf <b>Save &amp; restart</b> tippen. Danach öffnest du das Dashboard über die IP-Adresse des Nanos und trägst unter <b>Einstellungen</b> deine BTC-Adresse ein." : kind === "hz" ? "Dein Display startet neu. Verbinde dich mit dem WLAN <b>NerdHeizungAP</b> (Passwort <b>nerdheizung</b>) und trage dein WLAN, Pool und Benutzer ein. Falsches WLAN? BOOT 5 Sekunden halten." : kind === "mp" ? "Dein Gerät startet neu und führt dich durch die Einrichtung."
                      : "Dein Miner startet neu. Verbinde dich mit dem WLAN <b>NerdMinerAP</b> (Passwort <b>MineYourCoins</b>) und trage dein WLAN und deine BTC-Adresse ein.");
