@@ -1,7 +1,15 @@
 {
- "updated": 1797695477,
+ "updated": 1797709582,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "texas-ercot-ganzjaehriges-12-spitz-6c2f3",
+   "title": "Texas lehnt Antrag von American Bitcoin ab und führt 15-jährige Netzentgelte ein",
+   "summary": "Texas verschärft die Netzentgelte für Bitcoin-Miner: Neue Großverbraucher zahlen 15 Jahre lang auf mindestens 85 Prozent ihrer Anschlussleistung.",
+   "ts": 1797708993,
+   "url": "https://nerdminer.de/blogs/news/texas-ercot-ganzjaehriges-12-spitzenlastmodell-mining-kosten",
+   "author": "Yannic Fraebel"
+  },
   {
    "id": "bitcoin-offentliche-schlussel-quan-413be",
    "title": "River Report: 1,82 Mio. Bitcoin könnten nach Krypto-Upgrade exponiert bleiben",
@@ -232,14 +240,6 @@
    "summary": "Bitcoin fällt auf 50.018 US-Dollar, während Entwickler bis Januar 2027 einen quantensicheren Signaturstandard vorschlagen wollen.",
    "ts": 1796397789,
    "url": "https://nerdminer.de/blogs/news/bitcoin-abverkauf-rekordverluste",
-   "author": "Yannic Fraebel"
-  },
-  {
-   "id": "metaplanet-erlaubt-stufenweisen-ve-8c6b7",
-   "title": "Metaplanet erwägt Verkauf von 15 % seiner Bitcoin und streicht 100.000-BTC-Ziel",
-   "summary": "Metaplanet könnte bis zu 15 % seiner Bitcoin verkaufen und verabschiedet sich vom Ziel von 100.000 BTC bis Ende 2026.",
-   "ts": 1796385779,
-   "url": "https://nerdminer.de/blogs/news/metaplanet-erlaubt-stufenweisen-verkauf-von-15-prozent-bitcoin-bestand",
    "author": "Yannic Fraebel"
   }
  ]

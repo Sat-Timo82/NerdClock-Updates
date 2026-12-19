@@ -1,0 +1,13 @@
+Texas ändert Berechnung der Netzentgelte
+
+Die Public Utility Commission of Texas hat am 17. Dezember einstimmig eine neue Regelung für ERCOT beschlossen. Statt der bisherigen vier sommerlichen Spitzenwerte gilt künftig ein ganzjähriges Modell mit zwölf Lastspitzen auf Basis von 30-Minuten-Intervallen. Dadurch sinkt der Vorteil für Bitcoin-Miner, die ihren Betrieb während weniger Spitzenzeiten herunterfahren, um Übertragungskosten zu reduzieren.
+
+15 Jahre Zahlungen für große Mining-Anlagen
+
+Unter Project No. 58000 müssen neue oder erweiterte Anschlüsse ab 75 Megawatt monatliche Netzentgelte auf Basis von mindestens 85 Prozent der vertraglich vereinbarten Spitzenleistung zahlen. Diese Verpflichtung gilt 15 Jahre lang, selbst wenn der tatsächliche Verbrauch niedriger ausfällt. Die Abrechnung beginnt, sobald die versorgende Infrastruktur unter Spannung steht – unabhängig davon, ob der Betrieb bereits aufgenommen wurde.
+
+American Bitcoin scheitert mit saisonalem Modell
+
+Die Kommission lehnte den Antrag von American Bitcoin auf ein saisonales System mit acht Spitzenwerten ab. Flexible Verbraucher sollen sich demnach an den Kosten der für sie errichteten Übertragungsinfrastruktur beteiligen. Der finanzielle Druck auf Miner steigt zusätzlich, da Bitcoin bei rund 47.300 US-Dollar notiert, die Mining Difficulty um 7,18 Prozent gefallen ist und Unternehmen wie CleanSpark seit September 7.442 BTC zur Finanzierung ihrer Kapazitäten verkauft haben.
+
+Dein Bitcoin-Miner für zu Hause

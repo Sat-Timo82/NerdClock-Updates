@@ -1,8 +1,32 @@
 {
- "updated": 1797695477,
+ "updated": 1797709582,
  "mode": "stichworte",
  "lang": "it",
  "items": [
+  {
+   "title": "McGlone Doubles Down on $10K Bitcoin Crash Call for 2027",
+   "summary": "Bloomberg's Mike McGlone warns Bitcoin may hit $10K in 2027 and Strategy could go to zero.",
+   "source": "Bitcoin.com News",
+   "ts": 1797706675,
+   "url": "https://news.bitcoin.com/price-predictions/mcglone-doubles-down-on-10k-bitcoin-crash-call-for-2027/",
+   "ad": false
+  },
+  {
+   "title": "What Is Hashcover? Inside Bitcoin's Competing Quantum Defense Proposal",
+   "summary": "Hashcover offers Bitcoin an alternative to Waystone, combining optional quantum-resistant signatures with its existing secp256k1 cryptography.",
+   "source": "Bitcoin.com News",
+   "ts": 1797697800,
+   "url": "https://news.bitcoin.com/technology/what-is-hashcover-inside-bitcoins-competing-quantum-defense-proposal/",
+   "ad": false
+  },
+  {
+   "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
+   "summary": "Bitcoin Magazine Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum Real estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin will outperform property once the Fed pivots to lower rates. This post Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum first appeared on…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797696011,
+   "url": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
+   "ad": false
+  },
   {
    "title": "Cobra Sparks Debate Over Fate of Satoshi's 1.1M Bitcoin",
    "summary": "Bitcoin community debates freezing Satoshi's 1.1M BTC amid rising cryptography security fears.",
@@ -44,43 +68,19 @@
    "ad": false
   },
   {
+   "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+   "summary": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
+   "source": "Decrypt",
+   "ts": 1797622562,
+   "url": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
+   "ad": false
+  },
+  {
    "title": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades",
    "summary": "Bitcoin Magazine Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades UTXO Management co-founder and CIO Tyler Evans says a lot of institutional capital is sitting on the sidelines waiting on Bitcoin's post-quantum upgrade. This post Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades…",
    "source": "Bitcoin Magazine",
    "ts": 1797621372,
    "url": "https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-   "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
-   "source": "Cointelegraph",
-   "ts": 1797615644,
-   "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_cam",
-   "ad": false
-  },
-  {
-   "title": "UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin",
-   "summary": "UTXO Management said dropping the built-in Tripwire from Bitcoin's revised cryptography proposal removed its most contentious piece and showed institutions that developers chose consensus over speed. This post UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin first appeared on Bitcoin Magazine and…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797612900,
-   "url": "https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire",
-   "ad": false
-  },
-  {
-   "title": "VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation",
-   "summary": "VanEck's ChainCheck read 1.01 million BTC of aged coins moving in 30 days as a shift to newer address types, and Matthew Sigel said a chart of whale accumulation was \"Not accumulation.\" This post VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation first appeared on Bitcoin Magazine and is written by Micah…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797605361,
-   "url": "https://bitcoinmagazine.com/news/vaneck-says-bitcoin-whale-buying",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
-   "summary": "The bitcoin price fell to $43,773.67 at 8:36 a.m. ET Friday, its lowest level since Wednesday evening, as Micron shares dropped 6.7% in premarket trading after its results and Strategy and Strive shares slid more than 6%. This post Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates first appeared…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797602637,
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron",
    "ad": false
   }
  ]
