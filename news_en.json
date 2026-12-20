@@ -1,5 +1,5 @@
 {
- "updated": 1797721072,
+ "updated": 1797731435,
  "mode": "stichworte",
  "lang": "en",
  "items": [
@@ -52,14 +52,6 @@
    "ad": false
   },
   {
-   "title": "Bitcoin Price Retakes $47K as Record 14-Day Fear Streak Finally Ends",
-   "summary": "Bitcoin price hit $47,279 as $400M in shorts were wiped out and a record 14-day run of single-digit fear ended. Kalshi odds now favor $60K over $30K.",
-   "source": "Bitcoin.com News",
-   "ts": 1797667200,
-   "url": "https://news.bitcoin.com/crypto-news/bitcoin-price-47k-record-fear-streak-ends-shorts-liquidated/",
-   "ad": false
-  },
-  {
    "title": "Bitcoin's 'Waystone' quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
    "summary": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
    "source": "The Block",
@@ -81,6 +73,14 @@
    "source": "Decrypt",
    "ts": 1797622562,
    "url": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
+   "ad": false
+  },
+  {
+   "title": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades",
+   "summary": "Bitcoin Magazine Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades UTXO Management co-founder and CIO Tyler Evans says a lot of institutional capital is sitting on the sidelines waiting on Bitcoin's post-quantum upgrade. This post Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797621372,
+   "url": "https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades",
    "ad": false
   }
  ]
