@@ -1,13 +1,13 @@
 {
-  "name": "NerdWallet Lader (nur Test)",
-  "version": "test",
-  "new_install_prompt_erase": false,
+  "name": "NerdWallet Lader (SD-Start 0.3.6)",
+  "version": "0.3.6",
+  "new_install_prompt_erase": true,
   "builds": [
     {
       "chipFamily": "ESP32-P4",
       "parts": [
         {
-          "path": "wallet-lader-test.bin",
+          "path": "wallet-lader.bin",
           "offset": 0
         }
       ]
