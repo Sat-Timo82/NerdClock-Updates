@@ -1,8 +1,16 @@
 {
- "updated": 1797731435,
+ "updated": 1797753479,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Strategy räumt Fehler ein – Bitpanda von Ledger-Panne getroffen",
+   "summary": "Strategy hinterfragt seine Bitcoin-Strategie, bei Bitpanda werden Krypto-Assets im Millionenwert abgezogen und ein Datenleck trifft über 114.000 Trezor-Kunden. Das sind die fünf wichtigsten Krypto-News der Woche. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797735600,
+   "url": "https://www.btc-echo.de/news/strategy-raeumt-fehler-ein-bitpanda-von-ledger-panne-getroffen-242715/",
+   "ad": false
+  },
   {
    "title": "Bitcoin-Boden bei 40.000 US-Dollar? CryptoQuant-CEO hält auch 30.000 für möglich",
    "summary": "Die Stimmung am Krypto-Markt ist so schlecht wie selten. Zwei Analysehäuser haben ausgerechnet, wo der Bitcoin-Boden liegen könnte. Source: BTC-ECHO BTC-ECHO",
@@ -73,14 +81,6 @@
    "source": "Blocktrainer",
    "ts": 1797598560,
    "url": "https://www.blocktrainer.de/blog/waystone-bitcoin-entwickler-streichen-umstrittenen-abschaltmechanismus-aus-kryptografie-upgrade",
-   "ad": false
-  },
-  {
-   "title": "Liquidierung bei 16.152 US-Dollar? Ab welchem Bitcoin-Kurs es für Strategy wirklich…",
-   "summary": "Strategy sitzt auf unrealisierten Verlusten von über 26 Milliarden US-Dollar. Ab welchem Bitcoin-Kurs drohen dem Unternehmen von Michael Saylor Zwangsverkäufe?",
-   "source": "Blocktrainer",
-   "ts": 1797597898,
-   "url": "https://www.blocktrainer.de/blog/ab-welchem-bitcoin-kurs-es-fuer-strategy-wirklich-gefaehrlich-wird",
    "ad": false
   }
  ]
