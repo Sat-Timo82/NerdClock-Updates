@@ -1,8 +1,24 @@
 {
- "updated": 1797776677,
+ "updated": 1797792468,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Darf man Satoshis Bitcoin einfach einfrieren? Das sagt die BTC-ECHO-Redaktion",
+   "summary": "Um Satoshis 1,1 Millionen Bitcoin vor Quantenangriffen zu schützen, könnten sie eingefroren werden. Notwendige Schutzmaßnahme oder gefährlicher Tabubruch? Die BTC-ECHO-Redaktion ist gespalten. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797789600,
+   "url": "https://www.btc-echo.de/news/darf-man-satoshis-bitcoin-einfach-einfrieren-das-sagt-die-btc-echo-redaktion-242699/",
+   "ad": false
+  },
+  {
+   "title": "Konsumklima auf Tiefstand: Fehlt Anlegern jetzt das Geld für Bitcoin und Krypto?",
+   "summary": "Die Deutschen sparen beim Einkaufen. Ob ihnen auch das Geld für Bitcoin fehlt, zeigen erste Daten. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797782400,
+   "url": "https://www.btc-echo.de/news/fehlt-anlegern-jetzt-das-geld-fuer-bitcoin-und-krypto-242814/",
+   "ad": false
+  },
   {
    "title": "Konkurrenz für Waystone? Bitcoin-Entwickler stellen alternatives Kryptografie-Upgrade…",
    "summary": "Mit Hashstone präsentieren Bitcoin-Entwickler eine Alternative zu Waystone. Was unterscheidet die beiden Kryptografie-Upgrades?",
@@ -57,30 +73,6 @@
    "source": "BTC-ECHO",
    "ts": 1797649200,
    "url": "https://www.btc-echo.de/news/peter-schiff-kritisiert-bitcoin-auf-10-000-usd-242744/",
-   "ad": false
-  },
-  {
-   "title": "Jetzt Bitcoin kaufen? Diese 3 Gründe sprechen dagegen",
-   "summary": "Ein Bitcoin-Einstieg scheint derzeit so attraktiv wie schon lange nicht mehr. Aber nicht jeder sollte jetzt in die Kryptowährung investieren. Welche drei Gründe gegen einen Kauf sprechen. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797616800,
-   "url": "https://www.btc-echo.de/news/jetzt-bitcoin-kaufen-diese-3-gruende-sprechen-dagegen-242687/",
-   "ad": false
-  },
-  {
-   "title": "Neuer JPMorgan-Bericht: Short-Interesse bei BlackRocks Bitcoin-ETF erreicht Rekordniveau",
-   "summary": "JPMorgan-Analysten identifizieren eine extrem bärische Positionierung am Bitcoin-Markt. Während Sicherheitsbedenken belasten, macht die Großbank auch etwas Hoffnung.",
-   "source": "Blocktrainer",
-   "ts": 1797608924,
-   "url": "https://www.blocktrainer.de/blog/neue-jpmorgan-bericht-short-interesse-bei-blackrocks-bitcoin-etf-erreicht-rekordniveau",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin und Co. im Visier: EU investiert drei Millionen Euro in KI-gestützte…",
-   "summary": "Die EU investiert knapp drei Millionen Euro in die KI-gestützte Blockchain-Überwachung. Was bedeutet das für die Privatsphäre von Bitcoin-Nutzern?",
-   "source": "Blocktrainer",
-   "ts": 1797604378,
-   "url": "https://www.blocktrainer.de/blog/eu-investiert-drei-millionen-euro-in-ki-gestuetzte-blockchain-ueberwachung",
    "ad": false
   }
  ]
