@@ -1,8 +1,32 @@
 {
- "updated": 1797792468,
+ "updated": 1797805047,
  "mode": "stichworte",
  "lang": "nl",
  "items": [
+  {
+   "title": "Michael Saylor Warns a 'Panicked' Post-Quantum Upgrade Could Endanger Bitcoin",
+   "summary": "Michael Saylor defends Bitcoin's cryptography, citing 21,954 uncracked public keys, a $50 billion bounty and the risks of rushed quantum upgrades.",
+   "source": "Bitcoin.com News",
+   "ts": 1797800400,
+   "url": "https://news.bitcoin.com/featured/michael-saylor-warns-a-panicked-post-quantum-upgrade-could-endanger-bitcoin/",
+   "ad": false
+  },
+  {
+   "title": "Hodler's Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+   "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler's Digest 2026 year in review.",
+   "source": "Cointelegraph",
+   "ts": 1797793200,
+   "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=r",
+   "ad": false
+  },
+  {
+   "title": "The Anatomy of Bitcoin's 2026 Bear Market and the Road to 2027",
+   "summary": "An examination of bitcoin's 2026 bear market, historical cryptocurrency winters, speculative quantum panic, and potential price scenarios for 2027.",
+   "source": "Bitcoin.com News",
+   "ts": 1797793200,
+   "url": "https://news.bitcoin.com/featured/the-anatomy-of-bitcoins-2026-bear-market-and-the-road-to-2027/",
+   "ad": false
+  },
   {
    "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of…",
    "summary": "Two competing proposals for keeping new Bitcoin wallets safe from cryptographic advances and quantum computers have split Bitcoin developers.",
@@ -57,30 +81,6 @@
    "source": "Bitcoin.com News",
    "ts": 1797773400,
    "url": "https://news.bitcoin.com/finance/top-20-crypto-stocks-plunge-45-as-bitcoin-halves-in-2026/",
-   "ad": false
-  },
-  {
-   "title": "Cryptoquant CEO Warns Bitcoin Awaits S&P 500 Macro Bottom",
-   "summary": "CryptoQuant CEO says Bitcoin awaits a macro bottom, setting $30K as the worst-case floor.",
-   "source": "Bitcoin.com News",
-   "ts": 1797766200,
-   "url": "https://news.bitcoin.com/price-predictions/cryptoquant-ceo-warns-bitcoin-awaits-s-p-500-macro-bottom/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin's 7% Rebound Has a Problem: Binance Futures Are Going Quiet",
-   "summary": "Bitcoin futures trading on Binance weakened even as spot prices rose. Open interest and declining daily turnover offer a closer look at what is behind the latest rebound.",
-   "source": "Bitcoinist",
-   "ts": 1797749580,
-   "url": "https://bitcoinist.com/bitcoin-futures-binance-momentum/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Exchange Outflows: Just 10 Transfers Moved 63,288 BTC",
-   "summary": "Bitcoin exchange withdrawals reached 105,730 BTC on December 17, with the ten biggest transfers accounting for nearly 60%. The split changes how the net outflow should be interpreted.",
-   "source": "Bitcoinist",
-   "ts": 1797748088,
-   "url": "https://bitcoinist.com/bitcoin-exchange-outflows-63288-btc/",
    "ad": false
   }
  ]
