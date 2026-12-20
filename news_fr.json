@@ -1,8 +1,40 @@
 {
- "updated": 1797753479,
+ "updated": 1797776677,
  "mode": "stichworte",
  "lang": "fr",
  "items": [
+  {
+   "title": "Can Bitcoin Hit $50,000 Again? Why the 50% Odds Are Hard to Verify",
+   "summary": "Bitcoin needs a 6.2% rise from Saturday's close to reach $50,000. The public betting markets leave a question about the odds unanswered.",
+   "source": "Bitcoinist",
+   "ts": 1797776106,
+   "url": "https://bitcoinist.com/bitcoin-price-50000-year-end-odds/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Lost 31% in 3 Days. Then Came the Bank Collapse Warning",
+   "summary": "Bitcoin had already hit $40,788 when Geoffrey Hinton warned that AI could bring down banks. A $5,000 theft shows where a US bank account still has an edge.",
+   "source": "Bitcoinist",
+   "ts": 1797774350,
+   "url": "https://bitcoinist.com/bitcoin-bank-collapse-warning/",
+   "ad": false
+  },
+  {
+   "title": "Top 20 Crypto Stocks Plunge 45% as Bitcoin Falls in 2026",
+   "summary": "Top crypto stocks plunge 45% in 2026 as Bitcoin drops nearly 50% and AI steals investor focus.",
+   "source": "Bitcoin.com News",
+   "ts": 1797773400,
+   "url": "https://news.bitcoin.com/finance/top-20-crypto-stocks-plunge-45-as-bitcoin-halves-in-2026/",
+   "ad": false
+  },
+  {
+   "title": "Cryptoquant CEO Warns Bitcoin Awaits S&P 500 Macro Bottom",
+   "summary": "CryptoQuant CEO says Bitcoin awaits a macro bottom, setting $30K as the worst-case floor.",
+   "source": "Bitcoin.com News",
+   "ts": 1797766200,
+   "url": "https://news.bitcoin.com/price-predictions/cryptoquant-ceo-warns-bitcoin-awaits-s-p-500-macro-bottom/",
+   "ad": false
+  },
   {
    "title": "Bitcoin's 7% Rebound Has a Problem: Binance Futures Are Going Quiet",
    "summary": "Bitcoin futures trading on Binance weakened even as spot prices rose. Open interest and declining daily turnover offer a closer look at what is behind the latest rebound.",
@@ -17,14 +49,6 @@
    "source": "Bitcoinist",
    "ts": 1797748088,
    "url": "https://bitcoinist.com/bitcoin-exchange-outflows-63288-btc/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin's 10 Biggest Headwinds and Tailwinds Heading Into 2027",
-   "summary": "Bitcoin faces 10 major risks and 10 potential catalysts in 2027, as prediction markets weigh the odds of its next major price move.",
-   "source": "Bitcoin.com News",
-   "ts": 1797719400,
-   "url": "https://news.bitcoin.com/featured/bitcoins-10-biggest-headwinds-and-tailwinds-heading-into-2027/",
    "ad": false
   },
   {
@@ -57,30 +81,6 @@
    "source": "Decrypt",
    "ts": 1797622562,
    "url": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
-   "ad": false
-  },
-  {
-   "title": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades",
-   "summary": "Bitcoin Magazine Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades UTXO Management co-founder and CIO Tyler Evans says a lot of institutional capital is sitting on the sidelines waiting on Bitcoin's post-quantum upgrade. This post Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797621372,
-   "url": "https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-   "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
-   "source": "Cointelegraph",
-   "ts": 1797615644,
-   "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_cam",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-   "summary": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.",
-   "source": "Decrypt",
-   "ts": 1797613724,
-   "url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
    "ad": false
   }
  ]

@@ -1,7 +1,15 @@
 {
- "updated": 1797753479,
+ "updated": 1797776677,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "bitcoin-hashstone-optionaler-soft--b574a",
+   "title": "Hashstone: Bitcoin-Entwickler schlagen schlankeren Post-Quantum-Soft-Fork vor",
+   "summary": "Hashstone soll Bitcoin auf mögliche Quantencomputer-Bedrohungen vorbereiten und flexible, hashbasierte Signaturen per P2MR ermöglichen.",
+   "ts": 1797760228,
+   "url": "https://nerdminer.de/blogs/news/bitcoin-hashstone-optionaler-soft-fork-waystone-alternative",
+   "author": "Yannic Fraebel"
+  },
   {
    "id": "texas-ercot-ganzjaehriges-12-spitz-6c2f3",
    "title": "Texas lehnt Antrag von American Bitcoin ab und führt 15-jährige Netzentgelte ein",
@@ -233,14 +241,6 @@
    "ts": 1796417459,
    "url": "https://nerdminer.de/blogs/news/bitcoin-rueckgang-postquanten-kryptografie",
    "author": "Micah Zimmerman Deutsche Übersetzung…"
-  },
-  {
-   "id": "bitcoin-abverkauf-rekordverluste",
-   "title": "Bitcoin testet 50.000 US-Dollar: Core-Entwickler planen Quantum-Schutz bis Januar 2027",
-   "summary": "Bitcoin fällt auf 50.018 US-Dollar, während Entwickler bis Januar 2027 einen quantensicheren Signaturstandard vorschlagen wollen.",
-   "ts": 1796397789,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-abverkauf-rekordverluste",
-   "author": "Yannic Fraebel"
   }
  ]
 }

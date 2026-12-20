@@ -1,8 +1,24 @@
 {
- "updated": 1797753479,
+ "updated": 1797776677,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Konkurrenz für Waystone? Bitcoin-Entwickler stellen alternatives Kryptografie-Upgrade…",
+   "summary": "Mit Hashstone präsentieren Bitcoin-Entwickler eine Alternative zu Waystone. Was unterscheidet die beiden Kryptografie-Upgrades?",
+   "source": "Blocktrainer",
+   "ts": 1797762772,
+   "url": "https://www.blocktrainer.de/blog/bitcoin-entwickler-stellen-alternatives-kryptografie-upgrade-hashstone-vor",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin 2027: Dieses Szenario könnte den Krypto-Winter beenden",
+   "summary": "Wird ChatGPT eines Tages Satoshis Bitcoin stehlen? Die KI nennt ihre eigenen Grenzen und erklärt, warum Anleger nicht auf den perfekten Einstiegszeitpunkt warten sollten. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797760800,
+   "url": "https://www.btc-echo.de/news/bitcoin-2027-das-ist-die-prognose-von-chatgpt-242751/",
+   "ad": false
+  },
   {
    "title": "Strategy räumt Fehler ein – Bitpanda von Ledger-Panne getroffen",
    "summary": "Strategy hinterfragt seine Bitcoin-Strategie, bei Bitpanda werden Krypto-Assets im Millionenwert abgezogen und ein Datenleck trifft über 114.000 Trezor-Kunden. Das sind die fünf wichtigsten Krypto-News der Woche. Source: BTC-ECHO BTC-ECHO",
@@ -65,22 +81,6 @@
    "source": "Blocktrainer",
    "ts": 1797604378,
    "url": "https://www.blocktrainer.de/blog/eu-investiert-drei-millionen-euro-in-ki-gestuetzte-blockchain-ueberwachung",
-   "ad": false
-  },
-  {
-   "title": "13 Jahre HODL: Wie ein betrunkener Bitcoin-Anleger Krypto-Geschichte schrieb",
-   "summary": "Als 2013 alle verkauften, entschied sich ein User fürs Durchhalten. Sein Tippfehler wurde zum Leitspruch der Szene. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797604200,
-   "url": "https://www.btc-echo.de/news/13-jahre-hodl-wie-ein-betrunkener-bitcoin-anleger-krypto-geschichte-schrieb-242770/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin schon Mitte 2027 quantensicher? Entwickler stellen neues \"Waystone\"-Upgrade vor",
-   "summary": "Kommt der Quantenschutz für Bitcoin schon Mitte 2027? Die Entwickler präsentieren mit \"Waystone\" einen überarbeiteten Vorschlag.",
-   "source": "Blocktrainer",
-   "ts": 1797598560,
-   "url": "https://www.blocktrainer.de/blog/waystone-bitcoin-entwickler-streichen-umstrittenen-abschaltmechanismus-aus-kryptografie-upgrade",
    "ad": false
   }
  ]

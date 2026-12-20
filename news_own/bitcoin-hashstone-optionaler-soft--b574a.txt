@@ -1,0 +1,17 @@
+Bitcoin bereitet sich auf mögliche Quantenrisiken vor
+
+Bitcoin-Entwickler haben Hashstone vorgeschlagen, einen optionalen Soft Fork zur Vorbereitung auf einen möglichen Ausfall der elliptischen-Kurven-Kryptografie. Aktuell gibt es keine Hinweise darauf, dass Bitcoins bestehende Sicherheitsmechanismen gebrochen sind. Dennoch soll frühzeitige Planung die langfristige Sicherheit des Netzwerks stärken.
+
+P2MR bringt flexible Ausgaben und neue Signaturen
+
+Hashstone führt Pay-to-Merkle-Root (P2MR) ein. Damit lassen sich mehrere Ausgabebedingungen hinter einem einzigen Hash absichern. Unterstützt werden unter anderem die kompakte, quantenresistente hashbasierte Signaturtechnologie SHRINCS sowie die größere elliptische Kurve 521r mit 66-Byte-Public-Keys und 132-Byte-Signaturen.
+
+Alternative zu Waystone mit secp256k1
+
+Im Gegensatz zum früheren Waystone-Vorschlag soll Hashstone weiterhin secp256k1 innerhalb von P2MR-Outputs erlauben. Nutzer könnten dadurch effiziente Bitcoin-Signaturen beibehalten und zugleich alternative Kryptografie als Fallback nutzen. Die Entwickler warnen, dass ein Verzicht auf den neuen Output-Typ Taproot-Vorteile für Vaults und Nachlasslösungen beeinträchtigen, die Anonymitätsmenge aufteilen und damit die Privatsphäre schwächen könnte.
+
+Implementierung und weitere Tests geplant
+
+Das Team plant Implementierungen für Bitcoin Core, rbitcoin und Libbitcoin. Vor einer möglichen Weiterentwicklung des Vorschlags sollen umfangreiche Tests, weitere Informationen und ein breiter Konsens innerhalb der Bitcoin-Community abgewartet werden.
+
+Dein Bitcoin-Miner für zu Hause
