@@ -1,0 +1,13 @@
+Saylor: Keine erzwungene Migration für Bitcoin
+
+Strategy-Chairman Michael Saylor spricht sich dafür aus, quantum-resistente Signaturen bei Bitcoin als optionales Upgrade anzubieten. Nutzer sollten seiner Ansicht nach nicht gezwungen werden, ihre Coins auf neue Adressen zu übertragen. Die elliptische Kurvenkryptografie sei bislang nicht nachweislich gebrochen.
+
+Quantencomputer bleiben eine langfristige Bedrohung
+
+Saylor schätzt, dass selbst ein 100-Megawatt-Rechenzentrum mit den derzeit leistungsfähigsten GPUs rund vier Quadrillionen Jahre benötigen würde, um einen einzelnen Bitcoin-Key zu knacken. Ein ausreichend leistungsfähiger Quantencomputer könnte das Signatursystem zwar gefährden, wäre jedoch extrem teuer und vermutlich zunächst unter staatlicher Kontrolle.
+
+Streit um BIP-361 und Satoshi-Adressen
+
+Seine Position steht im Gegensatz zu einem Vorschlag von Jameson Lopp und fünf weiteren Forschern. BIP-361 würde Nutzern nach der Aktivierung fünf Jahre für eine Migration einräumen, bevor Einschränkungen beim Ausgeben greifen. Saylor sieht die fast 22.000 mit Satoshi Nakamoto verbundenen Public Keys als Frühwarnsignal, während die Autoren warnen, Angreifer könnten Private Keys heimlich ableiten und gestohlene Funds erst Wochen oder Monate später bewegen.
+
+Dein Bitcoin-Miner für zu Hause

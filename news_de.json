@@ -1,8 +1,32 @@
 {
- "updated": 1797839432,
+ "updated": 1797875477,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Krypto-Milliardär Arthur Hayes warnt: Bitcoin droht ein letzter Abverkauf",
+   "summary": "Arthur Hayes rechnet vor Jahresende mit einem weiteren Bitcoin-Abverkauf. Wann eröffnet sich die große Kaufchance für Anleger? Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797868800,
+   "url": "https://www.btc-echo.de/news/krypto-milliardaer-warnt-bitcoin-droht-ein-letzter-abverkauf-242838/",
+   "ad": false
+  },
+  {
+   "title": "Adam Back glaubt, dass Satoshi Nakamoto seine Coins wieder bewegen wird",
+   "summary": "Bitcoin-Urgestein Adam Back glaubt, dass Satoshi Nakamoto seine Coins wieder bewegen wird. Wie wahrscheinlich ist das und welche Folgen hätte das für den Markt?",
+   "source": "Blocktrainer",
+   "ts": 1797862909,
+   "url": "https://www.blocktrainer.de/blog/adam-back-glaubt-dass-satoshi-nakamoto-seine-coins-wieder-bewegen-wird",
+   "ad": false
+  },
+  {
+   "title": "Strategy kauft Bitcoin für 68 Millionen Dollar: Warum Michael Saylor trotzdem bremst",
+   "summary": "Strategy hat erneut 1.500 Bitcoin gekauft. Doch Michael Saylor steckt inzwischen deutlich mehr Geld in eigene Aktienrückkäufe als in BTC. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797862500,
+   "url": "https://www.btc-echo.de/news/strategy-kauft-bitcoin-warum-michael-saylor-jetzt-bremst-242853/",
+   "ad": false
+  },
   {
    "title": "Bitcoin schwächelt – Gewinnmitnahmen erreichen Jahreshoch",
    "summary": "Eine Jahresendrallye lässt am Krypto-Markt auf sich warten. Bitcoin und Co. geben leicht nach – während die Gewinnmitnahmen von Langzeitanlegern auf ein Jahreshoch klettern. Source: BTC-ECHO BTC-ECHO",
@@ -57,30 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1797735600,
    "url": "https://www.btc-echo.de/news/strategy-raeumt-fehler-ein-bitpanda-von-ledger-panne-getroffen-242715/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Boden bei 40.000 US-Dollar? CryptoQuant-CEO hält auch 30.000 für möglich",
-   "summary": "Die Stimmung am Krypto-Markt ist so schlecht wie selten. Zwei Analysehäuser haben ausgerechnet, wo der Bitcoin-Boden liegen könnte. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797679800,
-   "url": "https://www.btc-echo.de/news/bitcoin-boden-bei-40-000-us-dollar-cryptoquant-ceo-haelt-auch-30-000-fuer-moeglich-242793/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin verschenken: Warum BTC dieses Jahr ein besonders günstiges Weihnachtsgeschenk ist",
-   "summary": "Bitcoin kostet so wenig wie lange nicht mehr. Wer zu Weihnachten BTC verschenkt, bekommt dieses Jahr deutlich mehr fürs Geld. So gelingt die Übergabe per Börse, QR-Code oder Hardware Wallet – und das gilt bei der Steuer. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797674400,
-   "url": "https://www.btc-echo.de/news/so-verschenkst-du-bitcoin-an-weihnachten-242781/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Entwickler streichen umstrittene Tripwire-Regel aus Quanten-Upgrade",
-   "summary": "Eine Regel hätte im Ernstfall automatisch Bitcoin-Ausgabewege gesperrt. Nach heftiger Kritik ist sie jetzt vom Tisch. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797671967,
-   "url": "https://www.btc-echo.de/news/bitcoin-entwickler-streichen-umstrittene-tripwire-regel-aus-quanten-upgrade-242796/",
    "ad": false
   }
  ]

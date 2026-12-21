@@ -1,7 +1,23 @@
 {
- "updated": 1797839432,
+ "updated": 1797875477,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "strategy-erloest-629-5-millionen-a-57312",
+   "title": "Strategy kauft 1.500 BTC und kauft STRC-Aktien für 328,3 Mio. US-Dollar zurück",
+   "summary": "Strategy erhöht seine Bitcoin-Reserven auf 855.000 BTC und kauft STRC-Aktien für 328,3 Mio. US-Dollar zurück.",
+   "ts": 1797863784,
+   "url": "https://nerdminer.de/blogs/news/strategy-erloest-629-5-millionen-atm-aktienverkauf-strc-bitcoin",
+   "author": "Yannic Fraebel"
+  },
+  {
+   "id": "strategy-saylor-bitcoin-quantenres-c7740",
+   "title": "Saylor lehnt erzwungenen Bitcoin-Quantum-Migration ab",
+   "summary": "Michael Saylor fordert optionale quantum-resistente Bitcoin-Signaturen und warnt vor einer erzwungenen Migration der Coins.",
+   "ts": 1797850708,
+   "url": "https://nerdminer.de/blogs/news/strategy-saylor-bitcoin-quantenresistente-signaturen-optionales-upgrade",
+   "author": "Yannic Fraebel"
+  },
   {
    "id": "bitcoin-hashstone-optionaler-soft--b574a",
    "title": "Hashstone: Bitcoin-Entwickler schlagen schlankeren Post-Quantum-Soft-Fork vor",
@@ -225,22 +241,6 @@
    "ts": 1796494387,
    "url": "https://nerdminer.de/blogs/news/trump-media-technology-group-ueberweist-blockchain-com-margin-call-bitcoin-kredit",
    "author": "Yannic Fraebel"
-  },
-  {
-   "id": "bitcoin-entwickler-postquantum-vor-594d6",
-   "title": "Neun Bitcoin-Entwickler planen bis Januar Vorschläge für Post-Quantum-Sicherheit",
-   "summary": "Neun Bitcoin-Entwickler wollen bis Januar 2027 Vorschläge für Post-Quantum-Signaturen vorlegen. Was bedeutet das für BTC und das Netzwerk?",
-   "ts": 1796494387,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-entwickler-postquantum-vorschlaege-januar-2027",
-   "author": "Yannic Fraebel"
-  },
-  {
-   "id": "bitcoin-rueckgang-postquanten-kryp-78613",
-   "title": "Bitcoin nähert sich 50.000 Dollar: Strategy und Strive rutschen weiter ab",
-   "summary": "Bitcoin fällt nahe 50.000 Dollar. Strategy und Strive erreichen neue Tiefs, während Sorgen um Kryptografie und ein breiter Börsenrückgang belasten.",
-   "ts": 1796417459,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-rueckgang-postquanten-kryptografie",
-   "author": "Micah Zimmerman Deutsche Übersetzung…"
   }
  ]
 }
