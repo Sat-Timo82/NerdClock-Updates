@@ -1,8 +1,56 @@
 {
- "updated": 1797899151,
+ "updated": 1797922805,
  "mode": "stichworte",
  "lang": "fr",
  "items": [
+  {
+   "title": "Did Robert Kiyosaki Sell Bitcoin at the Peak or Miss the Top? His Own Posts Don't Match",
+   "summary": "Robert Kiyosaki now says he sold bitcoin when it peaked, two weeks after acknowledging he missed the top. His accounts also give different prices for his first bitcoin purchases, including one figure he publicly corrected.",
+   "source": "Bitcoin.com News",
+   "ts": 1797913800,
+   "url": "https://news.bitcoin.com/featured/did-robert-kiyosaki-sell-bitcoin-at-the-peak-or-miss-the-top-his-own-posts-dont-match/",
+   "ad": false
+  },
+  {
+   "title": "Coinbase Says 92% of Stored Bitcoin Resists Quantum Attacks",
+   "summary": "Coinbase's chief security officer put the share of stored bitcoin with quantum defenses at 92%. Customers can leave their funds in place during the wallet migration as the exchange prepares its vaults for future blockchain upgrades.",
+   "source": "Bitcoin.com News",
+   "ts": 1797910200,
+   "url": "https://news.bitcoin.com/security/coinbase-says-92-of-stored-bitcoin-resists-quantum-attacks/",
+   "ad": false
+  },
+  {
+   "title": "Polymarket Bettors See 26% Odds of Satoshi Moving Bitcoin by 2027's End",
+   "summary": "Polymarket and Kalshi record nearly $29 million in bets on Satoshi Nakamoto moving bitcoin, with odds climbing to 26% by the end of 2027.",
+   "source": "Bitcoin.com News",
+   "ts": 1797906600,
+   "url": "https://news.bitcoin.com/featured/nearly-29m-rides-on-whether-satoshi-nakamoto-will-move-bitcoin/",
+   "ad": false
+  },
+  {
+   "title": "Coinbase CEO Brian Armstrong Says Bitcoin Is What 'Actually Works,' Calls Most Crypto Tokens…",
+   "summary": "Coinbase CEO Brian Armstrong wrote on X on Sunday that most crypto tokens were noise and speculation, naming Bitcoin first among what he said works, and drew praise and criticism. This post Coinbase CEO Brian Armstrong Says Bitcoin Is What 'Actually Works,' Calls Most Crypto Tokens 'Noise' first appeared on Bitcoin Magazine…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797900345,
+   "url": "https://bitcoinmagazine.com/news/coinbase-ceo-brian-armstrong-says-bitcoin",
+   "ad": false
+  },
+  {
+   "title": "Anthony Scaramucci Predicts $80K BTC Price Snapback on Fed Pivot",
+   "summary": "Anthony Scaramucci expects the Fed to pause 2027 rate hikes, sparking a Bitcoin rally to $80K.",
+   "source": "Bitcoin.com News",
+   "ts": 1797899400,
+   "url": "https://news.bitcoin.com/price-predictions/skybridges-scaramucci-predicts-80k-btc-snapback-fed-pivot/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+   "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
+   "source": "Cointelegraph",
+   "ts": 1797899154,
+   "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss_tag_bitcoi",
+   "ad": false
+  },
   {
    "title": "Former Bitcoin Core Dev Responds to Google's Cryptography Warning",
    "summary": "Bitcoin Magazine Former Bitcoin Core Dev Responds to Google's Cryptography Warning Former Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Google's move to stop trusting 256-bit elliptic curves in Chrome. This post Former Bitcoin Core Dev Responds to Google's Cryptography Warning first appeared on…",
@@ -28,59 +76,11 @@
    "ad": false
   },
   {
-   "title": "Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff",
-   "summary": "Bitcoin Magazine Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff Coinbase CTO Rob Witoff responds to the quantum and AI threats facing Bitcoin, saying the industry is not broken and people are panicking more than they should. This post Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff first…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797886824,
-   "url": "https://bitcoinmagazine.com/videos/coinbase-cto-responds-to-bitcoin-ai-quantum-threats-rob-witoff",
-   "ad": false
-  },
-  {
    "title": "Blackrock's Bitcoin ETF Short Interest Hits Record High as Bears Pile In",
    "summary": "Blackrock's bitcoin ETF short interest hits a record 4.2% as institutional positioning turns defensive amid persistent fund outflows.",
    "source": "Bitcoin.com News",
    "ts": 1797883200,
    "url": "https://news.bitcoin.com/featured/blackrocks-bitcoin-etf-short-interest-hits-record-high-bears-pile-in/",
-   "ad": false
-  },
-  {
-   "title": "Adam Back Expects Satoshi to Move 1.1M Bitcoin Amid Quantum Risks",
-   "summary": "Adam Back believes Satoshi Nakamoto will move his 1.1M bitcoin if cryptographic threats arise.",
-   "source": "Bitcoin.com News",
-   "ts": 1797877800,
-   "url": "https://news.bitcoin.com/crypto-news/adam-back-expects-satoshi-move-1-1m-btc-amid-quantum-risks/",
-   "ad": false
-  },
-  {
-   "title": "BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin",
-   "summary": "BitGo said it plans automated migration in the first quarter of 2027 to help clients move bitcoin away from addresses with exposed public keys, and aims for 100% coverage. This post BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin first appeared on Bitcoin Magazine and is written by Micah…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797875501,
-   "url": "https://bitcoinmagazine.com/news/bitgo-btgo-publishes-post-quantum-roadmap",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-   "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
-   "source": "Cointelegraph",
-   "ts": 1797874976,
-   "url": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_",
-   "ad": false
-  },
-  {
-   "title": "Bears Keep Tugging Bitcoin's Price Below $45K as Glassnode Flags Year-End Risks",
-   "summary": "Bitcoin slips below $45,000 as crypto liquidations hit $270 million and Glassnode flags elevated leverage, weak demand and $1 billion in ETF outflows.",
-   "source": "Bitcoin.com News",
-   "ts": 1797872400,
-   "url": "https://news.bitcoin.com/market-updates/bears-keep-tugging-bitcoin-price-below-45k-as-glassnode-flags-year-end-risks/",
-   "ad": false
-  },
-  {
-   "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
-   "summary": "The largest bitcoin treasury companies continued their buying ways, heading into the year's shortened holiday trading weeks. Strategy (MSTR) purchased 1,500 BTC for $68.3 million at an average price of $45,551 last week, bringing its total holdings to 855,000 BTC acquired for approximately $64.42 billion at an average price of…",
-   "source": "The Block",
-   "ts": 1797868655,
-   "url": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
    "ad": false
   }
  ]
