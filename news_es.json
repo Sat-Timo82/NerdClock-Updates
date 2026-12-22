@@ -1,14 +1,70 @@
 {
- "updated": 1797875477,
+ "updated": 1797899151,
  "mode": "stichworte",
  "lang": "es",
  "items": [
+  {
+   "title": "Former Bitcoin Core Dev Responds to Google's Cryptography Warning",
+   "summary": "Bitcoin Magazine Former Bitcoin Core Dev Responds to Google's Cryptography Warning Former Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Google's move to stop trusting 256-bit elliptic curves in Chrome. This post Former Bitcoin Core Dev Responds to Google's Cryptography Warning first appeared on…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797896784,
+   "url": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2",
+   "ad": false
+  },
+  {
+   "title": "Watching Bitcoin's Ghost Fortune: Why Everyone Would Know if Satoshi Moved Bitcoin",
+   "summary": "Discover how researchers estimated Satoshi Nakamoto's 1.1 million bitcoin fortune and how automated blockchain monitoring could detect any movement.",
+   "source": "Bitcoin.com News",
+   "ts": 1797894000,
+   "url": "https://news.bitcoin.com/featured/watching-bitcoins-ghost-fortune-why-everyone-would-know-if-satoshi-moved-bitcoin/",
+   "ad": false
+  },
+  {
+   "title": "Anchorage Digital Tests Quantum-Resistant Bitcoin Transactions, Eyes 2027 Rollout",
+   "summary": "Anchorage Digital has tested quantum-resistant transactions on Bitcoin without requiring a network upgrade, while unveiling next-generation custody hardware designed to accelerate the industry's post-quantum migration.",
+   "source": "Bitcoin.com News",
+   "ts": 1797888631,
+   "url": "https://news.bitcoin.com/security/anchorage-digital-tests-quantum-resistant-bitcoin-transactions-eyes-2027-rollout/",
+   "ad": false
+  },
+  {
+   "title": "Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff",
+   "summary": "Bitcoin Magazine Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff Coinbase CTO Rob Witoff responds to the quantum and AI threats facing Bitcoin, saying the industry is not broken and people are panicking more than they should. This post Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff first…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797886824,
+   "url": "https://bitcoinmagazine.com/videos/coinbase-cto-responds-to-bitcoin-ai-quantum-threats-rob-witoff",
+   "ad": false
+  },
+  {
+   "title": "Blackrock's Bitcoin ETF Short Interest Hits Record High as Bears Pile In",
+   "summary": "Blackrock's bitcoin ETF short interest hits a record 4.2% as institutional positioning turns defensive amid persistent fund outflows.",
+   "source": "Bitcoin.com News",
+   "ts": 1797883200,
+   "url": "https://news.bitcoin.com/featured/blackrocks-bitcoin-etf-short-interest-hits-record-high-bears-pile-in/",
+   "ad": false
+  },
+  {
+   "title": "Adam Back Expects Satoshi to Move 1.1M Bitcoin Amid Quantum Risks",
+   "summary": "Adam Back believes Satoshi Nakamoto will move his 1.1M bitcoin if cryptographic threats arise.",
+   "source": "Bitcoin.com News",
+   "ts": 1797877800,
+   "url": "https://news.bitcoin.com/crypto-news/adam-back-expects-satoshi-move-1-1m-btc-amid-quantum-risks/",
+   "ad": false
+  },
+  {
+   "title": "BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin",
+   "summary": "BitGo said it plans automated migration in the first quarter of 2027 to help clients move bitcoin away from addresses with exposed public keys, and aims for 100% coverage. This post BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin first appeared on Bitcoin Magazine and is written by Micah…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797875501,
+   "url": "https://bitcoinmagazine.com/news/bitgo-btgo-publishes-post-quantum-roadmap",
+   "ad": false
+  },
   {
    "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
    "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
    "source": "Cointelegraph",
    "ts": 1797874976,
-   "url": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_cam",
+   "url": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_",
    "ad": false
   },
   {
@@ -25,62 +81,6 @@
    "source": "The Block",
    "ts": 1797868655,
    "url": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
-   "ad": false
-  },
-  {
-   "title": "Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60%",
-   "summary": "Bitwise said Polymarket odds of a quantum-resistant Bitcoin upgrade by the end of 2027 reached a record 60% as of Sunday, up from about one in three the week before. This post Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60% first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
-   "source": "Bitcoin Magazine",
-   "ts": 1797867900,
-   "url": "https://bitcoinmagazine.com/news/bitwise-says-quantum-progress-lifts-odds",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Demand Tops 500,000 BTC. Why Is the Price Still Falling?",
-   "summary": "Bitcoin gave up Saturday's gains. A closer look at Binance shows why counting bullish accounts can give the wrong impression about the biggest bets.",
-   "source": "Bitcoinist",
-   "ts": 1797865536,
-   "url": "https://bitcoinist.com/bitcoin-demand-futures-whales/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Price Falls Below $45,000 as Weekend Rally Fades",
-   "summary": "The bitcoin price fell to $44,823.88 at 9:12 a.m. ET on Monday, down 5.5% from a weekend high of $47,437.54 reached at 3:17 a.m. ET Saturday, as a rally that began Friday gave way to selling through Sunday night and Monday morning. Bitcoin price traded near $45,100 at 9:23 a.m. ET, down about 2.7% from […] This post Bitcoin…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797863610,
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-45000-weekend",
-   "ad": false
-  },
-  {
-   "title": "Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week's Purchase",
-   "summary": "Strategy (MSTR) bought 1,500 bitcoin for $68.3 million between Dec. 14 and Dec. 20 at an average of $45,551 per coin, the company said in a Form 8-K filed Monday, tripling the 500 BTC it bought in each of the prior two weeks while spending $328.3 million to buy back shares of its STRC preferred stock. The […] This post…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797863394,
-   "url": "https://bitcoinmagazine.com/news/strategy-mstr-buys-1500-bitcoin-at-45551",
-   "ad": false
-  },
-  {
-   "title": "Morning Minute: Are Satoshi's Bitcoin Preparing to Move?",
-   "summary": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
-   "source": "Decrypt",
-   "ts": 1797860136,
-   "url": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
-   "ad": false
-  },
-  {
-   "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-   "summary": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
-   "source": "Cointelegraph",
-   "ts": 1797859687,
-   "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_part",
-   "ad": false
-  },
-  {
-   "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
-   "summary": "Michael Saylor's firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales.",
-   "source": "Decrypt",
-   "ts": 1797859668,
-   "url": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
    "ad": false
   }
  ]

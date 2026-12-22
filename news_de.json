@@ -1,8 +1,16 @@
 {
- "updated": 1797875477,
+ "updated": 1797899151,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Bitcoin: Erste gute Zeichen, aber (noch) kein Retter in Sicht",
+   "summary": "Die Wale kaufen wieder zu, die ETF-Abflüsse lassen nach. Doch der Hebel steigt, frisches Geld fehlt, und die großen Bitcoin-Firmen kämpfen mit eigenen Problemen. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797876000,
+   "url": "https://www.btc-echo.de/news/bitcoin-erste-gute-zeichen-aber-noch-kein-retter-in-sicht-242846/",
+   "ad": false
+  },
   {
    "title": "Krypto-Milliardär Arthur Hayes warnt: Bitcoin droht ein letzter Abverkauf",
    "summary": "Arthur Hayes rechnet vor Jahresende mit einem weiteren Bitcoin-Abverkauf. Wann eröffnet sich die große Kaufchance für Anleger? Source: BTC-ECHO BTC-ECHO",
@@ -73,14 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1797760800,
    "url": "https://www.btc-echo.de/news/bitcoin-2027-das-ist-die-prognose-von-chatgpt-242751/",
-   "ad": false
-  },
-  {
-   "title": "Strategy räumt Fehler ein – Bitpanda von Ledger-Panne getroffen",
-   "summary": "Strategy hinterfragt seine Bitcoin-Strategie, bei Bitpanda werden Krypto-Assets im Millionenwert abgezogen und ein Datenleck trifft über 114.000 Trezor-Kunden. Das sind die fünf wichtigsten Krypto-News der Woche. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797735600,
-   "url": "https://www.btc-echo.de/news/strategy-raeumt-fehler-ein-bitpanda-von-ledger-panne-getroffen-242715/",
    "ad": false
   }
  ]
