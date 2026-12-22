@@ -1,8 +1,24 @@
 {
- "updated": 1797951390,
+ "updated": 1797972509,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Technische Erholung als Short-Möglichkeit? Bitcoin-Setup für bearishe Trader",
+   "summary": "Bitcoin kommt nicht vom Fleck. Jegliche Kurserholungen werden von Anlegern für vermehrte Verkäufe am Spot-Markt genutzt. Eine Zwischenerholung in Richtung 20-Tagelinie könnte eine lukrative Short-Idee in Richtung neuer Jahrestiefststände bieten. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797966000,
+   "url": "https://www.btc-echo.de/news/technische-erholung-als-short-moeglichkeit-bitcoin-setup-fuer-bearishe-trader-242883/",
+   "ad": false
+  },
+  {
+   "title": "EPOQUE: Mehr Privatsphäre und Programmierbarkeit für Bitcoin – auch in einer Post-Quanten-Ära",
+   "summary": "Das neue Verschlüsselungsverfahren EPOQUE könnte Bitcoin um zahlreiche Funktionen erweitern – ohne Soft Fork und perspektivisch auch in einer Post-Quanten-Ära.",
+   "source": "Blocktrainer",
+   "ts": 1797951600,
+   "url": "https://www.blocktrainer.de/blog/epoque-mehr-privatsphaere-und-programmierbarkeit-fuer-bitcoin-auch-in-einer-post-quanten-aera",
+   "ad": false
+  },
   {
    "title": "Wall Street setzt Erholung fort: Warum Bitcoin nicht von der Weihnachtsrally profitiert",
    "summary": "Ein steigender Ölpreis und neue Inflationsdaten setzen den Krypto-Markt unter Druck. Doch auch Gold findet kaum noch Käufer. Source: BTC-ECHO BTC-ECHO",
@@ -57,22 +73,6 @@
    "source": "BTC-ECHO",
    "ts": 1797822000,
    "url": "https://www.btc-echo.de/news/was-fuer-bitcoin-und-krypto-in-der-weihnachtswoche-wichtig-wird-242676/",
-   "ad": false
-  },
-  {
-   "title": "Darf man Satoshis Bitcoin einfach einfrieren? Das sagt die BTC-ECHO-Redaktion",
-   "summary": "Um Satoshis 1,1 Millionen Bitcoin vor Quantenangriffen zu schützen, könnten sie eingefroren werden. Notwendige Schutzmaßnahme oder gefährlicher Tabubruch? Die BTC-ECHO-Redaktion ist gespalten. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797789600,
-   "url": "https://www.btc-echo.de/news/darf-man-satoshis-bitcoin-einfach-einfrieren-das-sagt-die-btc-echo-redaktion-242699/",
-   "ad": false
-  },
-  {
-   "title": "Konsumklima auf Tiefstand: Fehlt Anlegern jetzt das Geld für Bitcoin und Krypto?",
-   "summary": "Die Deutschen sparen beim Einkaufen. Ob ihnen auch das Geld für Bitcoin fehlt, zeigen erste Daten. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797782400,
-   "url": "https://www.btc-echo.de/news/fehlt-anlegern-jetzt-das-geld-fuer-bitcoin-und-krypto-242814/",
    "ad": false
   }
  ]

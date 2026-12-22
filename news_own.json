@@ -1,7 +1,23 @@
 {
- "updated": 1797951390,
+ "updated": 1797972509,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "bitcoin-nach-crash-range-ausbruch--ba03a",
+   "title": "Glassnode: Bitcoin bleibt über die Feiertage in der Range von 41.000 bis 51.000 US-Dollar",
+   "summary": "Bitcoin bleibt laut Glassnode in einer volatilen Feiertags-Range. Geringe Handelsvolumina, vorsichtige Trader und ein bearisher Trend prägen den Markt.",
+   "ts": 1797968130,
+   "url": "https://nerdminer.de/blogs/news/bitcoin-nach-crash-range-ausbruch-ausblick",
+   "author": "Yannic Fraebel"
+  },
+  {
+   "id": "bitmax-verkauf-551-5-bitcoin-25-77-5bd12",
+   "title": "Bitmax verkauft 551,5 BTC mit 50 Prozent Verlust – Südkoreas Bitcoin-Treasury unter Druck",
+   "summary": "Bitmax will 551,5 BTC bis zum 31. Dezember verkaufen und dabei rund 50 Prozent Verlust realisieren. Gründe sind Markt- und Sicherheitsrisiken.",
+   "ts": 1797955057,
+   "url": "https://nerdminer.de/blogs/news/bitmax-verkauf-551-5-bitcoin-25-77-millionen-usdt",
+   "author": "Yannic Fraebel"
+  },
   {
    "id": "strategy-erloest-629-5-millionen-a-57312",
    "title": "Strategy kauft 1.500 BTC und kauft STRC-Aktien für 328,3 Mio. US-Dollar zurück",
@@ -224,22 +240,6 @@
    "summary": "Strategy kauft 500 Bitcoin zum niedrigsten Preis seit 2024, während das Unternehmen Milliarden in STRC-Vorzugsaktien investiert.",
    "ts": 1796663822,
    "url": "https://nerdminer.de/blogs/news/strategy-kauft-500-bitcoin-strc-rueckkauf",
-   "author": "Yannic Fraebel"
-  },
-  {
-   "id": "bitcoin-in-quantenangriff-gefaehrd-f8312",
-   "title": "Binance verschiebt 15 Mrd. US-Dollar und reduziert quantengefährdetes Bitcoin",
-   "summary": "Binance verschiebt 340.526 BTC in neue SegWit-Adressen. Gleichzeitig bewegt ein früher Miner alte Bitcoin-Rewards im Wert von 714 Mio. US-Dollar.",
-   "ts": 1796651819,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-in-quantenangriff-gefaehrdeten-adressen-sinkt-binance-verschiebt",
-   "author": "Yannic Fraebel"
-  },
-  {
-   "id": "trump-media-technology-group-ueber-d0901",
-   "title": "Trump Media zahlt 25 Mio. US-Dollar Margin Call, während Bitcoin unter 44.000 Dollar fällt",
-   "summary": "Trump Media begleicht einen Margin Call über 25 Mio. US-Dollar, nachdem Bitcoin unter 44.000 Dollar gefallen ist.",
-   "ts": 1796494387,
-   "url": "https://nerdminer.de/blogs/news/trump-media-technology-group-ueberweist-blockchain-com-margin-call-bitcoin-kredit",
    "author": "Yannic Fraebel"
   }
  ]
