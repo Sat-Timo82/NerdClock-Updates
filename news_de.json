@@ -1,8 +1,16 @@
 {
- "updated": 1797922805,
+ "updated": 1797951390,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Wall Street setzt Erholung fort: Warum Bitcoin nicht von der Weihnachtsrally profitiert",
+   "summary": "Ein steigender Ölpreis und neue Inflationsdaten setzen den Krypto-Markt unter Druck. Doch auch Gold findet kaum noch Käufer. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797923640,
+   "url": "https://www.btc-echo.de/news/wall-street-setzt-erholung-fort-warum-bitcoin-nicht-von-der-weihnachtsrally-profitiert-242876/",
+   "ad": false
+  },
   {
    "title": "Bitcoin: Erste gute Zeichen, aber (noch) kein Retter in Sicht",
    "summary": "Die Wale kaufen wieder zu, die ETF-Abflüsse lassen nach. Doch der Hebel steigt, frisches Geld fehlt, und die großen Bitcoin-Firmen kämpfen mit eigenen Problemen. Source: BTC-ECHO BTC-ECHO",
@@ -65,22 +73,6 @@
    "source": "BTC-ECHO",
    "ts": 1797782400,
    "url": "https://www.btc-echo.de/news/fehlt-anlegern-jetzt-das-geld-fuer-bitcoin-und-krypto-242814/",
-   "ad": false
-  },
-  {
-   "title": "Konkurrenz für Waystone? Bitcoin-Entwickler stellen alternatives Kryptografie-Upgrade…",
-   "summary": "Mit Hashstone präsentieren Bitcoin-Entwickler eine Alternative zu Waystone. Was unterscheidet die beiden Kryptografie-Upgrades?",
-   "source": "Blocktrainer",
-   "ts": 1797762772,
-   "url": "https://www.blocktrainer.de/blog/bitcoin-entwickler-stellen-alternatives-kryptografie-upgrade-hashstone-vor",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin 2027: Dieses Szenario könnte den Krypto-Winter beenden",
-   "summary": "Wird ChatGPT eines Tages Satoshis Bitcoin stehlen? Die KI nennt ihre eigenen Grenzen und erklärt, warum Anleger nicht auf den perfekten Einstiegszeitpunkt warten sollten. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797760800,
-   "url": "https://www.btc-echo.de/news/bitcoin-2027-das-ist-die-prognose-von-chatgpt-242751/",
    "ad": false
   }
  ]

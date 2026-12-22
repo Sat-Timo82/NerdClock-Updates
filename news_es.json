@@ -1,86 +1,86 @@
 {
- "updated": 1797922805,
+ "updated": 1797951390,
  "mode": "stichworte",
  "lang": "es",
  "items": [
+  {
+   "title": "Bitcoin ETFs Lose $217M as December Outflows Approach $2B",
+   "summary": "Bitcoin ETFs opened the week with $216.71 million in withdrawals, reversing Friday's brief return to positive flows. Blackrock and Fidelity dominated the selling, while ether ETFs extended their inflow streak to three consecutive sessions. Key TakeawaysBlackrock and Fidelity accounted for 94% of Monday's bitcoin ETF…",
+   "source": "Bitcoin.com News",
+   "ts": 1797950700,
+   "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-lose-217m-as-december-outflows-approach-2b/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022",
+   "summary": "The bitcoin price traded near $45,100 Tuesday morning after a drop to $44,586.90 at 1:42 a.m. ET, leaving bitcoin 46% below its Oct. 1 level. This post Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022 first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+   "source": "Bitcoin Magazine",
+   "ts": 1797949979,
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-45000-heads",
+   "ad": false
+  },
+  {
+   "title": "Bitget Identifies 3 Catalysts for a Sustainable Bitcoin Recovery in 2027",
+   "summary": "Bitget Wallet warns of weakening bitcoin demand ahead of an $11 billion options expiry but says a January rebound remains possible without fresh capital inflows.",
+   "source": "Bitcoin.com News",
+   "ts": 1797947100,
+   "url": "https://news.bitcoin.com/featured/bitget-identifies-3-catalysts-for-a-sustainable-bitcoin-recovery-in-2027/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Holders Pull 1.56M BTC From Quantum-Exposed Wallets in 30 Days",
+   "summary": "Quantum-exposed bitcoin fell by a record 1.56 million BTC in 30 days as Binance and Upbit moved coins to fresh wallets.",
+   "source": "Bitcoin.com News",
+   "ts": 1797942600,
+   "url": "https://news.bitcoin.com/security/quantum-exposed-bitcoin-falls-1-56-million-btc-30-days/",
+   "ad": false
+  },
+  {
+   "title": "South Korea's top Bitcoin treasury firm plans to sell all its Bitcoin",
+   "summary": "South Korea's Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin's short-term recovery.",
+   "source": "Cointelegraph",
+   "ts": 1797939644,
+   "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "ad": false
+  },
+  {
+   "title": "Saylor's Strategy Target Cut to $149 but Cantor Still Sees 157% Upside",
+   "summary": "Cantor Fitzgerald cut its price target on Michael Saylor's Strategy to $149 from $208 but still sees 157% upside as STRC buybacks hit $328.3 million.",
+   "source": "Bitcoin.com News",
+   "ts": 1797935400,
+   "url": "https://news.bitcoin.com/market-updates/saylor-strategy-mstr-price-target-cut-149-cantor/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+   "summary": "Bitcoin declined after the US passed a bill limiting China's access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
+   "source": "Cointelegraph",
+   "ts": 1797934455,
+   "url": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_par",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Exchange Inflows Fell 58% Last Christmas but the Network Got Busier",
+   "summary": "Bitcoin miners confirmed 26,226 more transactions than usual last Christmas. Two sets of exchange records help explain why deposits went the other way.",
+   "source": "Bitcoinist",
+   "ts": 1797927352,
+   "url": "https://bitcoinist.com/bitcoin-exchange-inflows-christmas/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Selling Pressure Eases but Sellers Still Lead by $85M a Day",
+   "summary": "Buyers led Bitcoin trading against Tether on Binance for seven straight days. They still ended the week below the price where they started.",
+   "source": "Bitcoinist",
+   "ts": 1797922871,
+   "url": "https://bitcoinist.com/bitcoin-selling-pressure-coinbase-binance/",
+   "ad": false
+  },
   {
    "title": "Did Robert Kiyosaki Sell Bitcoin at the Peak or Miss the Top? His Own Posts Don't Match",
    "summary": "Robert Kiyosaki now says he sold bitcoin when it peaked, two weeks after acknowledging he missed the top. His accounts also give different prices for his first bitcoin purchases, including one figure he publicly corrected.",
    "source": "Bitcoin.com News",
    "ts": 1797913800,
    "url": "https://news.bitcoin.com/featured/did-robert-kiyosaki-sell-bitcoin-at-the-peak-or-miss-the-top-his-own-posts-dont-match/",
-   "ad": false
-  },
-  {
-   "title": "Coinbase Says 92% of Stored Bitcoin Resists Quantum Attacks",
-   "summary": "Coinbase's chief security officer put the share of stored bitcoin with quantum defenses at 92%. Customers can leave their funds in place during the wallet migration as the exchange prepares its vaults for future blockchain upgrades.",
-   "source": "Bitcoin.com News",
-   "ts": 1797910200,
-   "url": "https://news.bitcoin.com/security/coinbase-says-92-of-stored-bitcoin-resists-quantum-attacks/",
-   "ad": false
-  },
-  {
-   "title": "Polymarket Bettors See 26% Odds of Satoshi Moving Bitcoin by 2027's End",
-   "summary": "Polymarket and Kalshi record nearly $29 million in bets on Satoshi Nakamoto moving bitcoin, with odds climbing to 26% by the end of 2027.",
-   "source": "Bitcoin.com News",
-   "ts": 1797906600,
-   "url": "https://news.bitcoin.com/featured/nearly-29m-rides-on-whether-satoshi-nakamoto-will-move-bitcoin/",
-   "ad": false
-  },
-  {
-   "title": "Coinbase CEO Brian Armstrong Says Bitcoin Is What 'Actually Works,' Calls Most Crypto Tokens…",
-   "summary": "Coinbase CEO Brian Armstrong wrote on X on Sunday that most crypto tokens were noise and speculation, naming Bitcoin first among what he said works, and drew praise and criticism. This post Coinbase CEO Brian Armstrong Says Bitcoin Is What 'Actually Works,' Calls Most Crypto Tokens 'Noise' first appeared on Bitcoin Magazine…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797900345,
-   "url": "https://bitcoinmagazine.com/news/coinbase-ceo-brian-armstrong-says-bitcoin",
-   "ad": false
-  },
-  {
-   "title": "Anthony Scaramucci Predicts $80K BTC Price Snapback on Fed Pivot",
-   "summary": "Anthony Scaramucci expects the Fed to pause 2027 rate hikes, sparking a Bitcoin rally to $80K.",
-   "source": "Bitcoin.com News",
-   "ts": 1797899400,
-   "url": "https://news.bitcoin.com/price-predictions/skybridges-scaramucci-predicts-80k-btc-snapback-fed-pivot/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-   "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
-   "source": "Cointelegraph",
-   "ts": 1797899154,
-   "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss_tag_bitcoi",
-   "ad": false
-  },
-  {
-   "title": "Former Bitcoin Core Dev Responds to Google's Cryptography Warning",
-   "summary": "Bitcoin Magazine Former Bitcoin Core Dev Responds to Google's Cryptography Warning Former Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Google's move to stop trusting 256-bit elliptic curves in Chrome. This post Former Bitcoin Core Dev Responds to Google's Cryptography Warning first appeared on…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797896784,
-   "url": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2",
-   "ad": false
-  },
-  {
-   "title": "Watching Bitcoin's Ghost Fortune: Why Everyone Would Know if Satoshi Moved Bitcoin",
-   "summary": "Discover how researchers estimated Satoshi Nakamoto's 1.1 million bitcoin fortune and how automated blockchain monitoring could detect any movement.",
-   "source": "Bitcoin.com News",
-   "ts": 1797894000,
-   "url": "https://news.bitcoin.com/featured/watching-bitcoins-ghost-fortune-why-everyone-would-know-if-satoshi-moved-bitcoin/",
-   "ad": false
-  },
-  {
-   "title": "Anchorage Digital Tests Quantum-Resistant Bitcoin Transactions, Eyes 2027 Rollout",
-   "summary": "Anchorage Digital has tested quantum-resistant transactions on Bitcoin without requiring a network upgrade, while unveiling next-generation custody hardware designed to accelerate the industry's post-quantum migration.",
-   "source": "Bitcoin.com News",
-   "ts": 1797888631,
-   "url": "https://news.bitcoin.com/security/anchorage-digital-tests-quantum-resistant-bitcoin-transactions-eyes-2027-rollout/",
-   "ad": false
-  },
-  {
-   "title": "Blackrock's Bitcoin ETF Short Interest Hits Record High as Bears Pile In",
-   "summary": "Blackrock's bitcoin ETF short interest hits a record 4.2% as institutional positioning turns defensive amid persistent fund outflows.",
-   "source": "Bitcoin.com News",
-   "ts": 1797883200,
-   "url": "https://news.bitcoin.com/featured/blackrocks-bitcoin-etf-short-interest-hits-record-high-bears-pile-in/",
    "ad": false
   }
  ]
