@@ -1,0 +1,6 @@
+{
+  "name": "NerdOCTAXE Gamma (NerdX-Software)",
+  "version": "Nerdminer-0.1.14",
+  "new_install_prompt_erase": true,
+  "builds": [ { "chipFamily": "ESP32-S3", "parts": [ { "path": "nerdx-beta-octaxe.bin", "offset": 0 } ] } ]
+}
