@@ -1,7 +1,15 @@
 {
- "updated": 1797988578,
+ "updated": 1798012107,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "bitcoin-kursanstieg-anthropic-prue-60415",
+   "title": "Bitcoin steigt über 48.000 Dollar: Trader blicken auf Claude-Notizen zu Quantum-Schutz",
+   "summary": "Bitcoin erreicht 48.336 Dollar. Trader verweisen auf Anthropic-Notizen zu Post-Quantum-Signaturen und hohe Short-Liquidationen.",
+   "ts": 1797989136,
+   "url": "https://nerdminer.de/blogs/news/bitcoin-kursanstieg-anthropic-prueft-quanten-signaturen",
+   "author": "Micah Zimmerman Deutsche Übersetzung…"
+  },
   {
    "id": "bitcoin-steigt-quantencomputing-wa-54f9d",
    "title": "Bitcoin steigt 5,7 % nach Anthropics Quantum-Wallet-Forschung",
@@ -233,14 +241,6 @@
    "ts": 1796671266,
    "url": "https://nerdminer.de/blogs/news/alte-bitcoin-bestande-im-visier-von-quantencomputern",
    "author": "Mike Casey Deutsche Übersetzung…"
-  },
-  {
-   "id": "nsa-erwaegt-beschraenkungen-ki-kry-b18c6",
-   "title": "NSA prüft Sicherheitsfreigaben für KI-Forschung zum Brechen von Verschlüsselung",
-   "summary": "Die NSA erwägt strenge Regeln für KI-gestützte Kryptografie-Forschung. Das könnte Bitcoin, US-Tech-Konzerne und die Cybersicherheit verändern.",
-   "ts": 1796663822,
-   "url": "https://nerdminer.de/blogs/news/nsa-erwaegt-beschraenkungen-ki-kryptografie-forschung",
-   "author": "Yannic Fraebel"
   }
  ]
 }

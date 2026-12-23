@@ -1,22 +1,38 @@
 {
- "updated": 1797988578,
+ "updated": 1798012107,
  "mode": "stichworte",
  "lang": "it",
  "items": [
+  {
+   "title": "Why Two Bitcoin Whales Want Out Just Above $48,000",
+   "summary": "Six wallets placed $19.18 million in Bitcoin sell orders. One trader had already taken a profit and wanted to switch sides at $50,000.",
+   "source": "Bitcoinist",
+   "ts": 1798006903,
+   "url": "https://bitcoinist.com/bitcoin-whales-sell-orders-48000/",
+   "ad": false
+  },
+  {
+   "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million…",
+   "summary": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more.",
+   "source": "The Block",
+   "ts": 1798005600,
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin's 6.6% Rally Can't End a 48 Day Losing Streak for Short Term Holders",
+   "summary": "On December 16, the loss on recently moved Bitcoin was $128 per $1,000. By Tuesday it was $4.70. Why can't that tell buyers their break-even price?",
+   "source": "Bitcoinist",
+   "ts": 1798001112,
+   "url": "https://bitcoinist.com/bitcoin-short-term-holders-loss-streak/",
+   "ad": false
+  },
   {
    "title": "Matt Crosby's Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
    "summary": "Bitcoin Magazine Matt Crosby's Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon Look Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for Bitcoin, saying six figures and a new all-time high could be on the horizon. This post Matt Crosby's Bitcoin 2027 Macro Outlook: New All-Time High on the…",
    "source": "Bitcoin Magazine",
    "ts": 1797978634,
    "url": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
-   "ad": false
-  },
-  {
-   "title": "Anthropic's Claude Ignites Bitcoin and Zcash Rally With Quantum Research",
-   "summary": "Anthropic releases 222 Claude-authored cryptography notes examining Bitcoin and Zcash quantum defenses as BTC and ZEC rally and X activity explodes.",
-   "source": "Bitcoin.com News",
-   "ts": 1797978613,
-   "url": "https://news.bitcoin.com/market-updates/anthropics-claude-ignites-bitcoin-and-zcash-rally-with-quantum-research/",
    "ad": false
   },
   {
@@ -52,11 +68,11 @@
    "ad": false
   },
   {
-   "title": "196 Developer Forum Posts Reveal Bitcoin's Deepening Cryptographic Divide",
-   "summary": "Hashstone adds P-521 to Hashcover as Bitcoin developers debate cryptographic freedom, quantum preparedness, and the future of secp256k1.",
-   "source": "Bitcoin.com News",
-   "ts": 1797964200,
-   "url": "https://news.bitcoin.com/technology/developer-forum-posts-reveal-bitcoin-deepening-cryptographic-divide/",
+   "title": "Anthropic's Claude Publishes Notes Reviewing Bitcoin's Proposed Quantum Cryptography Upgrade",
+   "summary": "Anthropic published 222 cryptography notes marked \"By Claude,\" including a review that said disabling Bitcoin's everyday signature option could let one party freeze funds in a payment channel. This post Anthropic's Claude Publishes Notes Reviewing Bitcoin's Proposed Quantum Cryptography Upgrade first appeared on Bitcoin…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797973325,
+   "url": "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes",
    "ad": false
   },
   {
@@ -65,22 +81,6 @@
    "source": "Bitcoin Magazine",
    "ts": 1797960207,
    "url": "https://bitcoinmagazine.com/news/kbw-downgrades-coinbase-coin-on",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-   "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
-   "source": "Cointelegraph",
-   "ts": 1797959735,
-   "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_ca",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Price Struggles Below $46K as Wintermute Warns of Potential Drop Under $40K",
-   "summary": "Bitcoin struggles below $46,000 as crypto liquidations near $300 million and Wintermute warns of a potential drop below $40,000 amid thin holiday liquidity.",
-   "source": "Bitcoin.com News",
-   "ts": 1797958976,
-   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-struggles-below-46k-wintermute-warns-potential-drop-under-40k/",
    "ad": false
   }
  ]

@@ -1,8 +1,16 @@
 {
- "updated": 1797988578,
+ "updated": 1798012107,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Bitcoin-Prognose 2027: Wie hoch steigt der BTC-Kurs? Das sagen die Experten",
+   "summary": "Gelingt Bitcoin im neuen Jahr endlich das Comeback? Drei Experten nennen Chancen und Risiken für die Kryptowährung 2027. Ihre Prognosen dürften viele Anleger überraschen. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1797994800,
+   "url": "https://www.btc-echo.de/news/bitcoin-prognose-2027-diesen-btc-kurs-erwarten-die-experten-242862/",
+   "ad": false
+  },
   {
    "title": "Neuer Forschungsbeitrag von Claude: Anthropic hilft bei Bitcoins Kryptografie-Upgrade",
    "summary": "Anthropic liefert neue Sicherheitsbeweise und Verbesserungsvorschläge für Bitcoins Kryptografie-Upgrade. BTC steigt nach der Veröffentlichung über 49.000 US-Dollar.",
@@ -65,22 +73,6 @@
    "source": "BTC-ECHO",
    "ts": 1797862500,
    "url": "https://www.btc-echo.de/news/strategy-kauft-bitcoin-warum-michael-saylor-jetzt-bremst-242853/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin schwächelt – Gewinnmitnahmen erreichen Jahreshoch",
-   "summary": "Eine Jahresendrallye lässt am Krypto-Markt auf sich warten. Bitcoin und Co. geben leicht nach – während die Gewinnmitnahmen von Langzeitanlegern auf ein Jahreshoch klettern. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797837320,
-   "url": "https://www.btc-echo.de/news/bitcoin-schwaechelt-gewinnmitnahmen-erreichen-jahreshoch-242827/",
-   "ad": false
-  },
-  {
-   "title": "Was für Bitcoin und Krypto in der Weihnachtswoche wichtig wird",
-   "summary": "Die PCE-Inflationsdaten, die finale BIP-Schätzung für das dritte Quartal und der milliardenschwere Bitcoin-Optionsverfall am ersten Weihnachtstag könnten die Kursentwicklung von Bitcoin in der Feiertagswoche maßgeblich beeinflussen. Was diese Woche wichtig wird. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797822000,
-   "url": "https://www.btc-echo.de/news/was-fuer-bitcoin-und-krypto-in-der-weihnachtswoche-wichtig-wird-242676/",
    "ad": false
   }
  ]
