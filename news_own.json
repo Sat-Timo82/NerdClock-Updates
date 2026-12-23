@@ -1,7 +1,15 @@
 {
- "updated": 1797972509,
+ "updated": 1797988578,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "bitcoin-steigt-quantencomputing-wa-54f9d",
+   "title": "Bitcoin steigt 5,7 % nach Anthropics Quantum-Wallet-Forschung",
+   "summary": "Bitcoin steigt auf 47.400 US-Dollar, nachdem Anthropic Forschung zu Quantum-Wallets veröffentlicht. Zcash legt sogar 19 % zu.",
+   "ts": 1797981095,
+   "url": "https://nerdminer.de/blogs/news/bitcoin-steigt-quantencomputing-wallet-bedrohungen-anthropic-zcash",
+   "author": "Yannic Fraebel"
+  },
   {
    "id": "bitcoin-nach-crash-range-ausbruch--ba03a",
    "title": "Glassnode: Bitcoin bleibt über die Feiertage in der Range von 41.000 bis 51.000 US-Dollar",
@@ -232,14 +240,6 @@
    "summary": "Die NSA erwägt strenge Regeln für KI-gestützte Kryptografie-Forschung. Das könnte Bitcoin, US-Tech-Konzerne und die Cybersicherheit verändern.",
    "ts": 1796663822,
    "url": "https://nerdminer.de/blogs/news/nsa-erwaegt-beschraenkungen-ki-kryptografie-forschung",
-   "author": "Yannic Fraebel"
-  },
-  {
-   "id": "strategy-kauft-500-bitcoin-strc-ru-8b51f",
-   "title": "Strategy kauft Bitcoin für 48.270 US-Dollar – günstigster Einstieg seit 2024",
-   "summary": "Strategy kauft 500 Bitcoin zum niedrigsten Preis seit 2024, während das Unternehmen Milliarden in STRC-Vorzugsaktien investiert.",
-   "ts": 1796663822,
-   "url": "https://nerdminer.de/blogs/news/strategy-kauft-500-bitcoin-strc-rueckkauf",
    "author": "Yannic Fraebel"
   }
  ]

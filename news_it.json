@@ -1,8 +1,56 @@
 {
- "updated": 1797972509,
+ "updated": 1797988578,
  "mode": "stichworte",
  "lang": "it",
  "items": [
+  {
+   "title": "Matt Crosby's Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
+   "summary": "Bitcoin Magazine Matt Crosby's Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon Look Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for Bitcoin, saying six figures and a new all-time high could be on the horizon. This post Matt Crosby's Bitcoin 2027 Macro Outlook: New All-Time High on the…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797978634,
+   "url": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
+   "ad": false
+  },
+  {
+   "title": "Anthropic's Claude Ignites Bitcoin and Zcash Rally With Quantum Research",
+   "summary": "Anthropic releases 222 Claude-authored cryptography notes examining Bitcoin and Zcash quantum defenses as BTC and ZEC rally and X activity explodes.",
+   "source": "Bitcoin.com News",
+   "ts": 1797978613,
+   "url": "https://news.bitcoin.com/market-updates/anthropics-claude-ignites-bitcoin-and-zcash-rally-with-quantum-research/",
+   "ad": false
+  },
+  {
+   "title": "Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin",
+   "summary": "Gurevich pleaded guilty to three counts of money laundering tied to 103 WBTC and 300 WETH stolen from the Nomad Bridge, and faces sentencing on March 22, 2027. This post Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+   "source": "Bitcoin Magazine",
+   "ts": 1797978600,
+   "url": "https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering",
+   "ad": false
+  },
+  {
+   "title": "Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy",
+   "summary": "Alloc Init released EPOQUE, a witness encryption scheme that cuts estimated ciphertext size from 338 terabytes to 0.80 terabytes and targets post-quantum private transfers on Bitcoin. This post Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy first appeared on Bitcoin Magazine and is written by…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797975900,
+   "url": "https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness",
+   "ad": false
+  },
+  {
+   "title": "Polymarket Traders See 84% Odds of a Quantum-Safe Bitcoin Upgrade by 2028",
+   "summary": "Polymarket traders see an 84% chance of Bitcoin adopting quantum-resistant cryptography by 2028, while odds of a successful quantum attack remain lower.",
+   "source": "Bitcoin.com News",
+   "ts": 1797975000,
+   "url": "https://news.bitcoin.com/featured/polymarket-traders-see-84-odds-quantum-safe-bitcoin-upgrade-2028/",
+   "ad": false
+  },
+  {
+   "title": "Lyn Alden & Nic Carter Debate the Future of Satoshi's Coins, Bitcoin's Post-Quantum Roadmap",
+   "summary": "Bitcoin Magazine Lyn Alden & Nic Carter Debate the Future of Satoshi's Coins, Bitcoin's Post-Quantum Roadmap Lyn Alden, founder of Lyn Alden Investment Strategy, and Nic Carter, founding partner of Castle Island Ventures, discuss what Bitcoin should do with Satoshi's coins in a post-quantum world. This post Lyn Alden & Nic…",
+   "source": "Bitcoin Magazine",
+   "ts": 1797973862,
+   "url": "https://bitcoinmagazine.com/videos/lyn-alden-nic-carter-debate-the-future-of-satoshis-coins-bitcoins-post-quantum-roadmap",
+   "ad": false
+  },
   {
    "title": "196 Developer Forum Posts Reveal Bitcoin's Deepening Cryptographic Divide",
    "summary": "Hashstone adds P-521 to Hashcover as Bitcoin developers debate cryptographic freedom, quantum preparedness, and the future of secp256k1.",
@@ -33,54 +81,6 @@
    "source": "Bitcoin.com News",
    "ts": 1797958976,
    "url": "https://news.bitcoin.com/market-updates/bitcoin-price-struggles-below-46k-wintermute-warns-potential-drop-under-40k/",
-   "ad": false
-  },
-  {
-   "title": "Bitmax Shares Surge 30% as Firm Plans to Sell All Its Bitcoin",
-   "summary": "Bitmax plans to sell all 551.5 bitcoin as it raises fresh equity and expands into energy. The stock's rally accompanied a broader restructuring that would bring substantial dilution for existing shareholders.",
-   "source": "Bitcoin.com News",
-   "ts": 1797955772,
-   "url": "https://news.bitcoin.com/finance/bitmax-shares-surge-30-percent-firm-plans-sell-all-bitcoin/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin ETF Holders Need a 67% Rally to Erase a 40% Loss",
-   "summary": "US spot Bitcoin ETFs still hold 85% of their peak Bitcoin balance. BlackRock's accounts show how much selling that figure can hide.",
-   "source": "Bitcoinist",
-   "ts": 1797952369,
-   "url": "https://bitcoinist.com/bitcoin-etf-holders-40-percent-loss/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin ETFs Lose $217M as December Outflows Approach $2B",
-   "summary": "Bitcoin ETFs opened the week with $216.71 million in withdrawals, reversing Friday's brief return to positive flows. Blackrock and Fidelity dominated the selling, while ether ETFs extended their inflow streak to three consecutive sessions. Key TakeawaysBlackrock and Fidelity accounted for 94% of Monday's bitcoin ETF…",
-   "source": "Bitcoin.com News",
-   "ts": 1797950700,
-   "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-lose-217m-as-december-outflows-approach-2b/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022",
-   "summary": "The bitcoin price traded near $45,100 Tuesday morning after a drop to $44,586.90 at 1:42 a.m. ET, leaving bitcoin 46% below its Oct. 1 level. This post Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022 first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
-   "source": "Bitcoin Magazine",
-   "ts": 1797949979,
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-45000-heads",
-   "ad": false
-  },
-  {
-   "title": "Bitget Identifies 3 Catalysts for a Sustainable Bitcoin Recovery in 2027",
-   "summary": "Bitget Wallet warns of weakening bitcoin demand ahead of an $11 billion options expiry but says a January rebound remains possible without fresh capital inflows.",
-   "source": "Bitcoin.com News",
-   "ts": 1797947100,
-   "url": "https://news.bitcoin.com/featured/bitget-identifies-3-catalysts-for-a-sustainable-bitcoin-recovery-in-2027/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Holders Pull 1.56M BTC From Quantum-Exposed Wallets in 30 Days",
-   "summary": "Quantum-exposed bitcoin fell by a record 1.56 million BTC in 30 days as Binance and Upbit moved coins to fresh wallets.",
-   "source": "Bitcoin.com News",
-   "ts": 1797942600,
-   "url": "https://news.bitcoin.com/security/quantum-exposed-bitcoin-falls-1-56-million-btc-30-days/",
    "ad": false
   }
  ]
