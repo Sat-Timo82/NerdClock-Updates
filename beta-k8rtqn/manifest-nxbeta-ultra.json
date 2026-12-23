@@ -1,6 +1,6 @@
 {
   "name": "NerdAxe Ultra (NerdX-Software)",
-  "version": "Nerdminer-0.1.14",
+  "version": "Nerdminer-0.1.15",
   "new_install_prompt_erase": true,
   "builds": [ { "chipFamily": "ESP32-S3", "parts": [ { "path": "nerdx-beta-ultra.bin", "offset": 0 } ] } ]
 }
