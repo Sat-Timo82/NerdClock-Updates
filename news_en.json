@@ -1,22 +1,62 @@
 {
- "updated": 1798012107,
+ "updated": 1798040651,
  "mode": "stichworte",
  "lang": "en",
  "items": [
+  {
+   "title": "Saylor's Strategy Gains $3.5B Hours After CEO Says He's 'Pissed Off'",
+   "summary": "Strategy CEO Phong Le says he is as 'pissed off' as shareholders about bitcoin. Hours later, Michael Saylor's 855,000 BTC stash gained $3.5 billion.",
+   "source": "Bitcoin.com News",
+   "ts": 1798025400,
+   "url": "https://news.bitcoin.com/featured/strategy-ceo-phong-le-pissed-off-bitcoin-3-5-billion-gain/",
+   "ad": false
+  },
+  {
+   "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+   "summary": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
+   "source": "Decrypt",
+   "ts": 1798022630,
+   "url": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+   "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
+   "source": "Cointelegraph",
+   "ts": 1798018694,
+   "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_",
+   "ad": false
+  },
+  {
+   "title": "New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin",
+   "summary": "State aims to collect millions through taxing 0.2% of all Illinois bitcoin transactions in the state, starting in July 2027 This post New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin first appeared on Bitcoin Magazine and is written by Vagabond .",
+   "source": "Bitcoin Magazine",
+   "ts": 1798018320,
+   "url": "https://bitcoinmagazine.com/culture/illinois-bitcoin-tax-vagabond",
+   "ad": false
+  },
+  {
+   "title": "Mystery Whale Amasses $150M in Zcash as ZEC Price Skyrockets Over 40%",
+   "summary": "A mystery Zcash whale has gathered 184,617 ZEC since Nov. 11. The stack topped $150 million as Claude's praise sent the ZEC price up 40%.",
+   "source": "Bitcoin.com News",
+   "ts": 1798018200,
+   "url": "https://news.bitcoin.com/crypto-news/zcash-whale-150-million-zec-price-surge/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Price Hits $49.6K, Then Fades as $50K Odds Slip Below 50%",
+   "summary": "Bitcoin price came within $412 of $50,000 before sliding to $47,000. Polymarket odds of a December breakout fell from 74% to 49.5%.",
+   "source": "Bitcoin.com News",
+   "ts": 1798014600,
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-hits-49-6k-then-fades-as-50k-odds-slip-below-50/",
+   "ad": false
+  },
   {
    "title": "Why Two Bitcoin Whales Want Out Just Above $48,000",
    "summary": "Six wallets placed $19.18 million in Bitcoin sell orders. One trader had already taken a profit and wanted to switch sides at $50,000.",
    "source": "Bitcoinist",
    "ts": 1798006903,
    "url": "https://bitcoinist.com/bitcoin-whales-sell-orders-48000/",
-   "ad": false
-  },
-  {
-   "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million…",
-   "summary": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more.",
-   "source": "The Block",
-   "ts": 1798005600,
-   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto",
    "ad": false
   },
   {
@@ -41,46 +81,6 @@
    "source": "Bitcoin Magazine",
    "ts": 1797978600,
    "url": "https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering",
-   "ad": false
-  },
-  {
-   "title": "Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy",
-   "summary": "Alloc Init released EPOQUE, a witness encryption scheme that cuts estimated ciphertext size from 338 terabytes to 0.80 terabytes and targets post-quantum private transfers on Bitcoin. This post Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy first appeared on Bitcoin Magazine and is written by…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797975900,
-   "url": "https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness",
-   "ad": false
-  },
-  {
-   "title": "Polymarket Traders See 84% Odds of a Quantum-Safe Bitcoin Upgrade by 2028",
-   "summary": "Polymarket traders see an 84% chance of Bitcoin adopting quantum-resistant cryptography by 2028, while odds of a successful quantum attack remain lower.",
-   "source": "Bitcoin.com News",
-   "ts": 1797975000,
-   "url": "https://news.bitcoin.com/featured/polymarket-traders-see-84-odds-quantum-safe-bitcoin-upgrade-2028/",
-   "ad": false
-  },
-  {
-   "title": "Lyn Alden & Nic Carter Debate the Future of Satoshi's Coins, Bitcoin's Post-Quantum Roadmap",
-   "summary": "Bitcoin Magazine Lyn Alden & Nic Carter Debate the Future of Satoshi's Coins, Bitcoin's Post-Quantum Roadmap Lyn Alden, founder of Lyn Alden Investment Strategy, and Nic Carter, founding partner of Castle Island Ventures, discuss what Bitcoin should do with Satoshi's coins in a post-quantum world. This post Lyn Alden & Nic…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797973862,
-   "url": "https://bitcoinmagazine.com/videos/lyn-alden-nic-carter-debate-the-future-of-satoshis-coins-bitcoins-post-quantum-roadmap",
-   "ad": false
-  },
-  {
-   "title": "Anthropic's Claude Publishes Notes Reviewing Bitcoin's Proposed Quantum Cryptography Upgrade",
-   "summary": "Anthropic published 222 cryptography notes marked \"By Claude,\" including a review that said disabling Bitcoin's everyday signature option could let one party freeze funds in a payment channel. This post Anthropic's Claude Publishes Notes Reviewing Bitcoin's Proposed Quantum Cryptography Upgrade first appeared on Bitcoin…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797973325,
-   "url": "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes",
-   "ad": false
-  },
-  {
-   "title": "KBW Downgrades Coinbase (COIN) on 'Cryptographic Uncertainty' as Bitcoin Heads Into 2027",
-   "summary": "KBW cut Coinbase to market perform from outperform and lowered its price target to $104 from $221, while upgrading Bullish and trimming its BitGo target to $4 from $7. This post KBW Downgrades Coinbase (COIN) on 'Cryptographic Uncertainty' as Bitcoin Heads Into 2027 first appeared on Bitcoin Magazine and is written by Micah…",
-   "source": "Bitcoin Magazine",
-   "ts": 1797960207,
-   "url": "https://bitcoinmagazine.com/news/kbw-downgrades-coinbase-coin-on",
    "ad": false
   }
  ]

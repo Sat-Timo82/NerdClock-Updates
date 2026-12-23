@@ -1,8 +1,32 @@
 {
- "updated": 1798012107,
+ "updated": 1798040651,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Bitcoin gibt nach: Die US-Inflation liegt bei 3,8 Prozent",
+   "summary": "Die US-Inflation bleibt mit 3,8 Prozent hoch und der Bitcoin-Kurs gibt leicht nach. Was bedeuten die neuen PCE-Daten für die Zinsen? Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798038094,
+   "url": "https://www.btc-echo.de/news/bitcoin-gibt-nach-die-us-inflation-liegt-bei-38-prozent-242995/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin gegen Quantencomputer: Diese vier Schritte schlägt Grayscale vor",
+   "summary": "Wie lässt sich Bitcoin vor Quantencomputern schützen? Laut Grayscale können Anleger bereits heute selbst etwas tun. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798024200,
+   "url": "https://www.btc-echo.de/news/bitcoin-quantensicher-machen-diese-vier-schritte-schlaegt-grayscale-vor-242946/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin-Zweifel in Südkorea: Diese drei Gründe nennt Bitmax für den Verkauf",
+   "summary": "Südkoreas größter börsennotierter Bitcoin-Halter plant den vollständigen Ausstieg. An der Börse kommt die Ankündigung offenbar gut an. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798021800,
+   "url": "https://www.btc-echo.de/news/bitcoin-zweifel-in-suedkorea-diese-drei-gruende-nennt-bitmax-fuer-den-verkauf-242968/",
+   "ad": false
+  },
   {
    "title": "Bitcoin-Prognose 2027: Wie hoch steigt der BTC-Kurs? Das sagen die Experten",
    "summary": "Gelingt Bitcoin im neuen Jahr endlich das Comeback? Drei Experten nennen Chancen und Risiken für die Kryptowährung 2027. Ihre Prognosen dürften viele Anleger überraschen. Source: BTC-ECHO BTC-ECHO",
@@ -57,22 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1797868800,
    "url": "https://www.btc-echo.de/news/krypto-milliardaer-warnt-bitcoin-droht-ein-letzter-abverkauf-242838/",
-   "ad": false
-  },
-  {
-   "title": "Adam Back glaubt, dass Satoshi Nakamoto seine Coins wieder bewegen wird",
-   "summary": "Bitcoin-Urgestein Adam Back glaubt, dass Satoshi Nakamoto seine Coins wieder bewegen wird. Wie wahrscheinlich ist das und welche Folgen hätte das für den Markt?",
-   "source": "Blocktrainer",
-   "ts": 1797862909,
-   "url": "https://www.blocktrainer.de/blog/adam-back-glaubt-dass-satoshi-nakamoto-seine-coins-wieder-bewegen-wird",
-   "ad": false
-  },
-  {
-   "title": "Strategy kauft Bitcoin für 68 Millionen Dollar: Warum Michael Saylor trotzdem bremst",
-   "summary": "Strategy hat erneut 1.500 Bitcoin gekauft. Doch Michael Saylor steckt inzwischen deutlich mehr Geld in eigene Aktienrückkäufe als in BTC. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797862500,
-   "url": "https://www.btc-echo.de/news/strategy-kauft-bitcoin-warum-michael-saylor-jetzt-bremst-242853/",
    "ad": false
   }
  ]
