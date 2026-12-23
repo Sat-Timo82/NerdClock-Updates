@@ -1,8 +1,24 @@
 {
- "updated": 1798040651,
+ "updated": 1798060573,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Bitcoin-Kursanalyse: Verhindert der US-Dollar die Kursumkehr?",
+   "summary": "Bitcoin (BTC) arbeitet weiterhin an einer Bodenbildung. Warum der US-Dollar und eine anhaltende Inflation als Bremssklotz wirken. Diese Chartmarken gilt es jetzt zu beachten. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798048800,
+   "url": "https://www.btc-echo.de/news/bitcoin-kursanalyse-verhindert-der-us-dollar-die-kursumkehr-242987/",
+   "ad": false
+  },
+  {
+   "title": "Michael Saylor: \"Die Sonne würde verglühen, bevor der Bitcoin-Schlüssel nachgibt\"",
+   "summary": "Michael Saylor meldet sich in der Quanten-Debatte zu Wort. Mit seiner Rechnung will der Strategy-Gründer zeigen, warum Bitcoin-Anleger ruhig schlafen können. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798041600,
+   "url": "https://www.btc-echo.de/news/michael-saylor-die-sonne-wuerde-vergluehen-bevor-der-bitcoin-schluessel-nachgibt-242877/",
+   "ad": false
+  },
   {
    "title": "Bitcoin gibt nach: Die US-Inflation liegt bei 3,8 Prozent",
    "summary": "Die US-Inflation bleibt mit 3,8 Prozent hoch und der Bitcoin-Kurs gibt leicht nach. Was bedeuten die neuen PCE-Daten für die Zinsen? Source: BTC-ECHO BTC-ECHO",
@@ -65,22 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1797923640,
    "url": "https://www.btc-echo.de/news/wall-street-setzt-erholung-fort-warum-bitcoin-nicht-von-der-weihnachtsrally-profitiert-242876/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin: Erste gute Zeichen, aber (noch) kein Retter in Sicht",
-   "summary": "Die Wale kaufen wieder zu, die ETF-Abflüsse lassen nach. Doch der Hebel steigt, frisches Geld fehlt, und die großen Bitcoin-Firmen kämpfen mit eigenen Problemen. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797876000,
-   "url": "https://www.btc-echo.de/news/bitcoin-erste-gute-zeichen-aber-noch-kein-retter-in-sicht-242846/",
-   "ad": false
-  },
-  {
-   "title": "Krypto-Milliardär Arthur Hayes warnt: Bitcoin droht ein letzter Abverkauf",
-   "summary": "Arthur Hayes rechnet vor Jahresende mit einem weiteren Bitcoin-Abverkauf. Wann eröffnet sich die große Kaufchance für Anleger? Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797868800,
-   "url": "https://www.btc-echo.de/news/krypto-milliardaer-warnt-bitcoin-droht-ein-letzter-abverkauf-242838/",
    "ad": false
   }
  ]
