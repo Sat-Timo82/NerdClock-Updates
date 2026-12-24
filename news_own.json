@@ -1,7 +1,15 @@
 {
- "updated": 1798060573,
+ "updated": 1798077032,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "china-weitet-definition-von-krypto-c8075",
+   "title": "China will Krypto-Mining-Regeln auf Hersteller, Händler und Reparaturbetriebe ausweiten",
+   "summary": "Chinas Vorschlag könnte neben Bitcoin-Mining auch Herstellung, Verkauf und Reparatur von Mining-Hardware erfassen – mit möglichen Folgen für die Branche.",
+   "ts": 1798054136,
+   "url": "https://nerdminer.de/blogs/news/china-weitet-definition-von-kryptomining-aus",
+   "author": "Micah Zimmerman Deutsche Übersetzung…"
+  },
   {
    "id": "bitcoin-kursanstieg-anthropic-prue-60415",
    "title": "Bitcoin steigt über 48.000 Dollar: Trader blicken auf Claude-Notizen zu Quantum-Schutz",
@@ -233,14 +241,6 @@
    "ts": 1796683379,
    "url": "https://nerdminer.de/blogs/news/bitcoin-vorsorge-gegen-quantencomputer-upgrade-bis-juni",
    "author": "Patrick Green Deutsche Übersetzung…"
-  },
-  {
-   "id": "alte-bitcoin-bestande-im-visier-vo-2c9c7",
-   "title": "Bitcoin vor dem Quantenrisiko: \"Hourglass\" soll Satoshi-Ära-Coins schützen",
-   "summary": "Wie der Hourglass-Vorschlag alte Bitcoin-Coins vor Quantenangriffen schützen und ihren Verkauf bremsen soll – ohne sie dauerhaft einzufrieren.",
-   "ts": 1796671266,
-   "url": "https://nerdminer.de/blogs/news/alte-bitcoin-bestande-im-visier-von-quantencomputern",
-   "author": "Mike Casey Deutsche Übersetzung…"
   }
  ]
 }
