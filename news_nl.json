@@ -1,8 +1,40 @@
 {
- "updated": 1798077032,
+ "updated": 1798101828,
  "mode": "stichworte",
  "lang": "nl",
  "items": [
+  {
+   "title": "Bitcoin's 5 Worst Trading Days of 2026: Quantum Panic, Fed Fears and Market Meltdowns",
+   "summary": "From February's market meltdown to December's AI and quantum security panic, here's what fueled bitcoin's five steepest single-day declines of 2026.",
+   "source": "Bitcoin.com News",
+   "ts": 1798095600,
+   "url": "https://news.bitcoin.com/featured/bitcoin-worst-trading-days-2026-quantum-panic-fed-fears-market-meltdowns/",
+   "ad": false
+  },
+  {
+   "title": "Starknet Beats Bitcoin by 6 to 1 in a Week. Is There More to Come?",
+   "summary": "STRK was already climbing before the Bitcoin mining vote. The proposed chain would pay miners in STRK, giving them a way to earn the token without buying it.",
+   "source": "Bitcoinist",
+   "ts": 1798093230,
+   "url": "https://bitcoinist.com/starknet-price-prediction-strk-006/",
+   "ad": false
+  },
+  {
+   "title": "Did $2.56 Billion in Bitcoin Really Leave Gemini's Control?",
+   "summary": "Binance holds more Bitcoin than at any point on a chart going back to March 2024. At Gemini, a wallet change may explain part of a $2.56 billion outflow.",
+   "source": "Bitcoinist",
+   "ts": 1798090326,
+   "url": "https://bitcoinist.com/gemini-bitcoin-outflows-binance-reserves/",
+   "ad": false
+  },
+  {
+   "title": "Wall Street Underestimates Bitcoin's Quantum Options, Strategist Says",
+   "summary": "A market strategist believes Wall Street overlooks Bitcoin's ability to adopt quantum-resistant security when investors focus on selloffs.",
+   "source": "Bitcoin.com News",
+   "ts": 1798086600,
+   "url": "https://news.bitcoin.com/featured/wall-street-underestimates-bitcoins-quantum-options-strategist-says/",
+   "ad": false
+  },
   {
    "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
    "summary": "Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin treasury companies like Strategy, Strive and Metaplanet. This post Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF…",
@@ -44,43 +76,11 @@
    "ad": false
   },
   {
-   "title": "Bitcoin Santa Rally Chatter Jumps 140% Despite December's Brutal Losses",
-   "summary": "Bitcoin Santa rally discussions climb 139.7% as historical data reveals a 50% holiday success rate, and December 2026 losses exceed 20%.",
-   "source": "Bitcoin.com News",
-   "ts": 1798050600,
-   "url": "https://news.bitcoin.com/featured/bitcoin-santa-rally-chatter-jumps-140-despite-decembers-brutal-losses/",
-   "ad": false
-  },
-  {
    "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
    "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
    "source": "Cointelegraph",
    "ts": 1798047618,
    "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partn",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin's Attention Vacuum",
-   "summary": "Predicting 2026 Prediction markets saw really impressive growth in 2026, with combined trading volume across Kalshi, Polymarket and Polymarket US surpassing $600 billion through November, up more than 15-fold year-over-year. However, the composition of trading activity has been increasingly focused on a single product. Combos…",
-   "source": "The Block",
-   "ts": 1798046820,
-   "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
-   "ad": false
-  },
-  {
-   "title": "Morgan Stanley Strategist Says Bitcoin Is 'Somewhat Behind' on Quantum Prep, but AI and…",
-   "summary": "Morgan Stanley global digital asset strategist Felix Stratmann said Bitcoin lags Ethereum and Solana on quantum preparations, while arguing that the security risk does not invalidate the digital asset thesis. This post Morgan Stanley Strategist Says Bitcoin Is 'Somewhat Behind' on Quantum Prep, but AI and Quantum Risks Don't…",
-   "source": "Bitcoin Magazine",
-   "ts": 1798046100,
-   "url": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin's Quantum Relief Rally Fades as US Inflation Hits 3.4%",
-   "summary": "Bitcoin hovered below $47,000 after hotter-than-expected U.S. inflation capped a rally fueled by Anthropic's Claude research on quantum-resistant upgrades.",
-   "source": "Bitcoin.com News",
-   "ts": 1798045132,
-   "url": "https://news.bitcoin.com/market-updates/bitcoin-quantum-relief-rally-fades-us-inflation-hits-3-4-percent/",
    "ad": false
   }
  ]

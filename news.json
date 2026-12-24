@@ -1,8 +1,24 @@
 {
- "updated": 1798077032,
+ "updated": 1798101828,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "USA und China verlängern Handelsfrieden: Weihnachtsgeschenk für Bitcoin-Anleger?",
+   "summary": "Die US-Kerninflation steigt auf den höchsten Stand seit drei Jahren. Zudem ist der Streit zwischen den USA und China um KI-Chips ungelöst. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798101623,
+   "url": "https://www.btc-echo.de/news/usa-und-china-verlaengern-handelsfrieden-weihnachtsgeschenk-fuer-bitcoin-anleger-243014/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin ETFs 2027: Kommen die Milliarden zurück in den Krypto-Markt?",
+   "summary": "Die Bitcoin Spot ETFs verbuchen 2026 das erste Mal Nettoabflüsse – und das in Höhe von über sieben Milliarden US-Dollar. Kann das Geld 2027 wieder zurückfließen? Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798081200,
+   "url": "https://www.btc-echo.de/news/bitcoin-etfs-2027-kehren-die-milliarden-zurueck-242614/",
+   "ad": false
+  },
   {
    "title": "Bitcoin-Kursanalyse: Verhindert der US-Dollar die Kursumkehr?",
    "summary": "Bitcoin (BTC) arbeitet weiterhin an einer Bodenbildung. Warum der US-Dollar und eine anhaltende Inflation als Bremssklotz wirken. Diese Chartmarken gilt es jetzt zu beachten. Source: BTC-ECHO BTC-ECHO",
@@ -65,22 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1797966000,
    "url": "https://www.btc-echo.de/news/technische-erholung-als-short-moeglichkeit-bitcoin-setup-fuer-bearishe-trader-242883/",
-   "ad": false
-  },
-  {
-   "title": "EPOQUE: Mehr Privatsphäre und Programmierbarkeit für Bitcoin – auch in einer Post-Quanten-Ära",
-   "summary": "Das neue Verschlüsselungsverfahren EPOQUE könnte Bitcoin um zahlreiche Funktionen erweitern – ohne Soft Fork und perspektivisch auch in einer Post-Quanten-Ära.",
-   "source": "Blocktrainer",
-   "ts": 1797951600,
-   "url": "https://www.blocktrainer.de/blog/epoque-mehr-privatsphaere-und-programmierbarkeit-fuer-bitcoin-auch-in-einer-post-quanten-aera",
-   "ad": false
-  },
-  {
-   "title": "Wall Street setzt Erholung fort: Warum Bitcoin nicht von der Weihnachtsrally profitiert",
-   "summary": "Ein steigender Ölpreis und neue Inflationsdaten setzen den Krypto-Markt unter Druck. Doch auch Gold findet kaum noch Käufer. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797923640,
-   "url": "https://www.btc-echo.de/news/wall-street-setzt-erholung-fort-warum-bitcoin-nicht-von-der-weihnachtsrally-profitiert-242876/",
    "ad": false
   }
  ]
