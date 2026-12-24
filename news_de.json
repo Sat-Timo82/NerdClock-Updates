@@ -1,8 +1,16 @@
 {
- "updated": 1798129452,
+ "updated": 1798147701,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "BTC-ECHO wünscht: Frohe Weihnachten und einen guten Rutsch ins neue Krypto-Jahr!",
+   "summary": "Das Jahr 2026 neigt sich dem Ende und BTC-ECHO wünscht allen Lesern ein besinnliches Weihnachtsfest. Ho, ho, hodl: Auch auf diesen hartnäckigen Krypto-Winter könnte im neuen Jahr schon bald der Frühling für Bitcoin, Ethereum und Co. folgen. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798135200,
+   "url": "https://www.btc-echo.de/news/frohe-weihnachten-und-guten-rutsch-ins-neue-krypto-jahr-242988/",
+   "ad": false
+  },
   {
    "title": "Last-Minute-Geschenk zu Weihnachten: Lohnt sich jetzt ein Bitcoin-Sparplan?",
    "summary": "Noch kein Geschenk für Heiligabend? Ein Bitcoin-Sparplan ist schnell eingerichtet – und nach dem Crash ist der Einstieg so günstig wie lange nicht. Doch wie rentabel ist die Strategie tatsächlich? Source: BTC-ECHO BTC-ECHO",
@@ -73,14 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1798041600,
    "url": "https://www.btc-echo.de/news/michael-saylor-die-sonne-wuerde-vergluehen-bevor-der-bitcoin-schluessel-nachgibt-242877/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin gibt nach: Die US-Inflation liegt bei 3,8 Prozent",
-   "summary": "Die US-Inflation bleibt mit 3,8 Prozent hoch und der Bitcoin-Kurs gibt leicht nach. Was bedeuten die neuen PCE-Daten für die Zinsen? Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798038094,
-   "url": "https://www.btc-echo.de/news/bitcoin-gibt-nach-die-us-inflation-liegt-bei-38-prozent-242995/",
    "ad": false
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated": 1798129452,
+ "updated": 1798147701,
  "source": "Nerdminer.de",
  "items": [
   {
@@ -41,6 +41,14 @@
    "ts": 1797968130,
    "url": "https://nerdminer.de/blogs/news/bitcoin-nach-crash-range-ausbruch-ausblick",
    "author": "Yannic Fraebel"
+  },
+  {
+   "id": "bitcoin-46-prozent-unter-oktoberkurs",
+   "title": "Bitcoin hält sich bei 45.000 Dollar – schwächstes Quartal seit 2022 droht",
+   "summary": "Bitcoin liegt rund 46 % unter dem Oktoberstand. Quantenrisiken, hohe US-Zinsen und ein starker Dollar belasten den Kurs.",
+   "ts": 1797963206,
+   "url": "https://nerdminer.de/blogs/news/bitcoin-46-prozent-unter-oktoberkurs",
+   "author": "Micah Zimmerman Deutsche Übersetzung…"
   },
   {
    "id": "bitmax-verkauf-551-5-bitcoin-25-77-5bd12",
@@ -233,14 +241,6 @@
    "ts": 1796780098,
    "url": "https://nerdminer.de/blogs/news/krstic-gesteht-millionen-anlagebetrug",
    "author": "Micah Zimmerman Deutsche Übersetzung…"
-  },
-  {
-   "id": "us-arbeitsministerium-401k-regel-b-d84bb",
-   "title": "US-Arbeitsministerium öffnet 401(k)-Pläne für Bitcoin – BTC fällt 25 %",
-   "summary": "Neue US-Regel ermöglicht Bitcoin-Exposure in 401(k)-Plänen und öffnet potenziell 11 Billionen US-Dollar an Altersvorsorgegeldern.",
-   "ts": 1796760310,
-   "url": "https://nerdminer.de/blogs/news/us-arbeitsministerium-401k-regel-bitcoin-anlagen",
-   "author": "Yannic Fraebel"
   }
  ]
 }

@@ -1,8 +1,40 @@
 {
- "updated": 1798129452,
+ "updated": 1798147701,
  "mode": "stichworte",
  "lang": "fr",
  "items": [
+  {
+   "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
+   "summary": "Bitcoin Magazine How to Talk Bitcoin to Your Relatives Over the Holidays Grace Remington and Sean Hagan bring you BMTV's survival guide for the only Bitcoiner at the Christmas dinner table. This post How to Talk Bitcoin to Your Relatives Over the Holidays first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "source": "Bitcoin Magazine",
+   "ts": 1798140624,
+   "url": "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays",
+   "ad": false
+  },
+  {
+   "title": "Shawn Owen: Next Fed Print \"Inevitable\" – Bitcoin Investing Outlook 2027",
+   "summary": "Bitcoin Magazine Shawn Owen: Next Fed Print \"Inevitable\" – Bitcoin Investing Outlook 2027 SALT Lending co-founder and CEO Shawn Owen shares his 2027 outlook for Bitcoin investors after a volatile year. This post Shawn Owen: Next Fed Print \"Inevitable\" – Bitcoin Investing Outlook 2027 first appeared on Bitcoin Magazine and is…",
+   "source": "Bitcoin Magazine",
+   "ts": 1798133407,
+   "url": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin vs Gold vs the S&P 500: Which Investment Won in 2026?",
+   "summary": "The S&P 500 outperformed gold and bitcoin in 2026, gaining 6.9% through Dec. 22 as rising rates and quantum fears battered alternative assets.",
+   "source": "Bitcoin.com News",
+   "ts": 1798131600,
+   "url": "https://news.bitcoin.com/featured/bitcoin-vs-gold-vs-sp-500-which-investment-won-2026/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+   "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
+   "source": "Cointelegraph",
+   "ts": 1798129560,
+   "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss_tag_bit",
+   "ad": false
+  },
   {
    "title": "Bitcoin Buyers Paid $2,200 Extra in South Korea While Coinbase Offered a Discount",
    "summary": "Bitcoin looked $64.86 cheaper on Coinbase on December 23. Once both quotes were in dollars, the gap was down to $9.79.",
@@ -36,30 +68,6 @@
    "ad": false
   },
   {
-   "title": "Starknet Beats Bitcoin by 6 to 1 in a Week. Is There More to Come?",
-   "summary": "STRK was already climbing before the Bitcoin mining vote. The proposed chain would pay miners in STRK, giving them a way to earn the token without buying it.",
-   "source": "Bitcoinist",
-   "ts": 1798093230,
-   "url": "https://bitcoinist.com/starknet-price-prediction-strk-006/",
-   "ad": false
-  },
-  {
-   "title": "Did $2.56 Billion in Bitcoin Really Leave Gemini's Control?",
-   "summary": "Binance holds more Bitcoin than at any point on a chart going back to March 2024. At Gemini, a wallet change may explain part of a $2.56 billion outflow.",
-   "source": "Bitcoinist",
-   "ts": 1798090326,
-   "url": "https://bitcoinist.com/gemini-bitcoin-outflows-binance-reserves/",
-   "ad": false
-  },
-  {
-   "title": "Wall Street Underestimates Bitcoin's Quantum Options, Strategist Says",
-   "summary": "A market strategist believes Wall Street overlooks Bitcoin's ability to adopt quantum-resistant security when investors focus on selloffs.",
-   "source": "Bitcoin.com News",
-   "ts": 1798086600,
-   "url": "https://news.bitcoin.com/featured/wall-street-underestimates-bitcoins-quantum-options-strategist-says/",
-   "ad": false
-  },
-  {
    "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
    "summary": "Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin treasury companies like Strategy, Strive and Metaplanet. This post Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF…",
    "source": "Bitcoin Magazine",
@@ -73,14 +81,6 @@
    "source": "Bitcoin Magazine",
    "ts": 1798061111,
    "url": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-   "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
-   "source": "Cointelegraph",
-   "ts": 1798047618,
-   "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partn",
    "ad": false
   }
  ]
