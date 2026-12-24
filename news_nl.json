@@ -1,8 +1,32 @@
 {
- "updated": 1798101828,
+ "updated": 1798129452,
  "mode": "stichworte",
  "lang": "nl",
  "items": [
+  {
+   "title": "Bitcoin Buyers Paid $2,200 Extra in South Korea While Coinbase Offered a Discount",
+   "summary": "Bitcoin looked $64.86 cheaper on Coinbase on December 23. Once both quotes were in dollars, the gap was down to $9.79.",
+   "source": "Bitcoinist",
+   "ts": 1798119917,
+   "url": "https://bitcoinist.com/bitcoin-premium-korea-coinbase-discount/",
+   "ad": false
+  },
+  {
+   "title": "The Year in Bitcoin 2026: From a $97K High to a $40K Quantum Crash",
+   "summary": "Bitcoin started 2026 near $87,600, then flirted with $97,000 by the end of January. However, by December, it had bottomed near $40,782, down more than 49% for the year amid an eventful 12 months for the network.",
+   "source": "Bitcoin.com News",
+   "ts": 1798110000,
+   "url": "https://news.bitcoin.com/featured/year-bitcoin-2026-from-97k-high-40k-quantum-crash/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+   "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
+   "source": "Cointelegraph",
+   "ts": 1798103288,
+   "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaig",
+   "ad": false
+  },
   {
    "title": "Bitcoin's 5 Worst Trading Days of 2026: Quantum Panic, Fed Fears and Market Meltdowns",
    "summary": "From February's market meltdown to December's AI and quantum security panic, here's what fueled bitcoin's five steepest single-day declines of 2026.",
@@ -44,35 +68,11 @@
    "ad": false
   },
   {
-   "title": "China Moves to Expand Bitcoin Mining Ban to Hardware Manufacturers",
-   "summary": "China proposes expanding its cryptocurrency mining ban to hardware manufacturing, repairs, software, and mining pools, raising global supply chain concerns.",
-   "source": "Bitcoin.com News",
-   "ts": 1798066800,
-   "url": "https://news.bitcoin.com/mining/china-moves-expand-bitcoin-mining-ban-hardware-manufacturers/",
-   "ad": false
-  },
-  {
    "title": "T. Rowe Price's Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
    "summary": "Bitcoin Magazine T. Rowe Price's Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound T. This post T. Rowe Price's Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound first appeared on Bitcoin Magazine and is written by Patrick Green .",
    "source": "Bitcoin Magazine",
    "ts": 1798061111,
    "url": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Puell Multiple Falls To Levels Last Seen When BTC Cost $16,600",
-   "summary": "Bitcoin traded close to $48,000, yet a key measure of mining income fell to a level last seen in 2022. One day accounted for 86% of Binance's weekly net inflow.",
-   "source": "Bitcoinist",
-   "ts": 1798060448,
-   "url": "https://bitcoinist.com/bitcoin-puell-multiple-miners-binance/",
-   "ad": false
-  },
-  {
-   "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-   "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
-   "source": "Decrypt",
-   "ts": 1798056062,
-   "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
    "ad": false
   },
   {

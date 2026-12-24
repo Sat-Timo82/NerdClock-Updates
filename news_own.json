@@ -1,7 +1,15 @@
 {
- "updated": 1798101828,
+ "updated": 1798129452,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "sberbank-bitcoin-ether-handel-fuer-82de8",
+   "title": "Sberbank startet Bitcoin- und Ether-Handel direkt in der Banking-App",
+   "summary": "Russlands größte Bank Sberbank öffnet Bitcoin- und Ether-Handel für alle Android- und Web-App-Nutzer. USDT und Wallet-Transfers sollen folgen.",
+   "ts": 1798124094,
+   "url": "https://nerdminer.de/blogs/news/sberbank-bitcoin-ether-handel-fuer-alle-nutzer",
+   "author": "Yannic Fraebel"
+  },
   {
    "id": "china-weitet-definition-von-krypto-c8075",
    "title": "China will Krypto-Mining-Regeln auf Hersteller, Händler und Reparaturbetriebe ausweiten",
@@ -233,14 +241,6 @@
    "ts": 1796760310,
    "url": "https://nerdminer.de/blogs/news/us-arbeitsministerium-401k-regel-bitcoin-anlagen",
    "author": "Yannic Fraebel"
-  },
-  {
-   "id": "bitcoin-vorsorge-gegen-quantencomp-fd878",
-   "title": "Rob Hamilton: Warum das Einfrieren von Satoshis Bitcoin ein Fehler wäre",
-   "summary": "Rob Hamilton fordert ein Post-Quantum-Upgrade für Bitcoin – lehnt aber das Einfrieren von Satoshis Coins ab. Warum Adress-Wiederverwendung riskant ist.",
-   "ts": 1796683379,
-   "url": "https://nerdminer.de/blogs/news/bitcoin-vorsorge-gegen-quantencomputer-upgrade-bis-juni",
-   "author": "Patrick Green Deutsche Übersetzung…"
   }
  ]
 }

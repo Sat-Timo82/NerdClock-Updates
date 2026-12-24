@@ -1,8 +1,48 @@
 {
- "updated": 1798101828,
+ "updated": 1798129452,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Last-Minute-Geschenk zu Weihnachten: Lohnt sich jetzt ein Bitcoin-Sparplan?",
+   "summary": "Noch kein Geschenk für Heiligabend? Ein Bitcoin-Sparplan ist schnell eingerichtet – und nach dem Crash ist der Einstieg so günstig wie lange nicht. Doch wie rentabel ist die Strategie tatsächlich? Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798117200,
+   "url": "https://www.btc-echo.de/news/bitcoin-sparplan-zu-weihnachten-lohnt-sich-das-243038/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin unter Zinsdruck: Fed-Entscheid im Januar und Handelsfrieden",
+   "summary": "Der Bitcoin-Kurs erholt sich auf über 48.000 US-Dollar, Rückenwind kommt aus der Handelspolitik. Welches Hemmnis droht im Januar? Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798114320,
+   "url": "https://www.btc-echo.de/news/bitcoin-unter-zinsdruck-fed-entscheid-im-januar-und-handelsfrieden-243031/",
+   "ad": false
+  },
+  {
+   "title": "China will auch die Herstellung von Bitcoin-Mining-Geräten verbieten",
+   "summary": "Für Bitmain und Co. könnte es in China bald eng werden. Noch bis zum 21. Januar können Unternehmen Einwände einreichen. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798111320,
+   "url": "https://www.btc-echo.de/news/china-will-auch-die-herstellung-von-bitcoin-mining-geraeten-verbieten-243037/",
+   "ad": false
+  },
+  {
+   "title": "Quantenschutz für Bitcoin: Kleine Zahlungen könnten 7 Prozent Gebühren kosten",
+   "summary": "Bitcoin soll quantensicher werden: Warum das für Kleinanleger teuer werden könnte und welche Gebühren eine neue Analyse errechnet. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798107840,
+   "url": "https://www.btc-echo.de/news/quantenschutz-fuer-bitcoin-zahlungen-mit-hohen-gebuehren-243026/",
+   "ad": false
+  },
+  {
+   "title": "Bis zu fünf Jahre Haft: Kreml geht hart gegen illegales Bitcoin Mining vor",
+   "summary": "Bitcoin Mining bleibt in Russland erlaubt, aber nur unter strenger Aufsicht. Ohne offizielle Registrierung drohen bald harte Strafen. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798106400,
+   "url": "https://www.btc-echo.de/news/bis-zu-fuenf-jahre-haft-russland-geht-hart-gegen-illegales-bitcoin-mining-vor-242993/",
+   "ad": false
+  },
   {
    "title": "USA und China verlängern Handelsfrieden: Weihnachtsgeschenk für Bitcoin-Anleger?",
    "summary": "Die US-Kerninflation steigt auf den höchsten Stand seit drei Jahren. Zudem ist der Streit zwischen den USA und China um KI-Chips ungelöst. Source: BTC-ECHO BTC-ECHO",
@@ -41,46 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1798038094,
    "url": "https://www.btc-echo.de/news/bitcoin-gibt-nach-die-us-inflation-liegt-bei-38-prozent-242995/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin gegen Quantencomputer: Diese vier Schritte schlägt Grayscale vor",
-   "summary": "Wie lässt sich Bitcoin vor Quantencomputern schützen? Laut Grayscale können Anleger bereits heute selbst etwas tun. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798024200,
-   "url": "https://www.btc-echo.de/news/bitcoin-quantensicher-machen-diese-vier-schritte-schlaegt-grayscale-vor-242946/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Zweifel in Südkorea: Diese drei Gründe nennt Bitmax für den Verkauf",
-   "summary": "Südkoreas größter börsennotierter Bitcoin-Halter plant den vollständigen Ausstieg. An der Börse kommt die Ankündigung offenbar gut an. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798021800,
-   "url": "https://www.btc-echo.de/news/bitcoin-zweifel-in-suedkorea-diese-drei-gruende-nennt-bitmax-fuer-den-verkauf-242968/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Prognose 2027: Wie hoch steigt der BTC-Kurs? Das sagen die Experten",
-   "summary": "Gelingt Bitcoin im neuen Jahr endlich das Comeback? Drei Experten nennen Chancen und Risiken für die Kryptowährung 2027. Ihre Prognosen dürften viele Anleger überraschen. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797994800,
-   "url": "https://www.btc-echo.de/news/bitcoin-prognose-2027-diesen-btc-kurs-erwarten-die-experten-242862/",
-   "ad": false
-  },
-  {
-   "title": "Neuer Forschungsbeitrag von Claude: Anthropic hilft bei Bitcoins Kryptografie-Upgrade",
-   "summary": "Anthropic liefert neue Sicherheitsbeweise und Verbesserungsvorschläge für Bitcoins Kryptografie-Upgrade. BTC steigt nach der Veröffentlichung über 49.000 US-Dollar.",
-   "source": "Blocktrainer",
-   "ts": 1797978551,
-   "url": "https://www.blocktrainer.de/blog/anthropic-hilft-bei-bitcoins-kryptografie-upgrade",
-   "ad": false
-  },
-  {
-   "title": "Technische Erholung als Short-Möglichkeit? Bitcoin-Setup für bearishe Trader",
-   "summary": "Bitcoin kommt nicht vom Fleck. Jegliche Kurserholungen werden von Anlegern für vermehrte Verkäufe am Spot-Markt genutzt. Eine Zwischenerholung in Richtung 20-Tagelinie könnte eine lukrative Short-Idee in Richtung neuer Jahrestiefststände bieten. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1797966000,
-   "url": "https://www.btc-echo.de/news/technische-erholung-als-short-moeglichkeit-bitcoin-setup-fuer-bearishe-trader-242883/",
    "ad": false
   }
  ]
