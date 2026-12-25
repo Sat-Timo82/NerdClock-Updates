@@ -1,8 +1,16 @@
 {
- "updated": 1798163067,
+ "updated": 1798188888,
  "mode": "stichworte",
  "lang": "fr",
  "items": [
+  {
+   "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+   "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
+   "source": "Cointelegraph",
+   "ts": 1798188247,
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partn",
+   "ad": false
+  },
   {
    "title": "70,725 Dormant Bitcoin Worth $3.3B Move in 12 Months as December Steals the Show",
    "summary": "Dormant bitcoin worth $3.32 billion moved over 12 months, with December 2026 accounting for nearly half of the recorded BTC volume.",
@@ -73,14 +81,6 @@
    "source": "Bitcoin.com News",
    "ts": 1798095600,
    "url": "https://news.bitcoin.com/featured/bitcoin-worst-trading-days-2026-quantum-panic-fed-fears-market-meltdowns/",
-   "ad": false
-  },
-  {
-   "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
-   "summary": "Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin treasury companies like Strategy, Strive and Metaplanet. This post Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF…",
-   "source": "Bitcoin Magazine",
-   "ts": 1798067720,
-   "url": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
    "ad": false
   }
  ]
