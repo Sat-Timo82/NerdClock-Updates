@@ -1,8 +1,16 @@
 {
- "updated": 1798147701,
+ "updated": 1798163067,
  "mode": "stichworte",
  "lang": "en",
  "items": [
+  {
+   "title": "70,725 Dormant Bitcoin Worth $3.3B Move in 12 Months as December Steals the Show",
+   "summary": "Dormant bitcoin worth $3.32 billion moved over 12 months, with December 2026 accounting for nearly half of the recorded BTC volume.",
+   "source": "Bitcoin.com News",
+   "ts": 1798162200,
+   "url": "https://news.bitcoin.com/featured/70-725-dormant-bitcoin-worth-3-3b-move-in-12-months-as-december-steals-the-show/",
+   "ad": false
+  },
   {
    "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
    "summary": "Bitcoin Magazine How to Talk Bitcoin to Your Relatives Over the Holidays Grace Remington and Sean Hagan bring you BMTV's survival guide for the only Bitcoiner at the Christmas dinner table. This post How to Talk Bitcoin to Your Relatives Over the Holidays first appeared on Bitcoin Magazine and is written by Patrick Green .",
@@ -73,14 +81,6 @@
    "source": "Bitcoin Magazine",
    "ts": 1798067720,
    "url": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
-   "ad": false
-  },
-  {
-   "title": "T. Rowe Price's Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
-   "summary": "Bitcoin Magazine T. Rowe Price's Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound T. This post T. Rowe Price's Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "source": "Bitcoin Magazine",
-   "ts": 1798061111,
-   "url": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound",
    "ad": false
   }
  ]
