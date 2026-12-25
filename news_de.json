@@ -1,8 +1,40 @@
 {
- "updated": 1798188888,
+ "updated": 1798216158,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Frauen und Bitcoin: \"Es ist völlig legitim, nicht in Krypto zu investieren\"",
+   "summary": "Das Versprechen vom schnellen Geld lässt viele Frauen kalt. Für erfolgreiches Investieren sind sie trotzdem bestens gerüstet. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798214400,
+   "url": "https://www.btc-echo.de/news/frauen-und-bitcoin-voellig-legitim-nicht-in-krypto-zu-investieren-242919/",
+   "ad": false
+  },
+  {
+   "title": "Endjahresrally? Bitcoin steigt wieder über 50.000 US-Dollar",
+   "summary": "Bitcoin ist heute wieder über 50.000 US-Dollar und damit auf das höchste Niveau seit zwei Wochen gestiegen. Kann sich die kleine Weihnachtsrally fortsetzen?",
+   "source": "Blocktrainer",
+   "ts": 1798210568,
+   "url": "https://www.blocktrainer.de/blog/santa-rally-bitcoin-steigt-ueber-50000-us-dollar",
+   "ad": false
+  },
+  {
+   "title": "Nach Bitcoin-Fehlprognose: Fidelity-Experte sieht günstige Krypto-Kaufchance",
+   "summary": "Jurrien Timmer vom Vermögensverwalter Fidelity hatte 58.000 US-Dollar als Bitcoin-Boden ausgerufen. Seinen Fehler gesteht er nun offen ein – und wagt einen optimistischen Ausblick auf 2027. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798208820,
+   "url": "https://www.btc-echo.de/news/nach-bitcoin-fehlprognose-fidelity-experte-sieht-kaufchance-243073/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin blamiert, Familie amüsiert: Eine Krypto-Weihnachtsgeschichte",
+   "summary": "Der Schwager grinst, Opa hat Fragen und Tante Emma muss plötzlich telefonieren. So kommst du als Krypto-Anleger durch die Weihnachtszeit. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798192800,
+   "url": "https://www.btc-echo.de/news/bitcoin-blamiert-familie-amuesiert-eine-krypto-weihnachtsgeschichte-243002/",
+   "ad": false
+  },
   {
    "title": "Krypto-Ausblick 2027: Experte erwartet \"überraschend schnelle\" Bitcoin-Erholung",
    "summary": "Bitwise-CIO Matt Hougan zieht zum Jahresende Bilanz und erklärt den Unterschied zu früheren Krypto-Krisen. Warum die Erholung 2027 schneller gelingen könnte. Source: BTC-ECHO BTC-ECHO",
@@ -49,38 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1798107840,
    "url": "https://www.btc-echo.de/news/quantenschutz-fuer-bitcoin-zahlungen-mit-hohen-gebuehren-243026/",
-   "ad": false
-  },
-  {
-   "title": "Bis zu fünf Jahre Haft: Kreml geht hart gegen illegales Bitcoin Mining vor",
-   "summary": "Bitcoin Mining bleibt in Russland erlaubt, aber nur unter strenger Aufsicht. Ohne offizielle Registrierung drohen bald harte Strafen. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798106400,
-   "url": "https://www.btc-echo.de/news/bis-zu-fuenf-jahre-haft-russland-geht-hart-gegen-illegales-bitcoin-mining-vor-242993/",
-   "ad": false
-  },
-  {
-   "title": "USA und China verlängern Handelsfrieden: Weihnachtsgeschenk für Bitcoin-Anleger?",
-   "summary": "Die US-Kerninflation steigt auf den höchsten Stand seit drei Jahren. Zudem ist der Streit zwischen den USA und China um KI-Chips ungelöst. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798101623,
-   "url": "https://www.btc-echo.de/news/usa-und-china-verlaengern-handelsfrieden-weihnachtsgeschenk-fuer-bitcoin-anleger-243014/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Kursanalyse: Verhindert der US-Dollar die Kursumkehr?",
-   "summary": "Bitcoin (BTC) arbeitet weiterhin an einer Bodenbildung. Warum der US-Dollar und eine anhaltende Inflation als Bremssklotz wirken. Diese Chartmarken gilt es jetzt zu beachten. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798048800,
-   "url": "https://www.btc-echo.de/news/bitcoin-kursanalyse-verhindert-der-us-dollar-die-kursumkehr-242987/",
-   "ad": false
-  },
-  {
-   "title": "Michael Saylor: \"Die Sonne würde verglühen, bevor der Bitcoin-Schlüssel nachgibt\"",
-   "summary": "Michael Saylor meldet sich in der Quanten-Debatte zu Wort. Mit seiner Rechnung will der Strategy-Gründer zeigen, warum Bitcoin-Anleger ruhig schlafen können. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798041600,
-   "url": "https://www.btc-echo.de/news/michael-saylor-die-sonne-wuerde-vergluehen-bevor-der-bitcoin-schluessel-nachgibt-242877/",
    "ad": false
   }
  ]
