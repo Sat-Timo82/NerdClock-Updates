@@ -1,8 +1,24 @@
 {
- "updated": 1798273984,
+ "updated": 1798298087,
  "mode": "stichworte",
  "lang": "es",
  "items": [
+  {
+   "title": "McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027",
+   "summary": "Bloomberg's Mike McGlone warns of a grim 2027 for commodities and sees Bitcoin below 10x gold.",
+   "source": "Bitcoin.com News",
+   "ts": 1798290000,
+   "url": "https://news.bitcoin.com/price-predictions/mcglone-warns-bitcoin-will-sink-below-10x-gold-in-2027/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin ETFs in 2026: Record Outflows and the First Losing Year",
+   "summary": "Spot bitcoin ETFs lost $7.10B in 2026 through Dec. 15 after a record $6.2B November exit. Here are the flows, the winning funds and what the year taught investors.",
+   "source": "Bitcoin.com News",
+   "ts": 1798282800,
+   "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-2026-record-outflows-first-losing-year/",
+   "ad": false
+  },
   {
    "title": "Strategy Hits 855K BTC After $14.7B Buying Spree, Yet Shares Carry Less Bitcoin",
    "summary": "Strategy's latest filing puts its bitcoin holdings at 855,000 after about $14.7 billion in purchases this year. Preferred stock sales funded most of its biggest bitcoin buy before the company spent billions repurchasing those shares.",
@@ -25,14 +41,6 @@
    "source": "Bitcoin Magazine",
    "ts": 1798207205,
    "url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
-   "ad": false
-  },
-  {
-   "title": "All I Want for Christmas Is a Bitcoin Bottom – Week in Review",
-   "summary": "This editorial is from this week's edition of the newsletter Week in Review, sent to subscribers on Friday. Subscribe to the newsletter to get this weekly editorial the second it's finished. The newsletter also includes the biggest stories of the week, with a comment on each story. As of Christmas Eve, Bitcoin is trading…",
-   "source": "Bitcoin.com News",
-   "ts": 1798205266,
-   "url": "https://news.bitcoin.com/opinion-and-analysis/all-i-want-for-christmas-is-a-bitcoin-bottom-week-in-review/",
    "ad": false
   },
   {
@@ -73,14 +81,6 @@
    "source": "Bitcoin Magazine",
    "ts": 1798140624,
    "url": "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays",
-   "ad": false
-  },
-  {
-   "title": "Shawn Owen: Next Fed Print \"Inevitable\" – Bitcoin Investing Outlook 2027",
-   "summary": "Bitcoin Magazine Shawn Owen: Next Fed Print \"Inevitable\" – Bitcoin Investing Outlook 2027 SALT Lending co-founder and CEO Shawn Owen shares his 2027 outlook for Bitcoin investors after a volatile year. This post Shawn Owen: Next Fed Print \"Inevitable\" – Bitcoin Investing Outlook 2027 first appeared on Bitcoin Magazine and is…",
-   "source": "Bitcoin Magazine",
-   "ts": 1798133407,
-   "url": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
    "ad": false
   }
  ]

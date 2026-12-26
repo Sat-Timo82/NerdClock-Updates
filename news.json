@@ -1,8 +1,24 @@
 {
- "updated": 1798273984,
+ "updated": 1798298087,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Krypto-Reichtum: Binance-Gründer CZ überholt Bitcoin-Erfinder Satoshi",
+   "summary": "Trotz 1,1 Millionen Bitcoin ist Satoshi Nakamoto nicht mehr der reichste Krypto-Milliardär. Diese beiden Industrietitanen ziehen an ihm vorbei. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798287351,
+   "url": "https://www.btc-echo.de/news/krypto-reichtum-binance-grunder-cz-uberholt-bitcoin-erfinder-243080/",
+   "ad": false
+  },
+  {
+   "title": "Arthur Hayes: Bitcoin steigt auf 90.000 Dollar – dann folgt der nächste Krypto-Crash",
+   "summary": "Vorerst könnte der Bitcoin-Boden drin sein, meint Krypto-Veteran Arthur Hayes. Doch sein Ausblick auf das neue Handelsjahr 2027 ist nur kurzfristig optimistisch. Folgt nach der Erholung direkt der nächste Absturz? Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798278577,
+   "url": "https://www.btc-echo.de/news/arthur-hayes-bitcoin-steigt-auf-90-000-dollar-dann-der-crash-243077/",
+   "ad": false
+  },
   {
    "title": "Adam Back verrät: \"Ich kaufe Bitcoin bei diesem Kurs so schnell ich kann\"",
    "summary": "Zuletzt mehrten sich die Gerüchte, dass Adam Back in Wahrheit Satoshi Nakomoto sei. Der Krypto-Veteran nimmt es gelassen – und kauft fleißig Bitcoin. Source: BTC-ECHO BTC-ECHO",
@@ -25,14 +41,6 @@
    "source": "BTC-ECHO",
    "ts": 1798214400,
    "url": "https://www.btc-echo.de/news/frauen-und-bitcoin-voellig-legitim-nicht-in-krypto-zu-investieren-242919/",
-   "ad": false
-  },
-  {
-   "title": "Endjahresrally? Bitcoin steigt wieder über 50.000 US-Dollar",
-   "summary": "Bitcoin ist heute wieder über 50.000 US-Dollar und damit auf das höchste Niveau seit zwei Wochen gestiegen. Kann sich die kleine Weihnachtsrally fortsetzen?",
-   "source": "Blocktrainer",
-   "ts": 1798210568,
-   "url": "https://www.blocktrainer.de/blog/santa-rally-bitcoin-steigt-ueber-50000-us-dollar",
    "ad": false
   },
   {
@@ -65,22 +73,6 @@
    "source": "BTC-ECHO",
    "ts": 1798135200,
    "url": "https://www.btc-echo.de/news/frohe-weihnachten-und-guten-rutsch-ins-neue-krypto-jahr-242988/",
-   "ad": false
-  },
-  {
-   "title": "Last-Minute-Geschenk zu Weihnachten: Lohnt sich jetzt ein Bitcoin-Sparplan?",
-   "summary": "Noch kein Geschenk für Heiligabend? Ein Bitcoin-Sparplan ist schnell eingerichtet – und nach dem Crash ist der Einstieg so günstig wie lange nicht. Doch wie rentabel ist die Strategie tatsächlich? Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798117200,
-   "url": "https://www.btc-echo.de/news/bitcoin-sparplan-zu-weihnachten-lohnt-sich-das-243038/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin unter Zinsdruck: Fed-Entscheid im Januar und Handelsfrieden",
-   "summary": "Der Bitcoin-Kurs erholt sich auf über 48.000 US-Dollar, Rückenwind kommt aus der Handelspolitik. Welches Hemmnis droht im Januar? Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798114320,
-   "url": "https://www.btc-echo.de/news/bitcoin-unter-zinsdruck-fed-entscheid-im-januar-und-handelsfrieden-243031/",
    "ad": false
   }
  ]
