@@ -1,8 +1,24 @@
 {
- "updated": 1798249378,
+ "updated": 1798273984,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Adam Back verrät: \"Ich kaufe Bitcoin bei diesem Kurs so schnell ich kann\"",
+   "summary": "Zuletzt mehrten sich die Gerüchte, dass Adam Back in Wahrheit Satoshi Nakomoto sei. Der Krypto-Veteran nimmt es gelassen – und kauft fleißig Bitcoin. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798268400,
+   "url": "https://www.btc-echo.de/news/ich-kaufe-bitcoin-bei-diesem-kurs-so-schnell-ich-kann-243074/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin-Prognosen 2027 – wer liegt diesmal daneben?",
+   "summary": "Schlimmer kann es für Bitcoin im kommenden Jahr eigentlich kaum werden. Oder doch? Ein Blick in die Glaskugeln der Krypto-Prominenz. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798254000,
+   "url": "https://www.btc-echo.de/news/bitcoin-prognosen-2027-wer-liegt-diesmal-daneben-242956/",
+   "ad": false
+  },
   {
    "title": "Frauen und Bitcoin: \"Es ist völlig legitim, nicht in Krypto zu investieren\"",
    "summary": "Das Versprechen vom schnellen Geld lässt viele Frauen kalt. Für erfolgreiches Investieren sind sie trotzdem bestens gerüstet. Source: BTC-ECHO BTC-ECHO",
@@ -65,22 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1798114320,
    "url": "https://www.btc-echo.de/news/bitcoin-unter-zinsdruck-fed-entscheid-im-januar-und-handelsfrieden-243031/",
-   "ad": false
-  },
-  {
-   "title": "China will auch die Herstellung von Bitcoin-Mining-Geräten verbieten",
-   "summary": "Für Bitmain und Co. könnte es in China bald eng werden. Noch bis zum 21. Januar können Unternehmen Einwände einreichen. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798111320,
-   "url": "https://www.btc-echo.de/news/china-will-auch-die-herstellung-von-bitcoin-mining-geraeten-verbieten-243037/",
-   "ad": false
-  },
-  {
-   "title": "Quantenschutz für Bitcoin: Kleine Zahlungen könnten 7 Prozent Gebühren kosten",
-   "summary": "Bitcoin soll quantensicher werden: Warum das für Kleinanleger teuer werden könnte und welche Gebühren eine neue Analyse errechnet. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798107840,
-   "url": "https://www.btc-echo.de/news/quantenschutz-fuer-bitcoin-zahlungen-mit-hohen-gebuehren-243026/",
    "ad": false
   }
  ]

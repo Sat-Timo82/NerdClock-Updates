@@ -1,8 +1,16 @@
 {
- "updated": 1798249378,
+ "updated": 1798273984,
  "mode": "stichworte",
  "lang": "en",
  "items": [
+  {
+   "title": "Strategy Hits 855K BTC After $14.7B Buying Spree, Yet Shares Carry Less Bitcoin",
+   "summary": "Strategy's latest filing puts its bitcoin holdings at 855,000 after about $14.7 billion in purchases this year. Preferred stock sales funded most of its biggest bitcoin buy before the company spent billions repurchasing those shares.",
+   "source": "Bitcoin.com News",
+   "ts": 1798268400,
+   "url": "https://news.bitcoin.com/featured/strategy-hits-855k-btc-after-14-7b-buying-spree-yet-shares-carry-less-bitcoin/",
+   "ad": false
+  },
   {
    "title": "Bitcoin went mainstream, but can it stay revolutionary?",
    "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
@@ -36,14 +44,6 @@
    "ad": false
   },
   {
-   "title": "Bitcoin's 5 Best Trading Days of 2026: Short Squeezes, Treasury Buybacks and Quantum Relief",
-   "summary": "From massive short squeezes to easing quantum fears, here's what fueled bitcoin's five biggest single-day rallies during an otherwise brutal 2026.",
-   "source": "Bitcoin.com News",
-   "ts": 1798196400,
-   "url": "https://news.bitcoin.com/featured/bitcoins-5-best-trading-days-2026-short-squeezes-treasury-buybacks-quantum-relief/",
-   "ad": false
-  },
-  {
    "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
    "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential \"death cross\" in January could signal further weakness.",
    "source": "Cointelegraph",
@@ -68,19 +68,19 @@
    "ad": false
   },
   {
-   "title": "70,725 Dormant Bitcoin Worth $3.3B Move in 12 Months as December Steals the Show",
-   "summary": "Dormant bitcoin worth $3.32 billion moved over 12 months, with December 2026 accounting for nearly half of the recorded BTC volume.",
-   "source": "Bitcoin.com News",
-   "ts": 1798162200,
-   "url": "https://news.bitcoin.com/featured/70-725-dormant-bitcoin-worth-3-3b-move-in-12-months-as-december-steals-the-show/",
-   "ad": false
-  },
-  {
    "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
    "summary": "Bitcoin Magazine How to Talk Bitcoin to Your Relatives Over the Holidays Grace Remington and Sean Hagan bring you BMTV's survival guide for the only Bitcoiner at the Christmas dinner table. This post How to Talk Bitcoin to Your Relatives Over the Holidays first appeared on Bitcoin Magazine and is written by Patrick Green .",
    "source": "Bitcoin Magazine",
    "ts": 1798140624,
    "url": "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays",
+   "ad": false
+  },
+  {
+   "title": "Shawn Owen: Next Fed Print \"Inevitable\" – Bitcoin Investing Outlook 2027",
+   "summary": "Bitcoin Magazine Shawn Owen: Next Fed Print \"Inevitable\" – Bitcoin Investing Outlook 2027 SALT Lending co-founder and CEO Shawn Owen shares his 2027 outlook for Bitcoin investors after a volatile year. This post Shawn Owen: Next Fed Print \"Inevitable\" – Bitcoin Investing Outlook 2027 first appeared on Bitcoin Magazine and is…",
+   "source": "Bitcoin Magazine",
+   "ts": 1798133407,
+   "url": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
    "ad": false
   }
  ]
