@@ -1,0 +1,27 @@
+{
+  "name": "Candy Dispenser (resistiver Touch)",
+  "version": "18.12.2026",
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "candy/r/bootloader.bin",
+          "offset": 4096
+        },
+        {
+          "path": "candy/r/partitions.bin",
+          "offset": 32768
+        },
+        {
+          "path": "candy/r/boot_app0.bin",
+          "offset": 57344
+        },
+        {
+          "path": "candy/r/firmware.bin",
+          "offset": 65536
+        }
+      ]
+    }
+  ]
+}

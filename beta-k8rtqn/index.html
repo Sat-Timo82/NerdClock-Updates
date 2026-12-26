@@ -339,6 +339,35 @@ footer b{color:var(--red);}
     </div>
   </div>
 
+  <div class="flash-card" id="candy">
+    <div class="flash-card-header">
+      <div class="flash-card-title">Candy Dispenser installieren</div>
+      <div class="version-badge"><div class="version-dot"></div>18.12.2026</div>
+    </div>
+    <div class="flash-card-body">
+      <div class="info-grid" style="margin-bottom:0;grid-template-columns:1fr">
+        <div class="flash-zone">
+          <div class="flash-zone-title">Candy Dispenser (Display mit Micro-USB)</div>
+          <div class="flash-zone-sub">Setzt das Gerät auf Werkseinstellung zurück. Für verkaufte Geräte den ersten Knopf nehmen.</div>
+          <esp-web-install-button manifest="manifest-candy-c.json">
+            <button slot="activate" class="nc-btn">Candy Dispenser installieren</button>
+            <span slot="unsupported">Dein Browser unterstützt das nicht – bitte <b>Chrome</b> oder <b>Edge</b> am Computer verwenden.</span>
+            <span slot="not-allowed">Bitte die Seite über https öffnen.</span>
+          </esp-web-install-button>
+          <div class="flash-zone-sub" style="margin-top:14px">Nur falls danach der Touch nicht reagiert (anderes Display, resistiver Touch):</div>
+          <esp-web-install-button manifest="manifest-candy-r.json">
+            <button slot="activate" class="nc-btn">Variante resistiver Touch installieren</button>
+            <span slot="unsupported">Dein Browser unterstützt das nicht – bitte <b>Chrome</b> oder <b>Edge</b> am Computer verwenden.</span>
+            <span slot="not-allowed">Bitte die Seite über https öffnen.</span>
+          </esp-web-install-button>
+        </div>
+      </div>
+      <div class="flash-note">Display per Micro-USB an den Computer anschließen (Datenkabel), das Gerät heißt meist „USB-SERIAL CH340“.
+        <strong>Achtung:</strong> Beim Installieren wird alles gelöscht. Vorher LNbits-Adresse, Geräte-ID, Geräte-Key, Währung und Preise bereitlegen.<br>
+        Nach dem Aufspielen ist die Konfig-PIN wieder <strong>123456</strong>. Dann über das Zahnrad alles neu eintragen und eine eigene PIN setzen.</div>
+    </div>
+  </div>
+
   <div class="flash-card">
     <div class="flash-card-header">
       <div class="flash-card-title">NerdMiner installieren</div>

@@ -1,0 +1,27 @@
+{
+  "name": "Candy Dispenser",
+  "version": "18.12.2026",
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "candy/c/bootloader.bin",
+          "offset": 4096
+        },
+        {
+          "path": "candy/c/partitions.bin",
+          "offset": 32768
+        },
+        {
+          "path": "candy/c/boot_app0.bin",
+          "offset": 57344
+        },
+        {
+          "path": "candy/c/firmware.bin",
+          "offset": 65536
+        }
+      ]
+    }
+  ]
+}
