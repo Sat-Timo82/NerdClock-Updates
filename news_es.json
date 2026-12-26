@@ -1,8 +1,16 @@
 {
- "updated": 1798314010,
+ "updated": 1798328201,
  "mode": "stichworte",
  "lang": "es",
  "items": [
+  {
+   "title": "From $10K to $1.33 Million: The Wildest Bitcoin Price Predictions of 2026",
+   "summary": "From Samson Mow's $1.33 million forecast to Mike McGlone's $10,000 crash warning, bitcoin's brutal 2026 humbled prominent bulls and bears alike.",
+   "source": "Bitcoin.com News",
+   "ts": 1798326000,
+   "url": "https://news.bitcoin.com/price-predictions/from-10k-1-33-million-wildest-bitcoin-price-predictions-2026/",
+   "ad": false
+  },
   {
    "title": "$104M in Bitcoin Liberated From 761 Casascius Pieces in 2026",
    "summary": "Casascius collectors redeemed 761 physical coins and bars worth $104 million in 2026, with December accounting for 51.6% of redeemed bitcoin.",
@@ -73,14 +81,6 @@
    "source": "Cointelegraph",
    "ts": 1798191745,
    "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm",
-   "ad": false
-  },
-  {
-   "title": "35,864 Dormant Bitcoin Moved in 15 Days. Just 2.3% Hit Exchanges",
-   "summary": "Over 35,000 BTC moved after more than a decade of silence. Only about 825 BTC reached known exchange wallets.",
-   "source": "Bitcoinist",
-   "ts": 1798190512,
-   "url": "https://bitcoinist.com/dormant-bitcoin-exchange-deposits/",
    "ad": false
   }
  ]
