@@ -1,8 +1,16 @@
 {
- "updated": 1798339878,
+ "updated": 1798365952,
  "mode": "stichworte",
  "lang": "it",
  "items": [
+  {
+   "title": "Bitcoin Realized Price Hits 363 Day Low. Even $49,528 Is Too Much for BTC",
+   "summary": "Bitcoin finished Christmas Day $345 above its estimated cost basis. A day later, it was $224 below the very same mark.",
+   "source": "Bitcoinist",
+   "ts": 1798351108,
+   "url": "https://bitcoinist.com/bitcoin-realized-price-49528/",
+   "ad": false
+  },
   {
    "title": "From $10K to $1.33 Million: The Wildest Bitcoin Price Predictions of 2026",
    "summary": "From Samson Mow's $1.33 million forecast to Mike McGlone's $10,000 crash warning, bitcoin's brutal 2026 humbled prominent bulls and bears alike.",
@@ -73,14 +81,6 @@
    "source": "Bitcoinist",
    "ts": 1798202232,
    "url": "https://bitcoinist.com/bitcoin-price-50000-whale-accumulation/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-   "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential \"death cross\" in January could signal further weakness.",
-   "source": "Cointelegraph",
-   "ts": 1798191745,
-   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm",
    "ad": false
   }
  ]

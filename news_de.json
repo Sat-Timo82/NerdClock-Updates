@@ -1,8 +1,40 @@
 {
- "updated": 1798339878,
+ "updated": 1798365952,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Michael Saylor? \"Das Schlimmste, was Bitcoin passieren konnte\"",
+   "summary": "Bitcoin erlebt gerade einen schmerzhaften Winter. Warum Fondsmanager Moritz Hessel trotzdem investiert bleibt und Michael Saylor kritisiert. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798365600,
+   "url": "https://www.btc-echo.de/news/michael-saylor-das-schlimmste-was-bitcoin-passieren-konnte-242985/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin aus heißen Quellen? Japanische Firma plant Mining im Onsen",
+   "summary": "Im nordjapanischen Thermalbadeort Toyotomi soll ungenutztes Erdgas künftig Bitcoin-Miner antreiben. Das steckt hinter dem ungewöhnlichen Plan. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798364628,
+   "url": "https://www.btc-echo.de/news/bitcoin-aus-heissen-quellen-japan-start-up-plant-mining-243097/",
+   "ad": false
+  },
+  {
+   "title": "\"Das ist die wohl größte Bitcoin-Kaufchance überhaupt\"",
+   "summary": "Der Bitcoin-Kurs hat sich seit Jahresbeginn fast halbiert. Welche drei Gründe laut Strive-CEO Matt Cole nun für eine historische Einstiegsgelegenheit sprechen. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798354800,
+   "url": "https://www.btc-echo.de/news/die-groesste-bitcoin-kaufchance-aller-zeiten-243090/",
+   "ad": false
+  },
+  {
+   "title": "Krypto-News: Bitcoin-Weihnachtsrallye, Haltefrist-Rettung und Coinbase-Drama",
+   "summary": "Der Bitcoin-Kurs steigt an Weihnachten über 50.000 US-Dollar, die Jahreshaltefrist scheint vorerst gerettet und Coinbase wird zum Opfer von Hackern – die Krypto-News der Woche. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798340400,
+   "url": "https://www.btc-echo.de/news/krypto-news-bitcoin-rallye-haltefrist-rettung-und-coinbase-hack-243087/",
+   "ad": false
+  },
   {
    "title": "Satoshis letzte Spur? Fingerabdruck im Bitcoin-Whitepaper nach 18 Jahren geknackt",
    "summary": "Ein digitaler Fingerabdruck im Bitcoin-Whitepaper hätte Satoshis echten Namen verraten können. Nach 18 Jahren wurde das Rätsel gelöst. Doch was kam ans Licht?",
@@ -49,30 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1798214400,
    "url": "https://www.btc-echo.de/news/frauen-und-bitcoin-voellig-legitim-nicht-in-krypto-zu-investieren-242919/",
-   "ad": false
-  },
-  {
-   "title": "Nach Bitcoin-Fehlprognose: Fidelity-Experte sieht günstige Krypto-Kaufchance",
-   "summary": "Jurrien Timmer vom Vermögensverwalter Fidelity hatte 58.000 US-Dollar als Bitcoin-Boden ausgerufen. Seinen Fehler gesteht er nun offen ein – und wagt einen optimistischen Ausblick auf 2027. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798208820,
-   "url": "https://www.btc-echo.de/news/nach-bitcoin-fehlprognose-fidelity-experte-sieht-kaufchance-243073/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin blamiert, Familie amüsiert: Eine Krypto-Weihnachtsgeschichte",
-   "summary": "Der Schwager grinst, Opa hat Fragen und Tante Emma muss plötzlich telefonieren. So kommst du als Krypto-Anleger durch die Weihnachtszeit. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798192800,
-   "url": "https://www.btc-echo.de/news/bitcoin-blamiert-familie-amuesiert-eine-krypto-weihnachtsgeschichte-243002/",
-   "ad": false
-  },
-  {
-   "title": "Krypto-Ausblick 2027: Experte erwartet \"überraschend schnelle\" Bitcoin-Erholung",
-   "summary": "Bitwise-CIO Matt Hougan zieht zum Jahresende Bilanz und erklärt den Unterschied zu früheren Krypto-Krisen. Warum die Erholung 2027 schneller gelingen könnte. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798188009,
-   "url": "https://www.btc-echo.de/news/krypto-ausblick-2027-experte-erwartet-schnelle-bitcoin-erholung-243064/",
    "ad": false
   }
  ]
