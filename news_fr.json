@@ -1,8 +1,48 @@
 {
- "updated": 1798390620,
+ "updated": 1798406665,
  "mode": "stichworte",
  "lang": "fr",
  "items": [
+  {
+   "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+   "summary": "Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI.",
+   "source": "The Block",
+   "ts": 1798406435,
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+   "ad": false
+  },
+  {
+   "title": "Coinbase Exec Cracks Bitcoin Whitepaper PDFs, Finds No Name",
+   "summary": "Coinbase's Conor Grogan cracks 3 original Bitcoin whitepapers, finding no trace of Satoshi's name.",
+   "source": "Bitcoin.com News",
+   "ts": 1798405200,
+   "url": "https://news.bitcoin.com/crypto-news/coinbase-exec-cracks-bitcoin-whitepaper-pdfs-finds-no-name/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown",
+   "summary": "Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week.",
+   "source": "The Block",
+   "ts": 1798397959,
+   "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Has 176,000 Transactions Waiting. Why Does Priority Cost Just 18 Cents?",
+   "summary": "One Bitcoin node had 41 blocks of work waiting. A small transfer could still get ahead of much of the queue for pennies.",
+   "source": "Bitcoinist",
+   "ts": 1798396663,
+   "url": "https://bitcoinist.com/bitcoin-transaction-fees-mempool-backlog/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin's Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target…",
+   "summary": "Bitcoin and zcash rallied after Anthropic published Claude-authored cryptography research, but bitcoin gave back its gains as U.S. inflation hit 3.4%.",
+   "source": "Bitcoin.com News",
+   "ts": 1798394400,
+   "url": "https://news.bitcoin.com/featured/bitcoins-rally-fades-as-us-inflation-hits-3-4-robinhood-sets-2027-quantum-defense-target-and-more-weekly-recap/",
+   "ad": false
+  },
   {
    "title": "Bitcoin's government adoption came with a hefty price tag in 2026",
    "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
@@ -12,51 +52,11 @@
    "ad": false
   },
   {
-   "title": "Bitcoin Mining in 2026: A Year of Survival, Innovation and Transformation",
-   "summary": "Bitcoin mining in 2026 faced shrinking revenues, historic fee lows, next-generation ASICs, AI competition, and a revival in solo mining.",
-   "source": "Bitcoin.com News",
-   "ts": 1798369200,
-   "url": "https://news.bitcoin.com/mining/bitcoin-mining-2026-year-survival-innovation-transformation/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Realized Price Hits 363 Day Low. Even $49,528 Is Too Much for BTC",
-   "summary": "Bitcoin finished Christmas Day $345 above its estimated cost basis. A day later, it was $224 below the very same mark.",
-   "source": "Bitcoinist",
-   "ts": 1798351108,
-   "url": "https://bitcoinist.com/bitcoin-realized-price-49528/",
-   "ad": false
-  },
-  {
    "title": "From $10K to $1.33 Million: The Wildest Bitcoin Price Predictions of 2026",
    "summary": "From Samson Mow's $1.33 million forecast to Mike McGlone's $10,000 crash warning, bitcoin's brutal 2026 humbled prominent bulls and bears alike.",
    "source": "Bitcoin.com News",
    "ts": 1798326000,
    "url": "https://news.bitcoin.com/price-predictions/from-10k-1-33-million-wildest-bitcoin-price-predictions-2026/",
-   "ad": false
-  },
-  {
-   "title": "$104M in Bitcoin Liberated From 761 Casascius Pieces in 2026",
-   "summary": "Casascius collectors redeemed 761 physical coins and bars worth $104 million in 2026, with December accounting for 51.6% of redeemed bitcoin.",
-   "source": "Bitcoin.com News",
-   "ts": 1798304400,
-   "url": "https://news.bitcoin.com/featured/104m-bitcoin-liberated-761-casascius-pieces-2026/",
-   "ad": false
-  },
-  {
-   "title": "McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027",
-   "summary": "Bloomberg's Mike McGlone warns of a grim 2027 for commodities and sees Bitcoin below 10x gold.",
-   "source": "Bitcoin.com News",
-   "ts": 1798290000,
-   "url": "https://news.bitcoin.com/price-predictions/mcglone-warns-bitcoin-will-sink-below-10x-gold-in-2027/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-   "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
-   "source": "Cointelegraph",
-   "ts": 1798221600,
-   "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=r",
    "ad": false
   }
  ]
