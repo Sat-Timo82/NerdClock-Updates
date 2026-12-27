@@ -1,8 +1,24 @@
 {
- "updated": 1798365952,
+ "updated": 1798390620,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "\"Bitcoin auf 10.000 Dollar, Goldpreis auf 2.700 Dollar\": Finanzexperte warnt",
+   "summary": "Der Bitcoin-Kurs steht unter 50.000 US-Dollar, während der Goldpreis bei 3.600 US-Dollar notiert. Warum Bloomberg-Analyst Mike McGlone für beide einen nochmals deutlich tieferen Boden erwartet. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798381620,
+   "url": "https://www.btc-echo.de/news/bitcoin-auf-10-000-dollar-goldpreis-auf-2-700-dollar-243103/",
+   "ad": false
+  },
+  {
+   "title": "ZCash als Bitcoin-Herausforderer: Wie viel Kurspotenzial hat der Privacy-Coin?",
+   "summary": "Trotz Krypto-Winter beendet ZCash das Jahr 2026 mit einem kräftigen Plus. Warum der Privacy Coin nun Bitcoin herausfordert und welche Kursmarken entscheidend werden. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798376400,
+   "url": "https://www.btc-echo.de/news/zcash-als-bitcoin-herausforderer-wie-viel-kurspotenzial-243101/",
+   "ad": false
+  },
   {
    "title": "Michael Saylor? \"Das Schlimmste, was Bitcoin passieren konnte\"",
    "summary": "Bitcoin erlebt gerade einen schmerzhaften Winter. Warum Fondsmanager Moritz Hessel trotzdem investiert bleibt und Michael Saylor kritisiert. Source: BTC-ECHO BTC-ECHO",
@@ -65,22 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1798268400,
    "url": "https://www.btc-echo.de/news/ich-kaufe-bitcoin-bei-diesem-kurs-so-schnell-ich-kann-243074/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Prognosen 2027 – wer liegt diesmal daneben?",
-   "summary": "Schlimmer kann es für Bitcoin im kommenden Jahr eigentlich kaum werden. Oder doch? Ein Blick in die Glaskugeln der Krypto-Prominenz. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798254000,
-   "url": "https://www.btc-echo.de/news/bitcoin-prognosen-2027-wer-liegt-diesmal-daneben-242956/",
-   "ad": false
-  },
-  {
-   "title": "Frauen und Bitcoin: \"Es ist völlig legitim, nicht in Krypto zu investieren\"",
-   "summary": "Das Versprechen vom schnellen Geld lässt viele Frauen kalt. Für erfolgreiches Investieren sind sie trotzdem bestens gerüstet. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798214400,
-   "url": "https://www.btc-echo.de/news/frauen-und-bitcoin-voellig-legitim-nicht-in-krypto-zu-investieren-242919/",
    "ad": false
   }
  ]
