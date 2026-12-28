@@ -1,7 +1,23 @@
 {
- "updated": 1798450891,
+ "updated": 1798490757,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "bitcoin-faellt-mehr-als-2-4-prozen-74665",
+   "title": "Bitcoin verliert 2,4 %: US-Angriffe auf Kuba treiben den Dollar nach oben",
+   "summary": "Bitcoin fällt nach US-Angriffen auf Kuba um 2,4 %. Starker Dollar, Liquidationen und Zinssorgen belasten den Krypto-Markt.",
+   "ts": 1798486920,
+   "url": "https://nerdminer.de/blogs/news/bitcoin-faellt-mehr-als-2-4-prozent-nach-us-angriffen-auf-kuba",
+   "author": "Yannic Fraebel"
+  },
+  {
+   "id": "strategy-kauft-243-millionen-strc--95047",
+   "title": "Strategy kauft STRC für 243 Mio. US-Dollar zurück und hält 855.000 BTC",
+   "summary": "Strategy kauft STRC-Aktien für 243 Mio. US-Dollar zurück. Die Bitcoin-Bestände bleiben bei 855.000 BTC.",
+   "ts": 1798473961,
+   "url": "https://nerdminer.de/blogs/news/strategy-kauft-243-millionen-strc-vorzugsaktien-zurueck",
+   "author": "Yannic Fraebel"
+  },
   {
    "id": "sberbank-bitcoin-ether-handel-fuer-82de8",
    "title": "Sberbank startet Bitcoin- und Ether-Handel direkt in der Banking-App",
@@ -225,22 +241,6 @@
    "ts": 1796978883,
    "url": "https://nerdminer.de/blogs/news/ledger-bitcoin-taproot-nutzer-sollen-geraete-aktualisieren",
    "author": "Yannic Fraebel"
-  },
-  {
-   "id": "gamestop-bitcoin-verkauf-komplette-3517b",
-   "title": "GameStop verkauft 3.858 BTC und steigt unter dem Kaufpreis aus Bitcoin aus",
-   "summary": "GameStop verkauft 3.858 BTC mit Verlust und beendet sein Bitcoin-Engagement. Die Verkäufe lagen rund 20 Prozent unter dem ursprünglichen Kaufpreis.",
-   "ts": 1796809004,
-   "url": "https://nerdminer.de/blogs/news/gamestop-bitcoin-verkauf-kompletter-ausstieg",
-   "author": "Yannic Fraebel"
-  },
-  {
-   "id": "krstic-gesteht-millionen-anlagebetrug",
-   "title": "62-Millionen-Dollar-Krypto-Betrug: Drahtbetrugs-Komplott-Architekt bekennt sich schuldig",
-   "summary": "Kristijan Krstic gesteht seine Rolle in einem internationalen Krypto- und Binary-Options-Betrug mit rund 62 Millionen Dollar Schaden.",
-   "ts": 1796780098,
-   "url": "https://nerdminer.de/blogs/news/krstic-gesteht-millionen-anlagebetrug",
-   "author": "Micah Zimmerman Deutsche Übersetzung…"
   }
  ]
 }

@@ -1,8 +1,32 @@
 {
- "updated": 1798450891,
+ "updated": 1798490757,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Bitcoin-Riese Strategy legt Kaufpause ein: Was Anleger jetzt wissen müssen",
+   "summary": "Über Weihnachten verzichtet Michael Saylor auf weitere Bitcoin-Käufe. Knapp 243 Millionen US-Dollar investiert Strategy stattdessen in eigene Vorzugsaktien. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798473720,
+   "url": "https://www.btc-echo.de/news/bitcoin-riese-strategy-legt-kaufpause-ein-was-anleger-jetzt-wissen-muessen-243142/",
+   "ad": false
+  },
+  {
+   "title": "USA mit \"Präzisionsschlag\" gegen Kuba: Geopolitische Spannungen belasten Bitcoin-Kurs",
+   "summary": "Die USA haben einen Präzisionsschlag gegen Kuba durchgeführt. Nach der jüngsten Erholung über 50.000 US-Dollar ist der Bitcoin-Kurs wieder um mehr als 5 % gefallen.",
+   "source": "Blocktrainer",
+   "ts": 1798460809,
+   "url": "https://www.blocktrainer.de/blog/usa-mit-praezisionsschlag-gegen-kuba-geopolitische-spannungen-belasten-bitcoin-kurs",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin kaufen im Bärenmarkt? 3 Gründe, die klar dagegen sprechen",
+   "summary": "Ein Bitcoin-Einstieg scheint derzeit besonders attraktiv. Aber nicht jeder sollte jetzt zugreifen. Diese drei Gründe sprechen gegen einen Kauf. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798452000,
+   "url": "https://www.btc-echo.de/news/bitcoin-kaufen-drei-gruende-die-dagegen-sprechen-243105/",
+   "ad": false
+  },
   {
    "title": "Bitcoin-Mining vor historischem Jahresminus bei der Difficulty",
    "summary": "Fallende Kurse und steigende Betriebskosten setzen Bitcoin-Minern zunehmend zu. Zum Jahresende zeichnet sich nun ein Novum in der Geschichte des Bitcoin-Netzwerks ab. Source: BTC-ECHO BTC-ECHO",
@@ -57,22 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1798340400,
    "url": "https://www.btc-echo.de/news/krypto-news-bitcoin-rallye-haltefrist-rettung-und-coinbase-hack-243087/",
-   "ad": false
-  },
-  {
-   "title": "Satoshis letzte Spur? Fingerabdruck im Bitcoin-Whitepaper nach 18 Jahren geknackt",
-   "summary": "Ein digitaler Fingerabdruck im Bitcoin-Whitepaper hätte Satoshis echten Namen verraten können. Nach 18 Jahren wurde das Rätsel gelöst. Doch was kam ans Licht?",
-   "source": "Blocktrainer",
-   "ts": 1798331960,
-   "url": "https://www.blocktrainer.de/blog/satoshis-letzte-spur-fingerabdruck-im-bitcoin-whitepaper-nach-18-jahren-geknackt",
-   "ad": false
-  },
-  {
-   "title": "Krypto-Reichtum: Binance-Gründer CZ überholt Bitcoin-Erfinder Satoshi",
-   "summary": "Trotz 1,1 Millionen Bitcoin ist Satoshi Nakamoto nicht mehr der reichste Krypto-Milliardär. Diese beiden Industrietitanen ziehen an ihm vorbei. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798287351,
-   "url": "https://www.btc-echo.de/news/krypto-reichtum-binance-grunder-cz-uberholt-bitcoin-erfinder-243080/",
    "ad": false
   }
  ]

@@ -1,86 +1,86 @@
 {
- "updated": 1798450891,
+ "updated": 1798490757,
  "mode": "stichworte",
  "lang": "fr",
  "items": [
   {
-   "title": "Mt. Gox Breaks Months of Silence With $1.66 Billion Bitcoin Transfer",
-   "summary": "One address received $48 in Bitcoin. Just over 21 minutes later, it received $290 million. Five more addresses followed a similar pattern.",
+   "title": "Strategy Raised $300 Million and Didn't Buy a Single Bitcoin",
+   "summary": "Strategy sold nearly 4.9 million common shares and bought back preferred stock. Its Bitcoin holdings stayed flat while Bitcoin per diluted share fell 1%.",
    "source": "Bitcoinist",
-   "ts": 1798449569,
-   "url": "https://bitcoinist.com/mt-gox-bitcoin-transfer-34358-btc/",
+   "ts": 1798490129,
+   "url": "https://bitcoinist.com/strategy-bitcoin-buying-streak/",
    "ad": false
   },
   {
-   "title": "Bitcoin Slides Below $48K After US Military Strikes Cuba",
-   "summary": "Bitcoin drops to $47,700 after Trump announces U.S. strike on Cuba's drone and missile program.",
-   "source": "Bitcoin.com News",
-   "ts": 1798448400,
-   "url": "https://news.bitcoin.com/crypto-news/bitcoin-slides-below-48k-after-us-military-strikes-cuba/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin's Biggest Corporate Holders in 2026: Who Bought, Who Sold and Who Held On",
-   "summary": "Explore the biggest corporate bitcoin holders of 2026, their accumulation strategies, major sell-offs and latest BTC holdings as of Dec. 21.",
-   "source": "Bitcoin.com News",
-   "ts": 1798441200,
-   "url": "https://news.bitcoin.com/featured/bitcoins-biggest-corporate-holders-2026-who-bought-sold-held-on/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
-   "summary": "Bitcoin has fallen between Christmas and New Year's Eve in seven out of the past 10 years.",
+   "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+   "summary": "Central bank buying and ETF inflows have cushioned gold's decline, while US spot Bitcoin ETFs face their first year of net outflows.",
    "source": "Cointelegraph",
-   "ts": 1798428504,
-   "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss",
+   "ts": 1798485430,
+   "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm",
    "ad": false
   },
   {
-   "title": "Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
-   "summary": "Crypto hackers didn't take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
-   "source": "Cointelegraph",
-   "ts": 1798422083,
-   "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_",
+   "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+   "summary": "Bitcoin is struggling to reclaim $50,000 as US airstrikes on Cuba and fresh restrictions on AI chip exports to China give investors more reasons to dump risky assets before year-end.",
+   "source": "Decrypt",
+   "ts": 1798480247,
+   "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
    "ad": false
   },
   {
-   "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
-   "summary": "Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI.",
-   "source": "The Block",
-   "ts": 1798406435,
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+   "title": "Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline…",
+   "summary": "Bitcoin's mining difficulty fell 5.94% to 126.67 trillion on Sunday, leaving it 14.6% below its 2025 close with one adjustment left before the year ends in January. This post Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record first appeared on Bitcoin Magazine and is written…",
+   "source": "Bitcoin Magazine",
+   "ts": 1798479360,
+   "url": "https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to",
    "ad": false
   },
   {
-   "title": "Coinbase Exec Cracks Bitcoin Whitepaper PDFs, Finds No Name",
-   "summary": "Coinbase's Conor Grogan cracks 3 original Bitcoin whitepapers, finding no trace of Satoshi's name.",
+   "title": "Todd Ault: The Quantum Scare Is a \"Hit Job\" on Bitcoin",
+   "summary": "Bitcoin Magazine Todd Ault: The Quantum Scare Is a \"Hit Job\" on Bitcoin Hyperscale Data founder and co-executive chairman Todd Ault says the quantum scare is an effort to discredit Bitcoin, an innovation the government can't control. This post Todd Ault: The Quantum Scare Is a \"Hit Job\" on Bitcoin first appeared on Bitcoin…",
+   "source": "Bitcoin Magazine",
+   "ts": 1798479023,
+   "url": "https://bitcoinmagazine.com/videos/todd-ault-the-quantum-scare-is-a-hit-job-on-bitcoin",
+   "ad": false
+  },
+  {
+   "title": "Satoshi Suspect and Bitcoin's First Public Critic Warned Against NIST Curves 13 Years Ago",
+   "summary": "James A. Donald's 2013 warnings about NIST curves warrant renewed examination as Bitcoin developers debate quantum resistance and P-521 signatures.",
    "source": "Bitcoin.com News",
-   "ts": 1798405200,
-   "url": "https://news.bitcoin.com/crypto-news/coinbase-exec-cracks-bitcoin-whitepaper-pdfs-finds-no-name/",
+   "ts": 1798477500,
+   "url": "https://news.bitcoin.com/featured/satoshi-suspect-and-bitcoins-first-public-critic-warned-against-nist-curves-13-years-ago/",
    "ad": false
   },
   {
-   "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown",
-   "summary": "Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week.",
-   "source": "The Block",
-   "ts": 1798397959,
-   "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+   "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+   "summary": "Mt. Gox-linked wallets sent about 34,358 BTC to new, unlabeled addresses late Sunday, according to Arkham, which would leave the estate with just 28.8 BTC if the coins have left its control.",
+   "source": "Decrypt",
+   "ts": 1798477081,
+   "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
    "ad": false
   },
   {
-   "title": "Bitcoin's Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target…",
-   "summary": "Bitcoin and zcash rallied after Anthropic published Claude-authored cryptography research, but bitcoin gave back its gains as U.S. inflation hit 3.4%.",
+   "title": "The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to…",
+   "summary": "From The Global Issue: Inside Soweto West, Kibera, where a decade-old trust network – not a killer app – made a Bitcoin circular economy survive. This post The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders first appeared on Bitcoin Magazine and is written by Ronnie…",
+   "source": "Bitcoin Magazine",
+   "ts": 1798477039,
+   "url": "https://bitcoinmagazine.com/print/the-global-issue-the-trust-protocol-how-kibera-is-building-a-bitcoin-economy-meant-to-outlive-its-founders",
+   "ad": false
+  },
+  {
+   "title": "Surprise of the Year 2026: 5 of Bitcoin and Crypto's Biggest Shocks",
+   "summary": "From AI-driven cryptographic fears and bitcoin's brutal collapse to a record-breaking exchange hack, 2026 upended some of the crypto industry's most deeply held assumptions.",
    "source": "Bitcoin.com News",
-   "ts": 1798394400,
-   "url": "https://news.bitcoin.com/featured/bitcoins-rally-fades-as-us-inflation-hits-3-4-robinhood-sets-2027-quantum-defense-target-and-more-weekly-recap/",
+   "ts": 1798470000,
+   "url": "https://news.bitcoin.com/crypto-news/surprise-of-the-year-5-bitcoin-crypto-biggest-shocks-2026/",
    "ad": false
   },
   {
-   "title": "Bitcoin's government adoption came with a hefty price tag in 2026",
-   "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
-   "source": "Cointelegraph",
-   "ts": 1798372800,
-   "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_p",
+   "title": "Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC",
+   "summary": "Strive bought 94 bitcoin at an average of $48,344 between Dec. 19 and Dec. 24, lifting its holdings to 44,444 BTC, and sold $26.7 million of Class A stock. This post Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+   "source": "Bitcoin Magazine",
+   "ts": 1798469878,
+   "url": "https://bitcoinmagazine.com/news/strive-asst-buys-94-bitcoin-at-48344",
    "ad": false
   }
  ]
