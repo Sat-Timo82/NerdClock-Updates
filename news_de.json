@@ -1,14 +1,30 @@
 {
- "updated": 1798421974,
+ "updated": 1798450891,
  "mode": "stichworte",
  "lang": "de",
  "items": [
   {
-   "title": "\"Bitcoin auf 10.000 Dollar, Goldpreis auf 2.700 Dollar\": Finanzexperte warnt",
-   "summary": "Der Bitcoin-Kurs steht unter 50.000 US-Dollar, während der Goldpreis bei 3.600 US-Dollar notiert. Warum Bloomberg-Analyst Mike McGlone für beide einen nochmals deutlich tieferen Boden erwartet. Source: BTC-ECHO BTC-ECHO",
+   "title": "Bitcoin-Mining vor historischem Jahresminus bei der Difficulty",
+   "summary": "Fallende Kurse und steigende Betriebskosten setzen Bitcoin-Minern zunehmend zu. Zum Jahresende zeichnet sich nun ein Novum in der Geschichte des Bitcoin-Netzwerks ab. Source: BTC-ECHO BTC-ECHO",
    "source": "BTC-ECHO",
-   "ts": 1798381620,
-   "url": "https://www.btc-echo.de/news/bitcoin-auf-10-000-dollar-goldpreis-auf-2-700-dollar-243103/",
+   "ts": 1798449588,
+   "url": "https://www.btc-echo.de/news/bitcoin-mining-vor-historischem-jahresminus-bei-der-difficulty-243122/",
+   "ad": false
+  },
+  {
+   "title": "USA greifen Kuba an – Bitcoin rutscht auf 48.000 US-Dollar",
+   "summary": "Nach dem US-Angriff auf Kuba weitet der Krypto-Markt seine Verluste aus. Bitcoin stellt derweil einen historischen Negativrekord auf. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798442693,
+   "url": "https://www.btc-echo.de/news/bitcoin-unter-50-000-us-dollar-ein-historischer-negativrekord-243115/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin im Jahr 2140: Das ist die Prognose von Michael Saylor",
+   "summary": "Die Zeit zwischen den Jahren ist auch die Zeit der Bitcoin-Prognosen verschiedenster Experten für 2027. Michael Saylor geht einen großen Schritt weiter – und wagt den Ausblick in die ferne Zukunft des nächsten Jahrhunderts. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798432200,
+   "url": "https://www.btc-echo.de/news/bitcoin-im-jahr-2140-die-prognose-von-michael-saylor-243110/",
    "ad": false
   },
   {
@@ -17,14 +33,6 @@
    "source": "BTC-ECHO",
    "ts": 1798376400,
    "url": "https://www.btc-echo.de/news/zcash-als-bitcoin-herausforderer-wie-viel-kurspotenzial-243101/",
-   "ad": false
-  },
-  {
-   "title": "Michael Saylor? \"Das Schlimmste, was Bitcoin passieren konnte\"",
-   "summary": "Bitcoin erlebt gerade einen schmerzhaften Winter. Warum Fondsmanager Moritz Hessel trotzdem investiert bleibt und Michael Saylor kritisiert. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798365600,
-   "url": "https://www.btc-echo.de/news/michael-saylor-das-schlimmste-was-bitcoin-passieren-konnte-242985/",
    "ad": false
   },
   {
@@ -65,22 +73,6 @@
    "source": "BTC-ECHO",
    "ts": 1798287351,
    "url": "https://www.btc-echo.de/news/krypto-reichtum-binance-grunder-cz-uberholt-bitcoin-erfinder-243080/",
-   "ad": false
-  },
-  {
-   "title": "Arthur Hayes: Bitcoin steigt auf 90.000 Dollar – dann folgt der nächste Krypto-Crash",
-   "summary": "Vorerst könnte der Bitcoin-Boden drin sein, meint Krypto-Veteran Arthur Hayes. Doch sein Ausblick auf das neue Handelsjahr 2027 ist nur kurzfristig optimistisch. Folgt nach der Erholung direkt der nächste Absturz? Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798278577,
-   "url": "https://www.btc-echo.de/news/arthur-hayes-bitcoin-steigt-auf-90-000-dollar-dann-der-crash-243077/",
-   "ad": false
-  },
-  {
-   "title": "Adam Back verrät: \"Ich kaufe Bitcoin bei diesem Kurs so schnell ich kann\"",
-   "summary": "Zuletzt mehrten sich die Gerüchte, dass Adam Back in Wahrheit Satoshi Nakomoto sei. Der Krypto-Veteran nimmt es gelassen – und kauft fleißig Bitcoin. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798268400,
-   "url": "https://www.btc-echo.de/news/ich-kaufe-bitcoin-bei-diesem-kurs-so-schnell-ich-kann-243074/",
    "ad": false
   }
  ]

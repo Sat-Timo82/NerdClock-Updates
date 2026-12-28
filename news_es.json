@@ -1,8 +1,48 @@
 {
- "updated": 1798421974,
+ "updated": 1798450891,
  "mode": "stichworte",
  "lang": "es",
  "items": [
+  {
+   "title": "Mt. Gox Breaks Months of Silence With $1.66 Billion Bitcoin Transfer",
+   "summary": "One address received $48 in Bitcoin. Just over 21 minutes later, it received $290 million. Five more addresses followed a similar pattern.",
+   "source": "Bitcoinist",
+   "ts": 1798449569,
+   "url": "https://bitcoinist.com/mt-gox-bitcoin-transfer-34358-btc/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Slides Below $48K After US Military Strikes Cuba",
+   "summary": "Bitcoin drops to $47,700 after Trump announces U.S. strike on Cuba's drone and missile program.",
+   "source": "Bitcoin.com News",
+   "ts": 1798448400,
+   "url": "https://news.bitcoin.com/crypto-news/bitcoin-slides-below-48k-after-us-military-strikes-cuba/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin's Biggest Corporate Holders in 2026: Who Bought, Who Sold and Who Held On",
+   "summary": "Explore the biggest corporate bitcoin holders of 2026, their accumulation strategies, major sell-offs and latest BTC holdings as of Dec. 21.",
+   "source": "Bitcoin.com News",
+   "ts": 1798441200,
+   "url": "https://news.bitcoin.com/featured/bitcoins-biggest-corporate-holders-2026-who-bought-sold-held-on/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+   "summary": "Bitcoin has fallen between Christmas and New Year's Eve in seven out of the past 10 years.",
+   "source": "Cointelegraph",
+   "ts": 1798428504,
+   "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss",
+   "ad": false
+  },
+  {
+   "title": "Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
+   "summary": "Crypto hackers didn't take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
+   "source": "Cointelegraph",
+   "ts": 1798422083,
+   "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_",
+   "ad": false
+  },
   {
    "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
    "summary": "Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI.",
@@ -28,14 +68,6 @@
    "ad": false
   },
   {
-   "title": "Bitcoin Has 176,000 Transactions Waiting. Why Does Priority Cost Just 18 Cents?",
-   "summary": "One Bitcoin node had 41 blocks of work waiting. A small transfer could still get ahead of much of the queue for pennies.",
-   "source": "Bitcoinist",
-   "ts": 1798396663,
-   "url": "https://bitcoinist.com/bitcoin-transaction-fees-mempool-backlog/",
-   "ad": false
-  },
-  {
    "title": "Bitcoin's Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target…",
    "summary": "Bitcoin and zcash rallied after Anthropic published Claude-authored cryptography research, but bitcoin gave back its gains as U.S. inflation hit 3.4%.",
    "source": "Bitcoin.com News",
@@ -49,14 +81,6 @@
    "source": "Cointelegraph",
    "ts": 1798372800,
    "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_p",
-   "ad": false
-  },
-  {
-   "title": "From $10K to $1.33 Million: The Wildest Bitcoin Price Predictions of 2026",
-   "summary": "From Samson Mow's $1.33 million forecast to Mike McGlone's $10,000 crash warning, bitcoin's brutal 2026 humbled prominent bulls and bears alike.",
-   "source": "Bitcoin.com News",
-   "ts": 1798326000,
-   "url": "https://news.bitcoin.com/price-predictions/from-10k-1-33-million-wildest-bitcoin-price-predictions-2026/",
    "ad": false
   }
  ]
