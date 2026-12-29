@@ -1,8 +1,16 @@
 {
- "updated": 1798490757,
+ "updated": 1798515462,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Bitcoin-Ausblick 2027: Diese Termine sollten Krypto-Anleger kennen",
+   "summary": "2026 brachte den Bärenmarkt, den der klassische Zyklus vorhergesagt hatte. Ob 2027 die Wende bringt, hängt womöglich an wenigen wichtigen Terminen in Berlin, Brüssel und Washington. Welche das sind und worauf es ankommt. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798513200,
+   "url": "https://www.btc-echo.de/news/krypto-ausblick-2027-steuer-fed-halving-die-wichtigsten-termine-242529/",
+   "ad": false
+  },
   {
    "title": "Bitcoin-Riese Strategy legt Kaufpause ein: Was Anleger jetzt wissen müssen",
    "summary": "Über Weihnachten verzichtet Michael Saylor auf weitere Bitcoin-Käufe. Knapp 243 Millionen US-Dollar investiert Strategy stattdessen in eigene Vorzugsaktien. Source: BTC-ECHO BTC-ECHO",
@@ -73,14 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1798354800,
    "url": "https://www.btc-echo.de/news/die-groesste-bitcoin-kaufchance-aller-zeiten-243090/",
-   "ad": false
-  },
-  {
-   "title": "Krypto-News: Bitcoin-Weihnachtsrallye, Haltefrist-Rettung und Coinbase-Drama",
-   "summary": "Der Bitcoin-Kurs steigt an Weihnachten über 50.000 US-Dollar, die Jahreshaltefrist scheint vorerst gerettet und Coinbase wird zum Opfer von Hackern – die Krypto-News der Woche. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798340400,
-   "url": "https://www.btc-echo.de/news/krypto-news-bitcoin-rallye-haltefrist-rettung-und-coinbase-hack-243087/",
    "ad": false
   }
  ]

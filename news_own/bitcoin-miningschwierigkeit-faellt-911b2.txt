@@ -1,0 +1,17 @@
+Bitcoin-Mining-Difficulty sinkt zum Jahresende
+
+Am 27. Dezember fiel die Bitcoin-Mining-Difficulty um 5,94 % auf 126,67 Billionen – der dritte Rückgang innerhalb von sechs Wochen. Da vor Jahresende keine weitere Anpassung möglich ist, dürfte sie 2026 rund 14,6 % unter dem Schlussstand von 2025 liegen. Damit endet eine Serie von 16 Jahren mit jährlichen Anstiegen; 14 von 26 Anpassungen senkten die Difficulty.
+
+Hashrate und nächste Anpassung
+
+Die Difficulty wird alle 2.016 Blocks angepasst, um die durchschnittliche Blockzeit bei etwa zehn Minuten zu halten. Die durchschnittliche Hashrate des Netzwerks lag bei 961 Exahashes pro Sekunde und damit 23 % unter ihrem Hoch von 2026. Da die jüngsten Blocks schneller als im Zieltempo gefunden werden, könnte die Difficulty Anfang Januar um 6,33 % steigen.
+
+Mining unter wirtschaftlichem und regulatorischem Druck
+
+Niedrigere Bitcoin-Preise setzen die Mining-Erlöse unter Druck. Einige börsennotierte Miner lenken Investitionen und Stromkapazitäten in Rechenzentren für KI und High-Performance-Computing um. Ein vorgeschlagener chinesischer Gesetzesentwurf könnte zudem den Begriff Krypto-Mining auf weitere Aktivitäten mit Mining-Geräten ausweiten.
+
+Bitcoin-Kurs unter Druck
+
+Bitcoin notierte nahe 48.500 US-Dollar, nachdem der Kurs zuvor auf 47.646 US-Dollar gefallen war. Im Jahresverlauf lag Bitcoin damit 45 % im Minus.
+
+Dein Bitcoin-Miner für zu Hause

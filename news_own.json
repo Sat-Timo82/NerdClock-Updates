@@ -1,7 +1,15 @@
 {
- "updated": 1798490757,
+ "updated": 1798515462,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "bitcoin-miningschwierigkeit-faellt-911b2",
+   "title": "Bitcoin-Mining-Difficulty fällt um 5,94 % – erster Jahresrückgang seit Beginn der…",
+   "summary": "Die Bitcoin-Mining-Difficulty sinkt 2026 erstmals im Jahresvergleich. Hashrate, Mining-Erlöse und ein möglicher Anstieg im Januar im Überblick.",
+   "ts": 1798494729,
+   "url": "https://nerdminer.de/blogs/news/bitcoin-miningschwierigkeit-faellt-2026-um-14-6-prozent",
+   "author": "Micah Zimmerman Deutsche Übersetzung…"
+  },
   {
    "id": "bitcoin-faellt-mehr-als-2-4-prozen-74665",
    "title": "Bitcoin verliert 2,4 %: US-Angriffe auf Kuba treiben den Dollar nach oben",
@@ -233,14 +241,6 @@
    "ts": 1797022918,
    "url": "https://nerdminer.de/blogs/news/quantenfester-bitcoin-konsens-erfordert-netzwerkkoordination",
    "author": "Patrick Green Deutsche Übersetzung…"
-  },
-  {
-   "id": "ledger-bitcoin-taproot-nutzer-soll-9441d",
-   "title": "Ledger-Nutzer mit Taproot-Wallets sollen Bitcoin-App dringend aktualisieren",
-   "summary": "Eine mögliche Ledger-Schwachstelle könnte Taproot-Private-Keys offenlegen. Nutzer sollen aktualisieren und ihre Bitcoin auf eine neue Seed übertragen.",
-   "ts": 1796978883,
-   "url": "https://nerdminer.de/blogs/news/ledger-bitcoin-taproot-nutzer-sollen-geraete-aktualisieren",
-   "author": "Yannic Fraebel"
   }
  ]
 }
