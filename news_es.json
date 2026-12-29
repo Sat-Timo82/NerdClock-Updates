@@ -1,8 +1,32 @@
 {
- "updated": 1798515462,
+ "updated": 1798546864,
  "mode": "stichworte",
  "lang": "es",
  "items": [
+  {
+   "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+   "summary": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
+   "source": "Cointelegraph",
+   "ts": 1798546314,
+   "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_i",
+   "ad": false
+  },
+  {
+   "title": "Strategy Skips Bitcoin Buys, Spends $242.6M on STRC Buyback",
+   "summary": "Strategy sells $300M in MSTR to buy back $242.6M in STRC with no BTC buys, sparking backlash.",
+   "source": "Bitcoin.com News",
+   "ts": 1798527600,
+   "url": "https://news.bitcoin.com/finance/strategy-skips-bitcoin-buys-spends-242-6m-on-strc-buyback/",
+   "ad": false
+  },
+  {
+   "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
+   "summary": "The law criminalizes illegal mining and unregistered mining infrastructure operations, with prison terms for aggravated offenses.",
+   "source": "The Block",
+   "ts": 1798519012,
+   "url": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+   "ad": false
+  },
   {
    "title": "Strategy Raised $300 Million and Didn't Buy a Single Bitcoin",
    "summary": "Strategy sold nearly 4.9 million common shares and bought back preferred stock. Its Bitcoin holdings stayed flat while Bitcoin per diluted share fell 1%.",
@@ -57,30 +81,6 @@
    "source": "Decrypt",
    "ts": 1798477081,
    "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
-   "ad": false
-  },
-  {
-   "title": "The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to…",
-   "summary": "From The Global Issue: Inside Soweto West, Kibera, where a decade-old trust network – not a killer app – made a Bitcoin circular economy survive. This post The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders first appeared on Bitcoin Magazine and is written by Ronnie…",
-   "source": "Bitcoin Magazine",
-   "ts": 1798477039,
-   "url": "https://bitcoinmagazine.com/print/the-global-issue-the-trust-protocol-how-kibera-is-building-a-bitcoin-economy-meant-to-outlive-its-founders",
-   "ad": false
-  },
-  {
-   "title": "Surprise of the Year 2026: 5 of Bitcoin and Crypto's Biggest Shocks",
-   "summary": "From AI-driven cryptographic fears and bitcoin's brutal collapse to a record-breaking exchange hack, 2026 upended some of the crypto industry's most deeply held assumptions.",
-   "source": "Bitcoin.com News",
-   "ts": 1798470000,
-   "url": "https://news.bitcoin.com/crypto-news/surprise-of-the-year-5-bitcoin-crypto-biggest-shocks-2026/",
-   "ad": false
-  },
-  {
-   "title": "Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC",
-   "summary": "Strive bought 94 bitcoin at an average of $48,344 between Dec. 19 and Dec. 24, lifting its holdings to 44,444 BTC, and sold $26.7 million of Class A stock. This post Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
-   "source": "Bitcoin Magazine",
-   "ts": 1798469878,
-   "url": "https://bitcoinmagazine.com/news/strive-asst-buys-94-bitcoin-at-48344",
    "ad": false
   }
  ]
