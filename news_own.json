@@ -1,7 +1,15 @@
 {
- "updated": 1798546864,
+ "updated": 1798575932,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "kasachstan-bitcoin-mining-national-115f8",
+   "title": "Kasachstan speist erstmals geschürfte Bitcoin in staatliche Krypto-Reserve ein",
+   "summary": "Kasachstan leitet erstmals geschürfte Bitcoin in seine nationale Krypto-Reserve. Zugleich sinkt der Anteil des Landes am globalen Mining.",
+   "ts": 1798551844,
+   "url": "https://nerdminer.de/blogs/news/kasachstan-bitcoin-mining-nationale-krypto-reserve",
+   "author": "Yannic Fraebel"
+  },
   {
    "id": "bitcoin-miningschwierigkeit-faellt-911b2",
    "title": "Bitcoin-Mining-Difficulty fällt um 5,94 % – erster Jahresrückgang seit Beginn der…",
@@ -233,14 +241,6 @@
    "ts": 1797113032,
    "url": "https://nerdminer.de/blogs/news/td-cowen-senkt-bitcoin-prognose-2027-um-35-prozent",
    "author": "Yannic Fraebel"
-  },
-  {
-   "id": "quantenfester-bitcoin-konsens-erfo-b9bf4",
-   "title": "Bitcoin-Upgrade gegen Quantencomputer: Code in Wochen, Konsens braucht länger",
-   "summary": "Ein quantenresistentes Bitcoin-Upgrade könnte schnell entwickelt sein. Die größere Hürde: Konsens und koordinierte Updates im Netzwerk.",
-   "ts": 1797022918,
-   "url": "https://nerdminer.de/blogs/news/quantenfester-bitcoin-konsens-erfordert-netzwerkkoordination",
-   "author": "Patrick Green Deutsche Übersetzung…"
   }
  ]
 }

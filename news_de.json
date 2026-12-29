@@ -1,8 +1,24 @@
 {
- "updated": 1798546864,
+ "updated": 1798575932,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Kasachstan: Erste Bitcoin aus strategischem Mining fließen in Staatsreserve",
+   "summary": "Kasachstan bestätigt erste Bitcoin-Zuflüsse in die staatliche Krypto-Reserve im Rahmen seines neuartigen Förderprogramms für Mining-Unternehmen.",
+   "source": "Blocktrainer",
+   "ts": 1798568841,
+   "url": "https://www.blocktrainer.de/blog/kasachstan-erste-bitcoin-aus-strategischem-mining-fliessen-in-staatsreserve",
+   "ad": false
+  },
+  {
+   "title": "Kasachstan füllt staatliche Krypto-Reserve mit selbst geschürften Bitcoin",
+   "summary": "Kasachstan tauscht günstigen Strom gegen Bitcoin. Private Miner sollen so zum Aufbau der staatlichen Krypto-Reserve beitragen. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798560570,
+   "url": "https://www.btc-echo.de/news/kasachstan-fuellt-staatliche-krypto-reserve-mit-selbst-geschuerften-bitcoin-243181/",
+   "ad": false
+  },
   {
    "title": "Bitcoin-Prognose 2027: Diesen BTC-Kurs erwarten die Experten",
    "summary": "Erlebt die größte Kryptowährung 2027 endlich das ersehnte Comeback? Drei Experten verraten, wie hoch der Bitcoin-Kurs steigen könnte und welche Risiken sie sehen. Source: BTC-ECHO BTC-ECHO",
@@ -65,22 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1798449588,
    "url": "https://www.btc-echo.de/news/bitcoin-mining-vor-historischem-jahresminus-bei-der-difficulty-243122/",
-   "ad": false
-  },
-  {
-   "title": "USA greifen Kuba an – Bitcoin rutscht auf 48.000 US-Dollar",
-   "summary": "Nach dem US-Angriff auf Kuba weitet der Krypto-Markt seine Verluste aus. Bitcoin stellt derweil einen historischen Negativrekord auf. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798442693,
-   "url": "https://www.btc-echo.de/news/bitcoin-unter-50-000-us-dollar-ein-historischer-negativrekord-243115/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin im Jahr 2140: Das ist die Prognose von Michael Saylor",
-   "summary": "Die Zeit zwischen den Jahren ist auch die Zeit der Bitcoin-Prognosen verschiedenster Experten für 2027. Michael Saylor geht einen großen Schritt weiter – und wagt den Ausblick in die ferne Zukunft des nächsten Jahrhunderts. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798432200,
-   "url": "https://www.btc-echo.de/news/bitcoin-im-jahr-2140-die-prognose-von-michael-saylor-243110/",
    "ad": false
   }
  ]
