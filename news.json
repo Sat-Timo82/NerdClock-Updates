@@ -1,8 +1,32 @@
 {
- "updated": 1798594407,
+ "updated": 1798619778,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Bitcoin vor dem Fed-Protokoll: Kommt die nächste Zinserhöhung im Januar?",
+   "summary": "Während Zcash zweistellig zulegt, droht Bitcoin ein historisch schwacher Jahresabschluss. Heute Abend meldet sich noch einmal die Fed zu Wort. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798613792,
+   "url": "https://www.btc-echo.de/news/bitcoin-vor-dem-fed-protokoll-kommt-die-naechste-zinserhoehung-im-januar-243198/",
+   "ad": false
+  },
+  {
+   "title": "Putin unterschreibt Mining-Gesetz: Ab Januar drohen bis zu fünf Jahre Haft",
+   "summary": "Vergangene Woche stimmte das Parlament zu, jetzt hat auch Putin unterschrieben. Für Russlands Miner wird die Zeit knapp. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798601400,
+   "url": "https://www.btc-echo.de/news/putin-unterschreibt-mining-gesetz-ab-januar-drohen-bis-zu-fuenf-jahre-haft-243193/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin-Prognose 2027: Bodenbildung oder neuer Bullrun? Das sagen Analysten",
+   "summary": "100.000 US-Dollar oder Absturz auf 10.000? Bei Bitcoin gehen die Prognosen für 2027 weit auseinander. Worauf es im neuen Jahr ankommt. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798599600,
+   "url": "https://www.btc-echo.de/news/bitcoin-prognose-2027-bodenbildung-oder-neuer-bullrun-242973/",
+   "ad": false
+  },
   {
    "title": "Kasachstan: Erste Bitcoin aus strategischem Mining fließen in Staatsreserve",
    "summary": "Kasachstan bestätigt erste Bitcoin-Zuflüsse in die staatliche Krypto-Reserve im Rahmen seines neuartigen Förderprogramms für Mining-Unternehmen.",
@@ -17,14 +41,6 @@
    "source": "BTC-ECHO",
    "ts": 1798560570,
    "url": "https://www.btc-echo.de/news/kasachstan-fuellt-staatliche-krypto-reserve-mit-selbst-geschuerften-bitcoin-243181/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Prognose 2027: Diesen BTC-Kurs erwarten die Experten",
-   "summary": "Erlebt die größte Kryptowährung 2027 endlich das ersehnte Comeback? Drei Experten verraten, wie hoch der Bitcoin-Kurs steigen könnte und welche Risiken sie sehen. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798538400,
-   "url": "https://www.btc-echo.de/news/bitcoin-prognose-2027-wie-hoch-steigt-der-btc-kurs-243108/",
    "ad": false
   },
   {
@@ -65,22 +81,6 @@
    "source": "Blocktrainer",
    "ts": 1798460809,
    "url": "https://www.blocktrainer.de/blog/usa-mit-praezisionsschlag-gegen-kuba-geopolitische-spannungen-belasten-bitcoin-kurs",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin kaufen im Bärenmarkt? 3 Gründe, die klar dagegen sprechen",
-   "summary": "Ein Bitcoin-Einstieg scheint derzeit besonders attraktiv. Aber nicht jeder sollte jetzt zugreifen. Diese drei Gründe sprechen gegen einen Kauf. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798452000,
-   "url": "https://www.btc-echo.de/news/bitcoin-kaufen-drei-gruende-die-dagegen-sprechen-243105/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Mining vor historischem Jahresminus bei der Difficulty",
-   "summary": "Fallende Kurse und steigende Betriebskosten setzen Bitcoin-Minern zunehmend zu. Zum Jahresende zeichnet sich nun ein Novum in der Geschichte des Bitcoin-Netzwerks ab. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798449588,
-   "url": "https://www.btc-echo.de/news/bitcoin-mining-vor-historischem-jahresminus-bei-der-difficulty-243122/",
    "ad": false
   }
  ]

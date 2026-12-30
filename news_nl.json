@@ -1,5 +1,5 @@
 {
- "updated": 1798594407,
+ "updated": 1798619778,
  "mode": "stichworte",
  "lang": "nl",
  "items": [
@@ -60,14 +60,6 @@
    "ad": false
   },
   {
-   "title": "$8 Billion in Bitcoin Trades and Buyers Are Back to Square One",
-   "summary": "A week of Bitcoin trading left early buyers close to even and Christmas buyers down about $1,006 per coin.",
-   "source": "Bitcoinist",
-   "ts": 1798554427,
-   "url": "https://bitcoinist.com/bitcoin-price-48288-rally/",
-   "ad": false
-  },
-  {
    "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
    "summary": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.",
    "source": "Cointelegraph",
@@ -81,6 +73,14 @@
    "source": "Bitcoin Magazine",
    "ts": 1798551900,
    "url": "https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min",
+   "ad": false
+  },
+  {
+   "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+   "summary": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
+   "source": "Cointelegraph",
+   "ts": 1798546314,
+   "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_i",
    "ad": false
   }
  ]
