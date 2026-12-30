@@ -1,8 +1,24 @@
 {
- "updated": 1798652629,
+ "updated": 1798669586,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Bitcoin-Prognose: Kann der Kurs seine Erholung fortsetzen?",
+   "summary": "Bitcoin (BTC) versucht, die Schwäche vom Monatsanfang abzuschütteln. Die nun wichtigen Kursmarken verrät die neuste charttechnische Kursanalyse. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798653600,
+   "url": "https://www.btc-echo.de/news/bitcoin-prognose-kann-der-kurs-seine-erholung-fortsetzen-243226/",
+   "ad": false
+  },
+  {
+   "title": "Mining-Difficulty des Bitcoin-Netzwerks verzeichnet erstmals einen Jahresrückgang",
+   "summary": "Die Bitcoin-Mining-Difficulty sinkt 2026 erstmals auf Jahressicht. Ein Rückblick auf wirtschaftliche Herausforderungen, KI-Boom und neue Perspektiven.",
+   "source": "Blocktrainer",
+   "ts": 1798652560,
+   "url": "https://www.blocktrainer.de/blog/mining-difficulty-des-bitcoin-netzwerks-verzeichnet-erstmals-einen-jahresrueckgang",
+   "ad": false
+  },
   {
    "title": "Eigenheim statt Bitcoin? Was an der Anekdote wirklich dran ist",
    "summary": "Ein Student kauft 2009 für 24 US-Dollar 5.000 Bitcoin und vergisst sie. Was er damit gemacht hat und wie viel sie heute wert wären. Source: BTC-ECHO BTC-ECHO",
@@ -65,22 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1798599600,
    "url": "https://www.btc-echo.de/news/bitcoin-prognose-2027-bodenbildung-oder-neuer-bullrun-242973/",
-   "ad": false
-  },
-  {
-   "title": "Kasachstan: Erste Bitcoin aus strategischem Mining fließen in Staatsreserve",
-   "summary": "Kasachstan bestätigt erste Bitcoin-Zuflüsse in die staatliche Krypto-Reserve im Rahmen seines neuartigen Förderprogramms für Mining-Unternehmen.",
-   "source": "Blocktrainer",
-   "ts": 1798568841,
-   "url": "https://www.blocktrainer.de/blog/kasachstan-erste-bitcoin-aus-strategischem-mining-fliessen-in-staatsreserve",
-   "ad": false
-  },
-  {
-   "title": "Kasachstan füllt staatliche Krypto-Reserve mit selbst geschürften Bitcoin",
-   "summary": "Kasachstan tauscht günstigen Strom gegen Bitcoin. Private Miner sollen so zum Aufbau der staatlichen Krypto-Reserve beitragen. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798560570,
-   "url": "https://www.btc-echo.de/news/kasachstan-fuellt-staatliche-krypto-reserve-mit-selbst-geschuerften-bitcoin-243181/",
    "ad": false
   }
  ]
