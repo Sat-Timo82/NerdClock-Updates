@@ -1,8 +1,72 @@
 {
- "updated": 1798619778,
+ "updated": 1798652629,
  "mode": "stichworte",
  "lang": "it",
  "items": [
+  {
+   "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+   "summary": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
+   "source": "Cointelegraph",
+   "ts": 1798647692,
+   "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=",
+   "ad": false
+  },
+  {
+   "title": "Satoshi's estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director…",
+   "summary": "A Coinbase executive has released his findings on the Bitcoin creator's early mining activity, inviting independent examination of the data.",
+   "source": "The Block",
+   "ts": 1798641971,
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-4580",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom",
+   "summary": "The bitcoin price traded near $48,600 Wednesday morning after an overnight bounce from $47,640.41, leaving bitcoin 44.5% lower for 2026 after a December sell-off driven by cryptography fears. This post Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom first appeared on Bitcoin Magazine…",
+   "source": "Bitcoin Magazine",
+   "ts": 1798639021,
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600",
+   "ad": false
+  },
+  {
+   "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+   "summary": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down",
+   "source": "Cointelegraph",
+   "ts": 1798635780,
+   "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Survives 'Going to Zero' Fears as Strategist Calls the Bottom",
+   "summary": "A market strategist argues that bitcoin has found a bottom as selling pressure fades. He points to the market's ability to withstand talk of bitcoin going to zero and compares the sell-off with two previous downturns.",
+   "source": "Bitcoin.com News",
+   "ts": 1798635600,
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-survives-going-to-zero-fears-as-strategist-calls-the-bottom/",
+   "ad": false
+  },
+  {
+   "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+   "summary": "Coinbase director Conor Grogan analyzed Bitcoin's earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
+   "source": "Cointelegraph",
+   "ts": 1798631063,
+   "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "ad": false
+  },
+  {
+   "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+   "summary": "Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but certain to post their first year of net outflows.",
+   "source": "Decrypt",
+   "ts": 1798628463,
+   "url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
+   "ad": false
+  },
+  {
+   "title": "Why Solo Bitcoin Miners Kept Beating Astronomical Odds in 2026",
+   "summary": "Bitcoin's solo mining lottery delivered millions in 2026. Explore unlikely block discoveries, $150 mining machines, and profitability heading into 2027.",
+   "source": "Bitcoin.com News",
+   "ts": 1798628400,
+   "url": "https://news.bitcoin.com/featured/why-solo-bitcoin-miners-kept-beating-astronomical-odds-2026/",
+   "ad": false
+  },
   {
    "title": "Casascius Peeling Spree Intensifies as One Holder Redeems 1,012 BTC",
    "summary": "Galaxy Research links 103 Casascius redemptions containing 1,012 BTC to a suspected single holder as December's peeling spree intensifies.",
@@ -17,70 +81,6 @@
    "source": "Cointelegraph",
    "ts": 1798582363,
    "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_p",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Supply Aged 6 to 12 Months Fell by 585,000 BTC. Was It Sold?",
-   "summary": "The supply of bitcoin last moved six to 12 months ago fell 28.5%. On December 28, wallets still moved twice as much from that group as they did a month earlier.",
-   "source": "Bitcoinist",
-   "ts": 1798573918,
-   "url": "https://bitcoinist.com/bitcoin-supply-585000-btc/",
-   "ad": false
-  },
-  {
-   "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
-   "summary": "Under Kazakhstan's new \"strategic mining\" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state–deepening the country's year-long push to build a national crypto reserve.",
-   "source": "Decrypt",
-   "ts": 1798571763,
-   "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
-   "ad": false
-  },
-  {
-   "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-   "summary": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
-   "source": "Cointelegraph",
-   "ts": 1798566109,
-   "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss_tag_bitcoin",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-   "summary": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
-   "source": "Cointelegraph",
-   "ts": 1798563151,
-   "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign",
-   "ad": false
-  },
-  {
-   "title": "How Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed…",
-   "summary": "SALT Lending compares bitcoin-backed loans with SBA loans on funding speed, credit checks, rates, terms and risk, noting that each option carries trade-offs. This post How Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk first appeared on Bitcoin Magazine and is written by…",
-   "source": "Bitcoin Magazine",
-   "ts": 1798554600,
-   "url": "https://bitcoinmagazine.com/business/how-bitcoin-backed-loans-and-sba-loans",
-   "ad": false
-  },
-  {
-   "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-   "summary": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.",
-   "source": "Cointelegraph",
-   "ts": 1798552005,
-   "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_p",
-   "ad": false
-  },
-  {
-   "title": "Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to…",
-   "summary": "Putin signed a law on Dec. 28 setting criminal penalties for unregistered crypto miners and mining infrastructure operators, with an effective date of Jan. 7, 2027. This post Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years first appeared on Bitcoin Magazine and is written…",
-   "source": "Bitcoin Magazine",
-   "ts": 1798551900,
-   "url": "https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min",
-   "ad": false
-  },
-  {
-   "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
-   "summary": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
-   "source": "Cointelegraph",
-   "ts": 1798546314,
-   "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_i",
    "ad": false
   }
  ]

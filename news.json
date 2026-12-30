@@ -1,8 +1,48 @@
 {
- "updated": 1798619778,
+ "updated": 1798652629,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Eigenheim statt Bitcoin? Was an der Anekdote wirklich dran ist",
+   "summary": "Ein Student kauft 2009 für 24 US-Dollar 5.000 Bitcoin und vergisst sie. Was er damit gemacht hat und wie viel sie heute wert wären. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798650603,
+   "url": "https://www.btc-echo.de/news/eigenheim-statt-bitcoin-was-an-der-anekdote-wirklich-dran-ist-243247/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin ETFs ziehen zum Jahresende nochmal an: Guter Start für 2027?",
+   "summary": "Zum Jahresende fließt wieder Geld in die Bitcoin ETFs. Für 2026 steht trotzdem ein Minus, doch unter der Oberfläche sieht es besser aus, als die Bilanz vermuten lässt. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798646400,
+   "url": "https://www.btc-echo.de/news/bitcoin-etfs-ziehen-zum-jahresende-nochmal-an-guter-start-fuer-2027-243168/",
+   "ad": false
+  },
+  {
+   "title": "Gerüchteküche auf X: Bitcoin aus der PlayStation 3?",
+   "summary": "Satoshi Nakamoto soll Bitcoin mit einer PlayStation 3 gemined haben. Was steckt hinter dem Gerücht und wie reich ist er wirklich? Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798640391,
+   "url": "https://www.btc-echo.de/news/geruechtekueche-auf-x-bitcoin-aus-der-playstation-3-243238/",
+   "ad": false
+  },
+  {
+   "title": "Neue Erkenntnisse zum Bitcoin-Erfinder: Satoshi offenbar 1 Milliarde US-Dollar reicher als…",
+   "summary": "Satoshi Nakamoto könnte über 20.000 Bitcoin mehr besitzen als bislang angenommen. Neue Erkenntnisse befeuern zudem Spekulationen über Mining mit der PlayStation 3.",
+   "source": "Blocktrainer",
+   "ts": 1798631410,
+   "url": "https://www.blocktrainer.de/blog/satoshi-offenbar-1-milliarde-us-dollar-reicher-als-gedacht",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin im Alltag: Metaplanet steigt bei Fintech ein und plant eine Kreditkarte",
+   "summary": "Bislang machte Metaplanet vor allem mit seinen milliardenschweren Bitcoin-Käufen auf sich aufmerksam. Nun steigt das Unternehmen ins Kreditkartengeschäft ein. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798621200,
+   "url": "https://www.btc-echo.de/news/bitcoin-im-alltag-metaplanet-steigt-bei-fintech-ein-und-plant-eine-kreditkarte-243201/",
+   "ad": false
+  },
   {
    "title": "Bitcoin vor dem Fed-Protokoll: Kommt die nächste Zinserhöhung im Januar?",
    "summary": "Während Zcash zweistellig zulegt, droht Bitcoin ein historisch schwacher Jahresabschluss. Heute Abend meldet sich noch einmal die Fed zu Wort. Source: BTC-ECHO BTC-ECHO",
@@ -41,46 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1798560570,
    "url": "https://www.btc-echo.de/news/kasachstan-fuellt-staatliche-krypto-reserve-mit-selbst-geschuerften-bitcoin-243181/",
-   "ad": false
-  },
-  {
-   "title": "Neue Bitcoin-Adressen sollen vor Quantenangriffen schützen",
-   "summary": "Ein neuer Adresstyp soll Bitcoin vor potenziellen Quantenangriffen schützen. Ein Entwickler hat nun erste Tests für Hardware-Wallets durchgeführt. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798531727,
-   "url": "https://www.btc-echo.de/news/neue-bitcoin-adressen-sollen-vor-quantenangriffen-schuetzen-243155/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin zieht zum Jahresende noch einmal an",
-   "summary": "Der Krypto-Markt erholt sich von den gestrigen Verlusten. Bei Bitcoin nähert sich die Marktkapitalisierung wieder der Billionenmarke. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798528852,
-   "url": "https://www.btc-echo.de/news/bitcoin-zieht-zum-jahresende-noch-einmal-an-243153/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Ausblick 2027: Diese Termine sollten Krypto-Anleger kennen",
-   "summary": "2026 brachte den Bärenmarkt, den der klassische Zyklus vorhergesagt hatte. Ob 2027 die Wende bringt, hängt womöglich an wenigen wichtigen Terminen in Berlin, Brüssel und Washington. Welche das sind und worauf es ankommt. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798513200,
-   "url": "https://www.btc-echo.de/news/krypto-ausblick-2027-steuer-fed-halving-die-wichtigsten-termine-242529/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Riese Strategy legt Kaufpause ein: Was Anleger jetzt wissen müssen",
-   "summary": "Über Weihnachten verzichtet Michael Saylor auf weitere Bitcoin-Käufe. Knapp 243 Millionen US-Dollar investiert Strategy stattdessen in eigene Vorzugsaktien. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798473720,
-   "url": "https://www.btc-echo.de/news/bitcoin-riese-strategy-legt-kaufpause-ein-was-anleger-jetzt-wissen-muessen-243142/",
-   "ad": false
-  },
-  {
-   "title": "USA mit \"Präzisionsschlag\" gegen Kuba: Geopolitische Spannungen belasten Bitcoin-Kurs",
-   "summary": "Die USA haben einen Präzisionsschlag gegen Kuba durchgeführt. Nach der jüngsten Erholung über 50.000 US-Dollar ist der Bitcoin-Kurs wieder um mehr als 5 % gefallen.",
-   "source": "Blocktrainer",
-   "ts": 1798460809,
-   "url": "https://www.blocktrainer.de/blog/usa-mit-praezisionsschlag-gegen-kuba-geopolitische-spannungen-belasten-bitcoin-kurs",
    "ad": false
   }
  ]
