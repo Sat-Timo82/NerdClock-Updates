@@ -1,8 +1,24 @@
 {
- "updated": 1798575932,
+ "updated": 1798594407,
  "mode": "stichworte",
  "lang": "it",
  "items": [
+  {
+   "title": "Casascius Peeling Spree Intensifies as One Holder Redeems 1,012 BTC",
+   "summary": "Galaxy Research links 103 Casascius redemptions containing 1,012 BTC to a suspected single holder as December's peeling spree intensifies.",
+   "source": "Bitcoin.com News",
+   "ts": 1798592400,
+   "url": "https://news.bitcoin.com/featured/casascius-peeling-spree-intensifies-as-one-holder-redeems-1-012-btc/",
+   "ad": false
+  },
+  {
+   "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+   "summary": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
+   "source": "Cointelegraph",
+   "ts": 1798582363,
+   "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_p",
+   "ad": false
+  },
   {
    "title": "Bitcoin Supply Aged 6 to 12 Months Fell by 585,000 BTC. Was It Sold?",
    "summary": "The supply of bitcoin last moved six to 12 months ago fell 28.5%. On December 28, wallets still moved twice as much from that group as they did a month earlier.",
@@ -65,22 +81,6 @@
    "source": "Bitcoin Magazine",
    "ts": 1798551900,
    "url": "https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min",
-   "ad": false
-  },
-  {
-   "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
-   "summary": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
-   "source": "Cointelegraph",
-   "ts": 1798546314,
-   "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_i",
-   "ad": false
-  },
-  {
-   "title": "Strategy Skips Bitcoin Buys, Spends $242.6M on STRC Buyback",
-   "summary": "Strategy sells $300M in MSTR to buy back $242.6M in STRC with no BTC buys, sparking backlash.",
-   "source": "Bitcoin.com News",
-   "ts": 1798527600,
-   "url": "https://news.bitcoin.com/finance/strategy-skips-bitcoin-buys-spends-242-6m-on-strc-buyback/",
    "ad": false
   }
  ]
