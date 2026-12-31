@@ -1,8 +1,40 @@
 {
- "updated": 1798669586,
+ "updated": 1798686099,
  "mode": "stichworte",
  "lang": "it",
  "items": [
+  {
+   "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+   "summary": "Bitcoin's early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+   "source": "Cointelegraph",
+   "ts": 1798683245,
+   "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaig",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
+   "summary": "The bitcoin price surged to $49,946.35 on Wednesday evening, up 3.8% from its early-afternoon low, even as Fed minutes signaled more rate hikes and crypto stocks closed lower. This post Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+   "source": "Bitcoin Magazine",
+   "ts": 1798670185,
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
+   "ad": false
+  },
+  {
+   "title": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
+   "summary": "Waystone and the rival Hashstone proposal now share the same basic approach to a new bitcoin output type after the Waystone team agreed to allow standalone secp256k1, though the post-quantum upgrade remains a set of draft BIPs with no activation details. This post Waystone Compromise Brings Bitcoin Developers Closer to…",
+   "source": "Bitcoin Magazine",
+   "ts": 1798670073,
+   "url": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
+   "ad": false
+  },
+  {
+   "title": "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin's",
+   "summary": "The NSA and four other U.S. government offices urged companies to speed up their move to post-quantum cryptography, flagging categories that include the elliptic curve behind bitcoin's signatures. This post NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin's first appeared on Bitcoin Magazine and is…",
+   "source": "Bitcoin Magazine",
+   "ts": 1798669959,
+   "url": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration",
+   "ad": false
+  },
   {
    "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
    "summary": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
@@ -49,38 +81,6 @@
    "source": "Cointelegraph",
    "ts": 1798631063,
    "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "ad": false
-  },
-  {
-   "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
-   "summary": "Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but certain to post their first year of net outflows.",
-   "source": "Decrypt",
-   "ts": 1798628463,
-   "url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
-   "ad": false
-  },
-  {
-   "title": "Why Solo Bitcoin Miners Kept Beating Astronomical Odds in 2026",
-   "summary": "Bitcoin's solo mining lottery delivered millions in 2026. Explore unlikely block discoveries, $150 mining machines, and profitability heading into 2027.",
-   "source": "Bitcoin.com News",
-   "ts": 1798628400,
-   "url": "https://news.bitcoin.com/featured/why-solo-bitcoin-miners-kept-beating-astronomical-odds-2026/",
-   "ad": false
-  },
-  {
-   "title": "Casascius Peeling Spree Intensifies as One Holder Redeems 1,012 BTC",
-   "summary": "Galaxy Research links 103 Casascius redemptions containing 1,012 BTC to a suspected single holder as December's peeling spree intensifies.",
-   "source": "Bitcoin.com News",
-   "ts": 1798592400,
-   "url": "https://news.bitcoin.com/featured/casascius-peeling-spree-intensifies-as-one-holder-redeems-1-012-btc/",
-   "ad": false
-  },
-  {
-   "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-   "summary": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
-   "source": "Cointelegraph",
-   "ts": 1798582363,
-   "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_p",
    "ad": false
   }
  ]

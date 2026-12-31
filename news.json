@@ -1,8 +1,16 @@
 {
- "updated": 1798669586,
+ "updated": 1798686099,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "US-Behörden konkretisieren Kryptografie-Warnung – Bitcoin-Upgrade nimmt Gestalt an",
+   "summary": "US-Behörden liefern Details zu den von KI-Durchbrüchen betroffenen kryptografischen Verfahren. Fast zeitgleich erzielen Bitcoin-Entwickler wichtige Fortschritte beim geplanten Post-Quanten-Upgrade.",
+   "source": "Blocktrainer",
+   "ts": 1798673914,
+   "url": "https://www.blocktrainer.de/blog/us-regierung-konkretisiert-kryptografie-warnung-bitcoin-upgrade-nimmt-gestalt-an",
+   "ad": false
+  },
   {
    "title": "Bitcoin-Prognose: Kann der Kurs seine Erholung fortsetzen?",
    "summary": "Bitcoin (BTC) versucht, die Schwäche vom Monatsanfang abzuschütteln. Die nun wichtigen Kursmarken verrät die neuste charttechnische Kursanalyse. Source: BTC-ECHO BTC-ECHO",
@@ -73,14 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1798601400,
    "url": "https://www.btc-echo.de/news/putin-unterschreibt-mining-gesetz-ab-januar-drohen-bis-zu-fuenf-jahre-haft-243193/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Prognose 2027: Bodenbildung oder neuer Bullrun? Das sagen Analysten",
-   "summary": "100.000 US-Dollar oder Absturz auf 10.000? Bei Bitcoin gehen die Prognosen für 2027 weit auseinander. Worauf es im neuen Jahr ankommt. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798599600,
-   "url": "https://www.btc-echo.de/news/bitcoin-prognose-2027-bodenbildung-oder-neuer-bullrun-242973/",
    "ad": false
   }
  ]
