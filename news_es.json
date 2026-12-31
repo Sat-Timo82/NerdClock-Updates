@@ -1,8 +1,40 @@
 {
- "updated": 1798686099,
+ "updated": 1798713493,
  "mode": "stichworte",
  "lang": "es",
  "items": [
+  {
+   "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+   "summary": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
+   "source": "Cointelegraph",
+   "ts": 1798712750,
+   "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_par",
+   "ad": false
+  },
+  {
+   "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion…",
+   "summary": "The North Korean man allegedly took part in an organized online fraud scheme targeting American and Canadian nationals.",
+   "source": "The Block",
+   "ts": 1798708415,
+   "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+   "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
+   "source": "Cointelegraph",
+   "ts": 1798706309,
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inb",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+   "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
+   "source": "Cointelegraph",
+   "ts": 1798693747,
+   "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campai",
+   "ad": false
+  },
   {
    "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
    "summary": "Bitcoin's early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
@@ -17,14 +49,6 @@
    "source": "Bitcoin Magazine",
    "ts": 1798670185,
    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
-   "ad": false
-  },
-  {
-   "title": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
-   "summary": "Waystone and the rival Hashstone proposal now share the same basic approach to a new bitcoin output type after the Waystone team agreed to allow standalone secp256k1, though the post-quantum upgrade remains a set of draft BIPs with no activation details. This post Waystone Compromise Brings Bitcoin Developers Closer to…",
-   "source": "Bitcoin Magazine",
-   "ts": 1798670073,
-   "url": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
    "ad": false
   },
   {
@@ -57,30 +81,6 @@
    "source": "Bitcoin Magazine",
    "ts": 1798639021,
    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600",
-   "ad": false
-  },
-  {
-   "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-   "summary": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down",
-   "source": "Cointelegraph",
-   "ts": 1798635780,
-   "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Survives 'Going to Zero' Fears as Strategist Calls the Bottom",
-   "summary": "A market strategist argues that bitcoin has found a bottom as selling pressure fades. He points to the market's ability to withstand talk of bitcoin going to zero and compares the sell-off with two previous downturns.",
-   "source": "Bitcoin.com News",
-   "ts": 1798635600,
-   "url": "https://news.bitcoin.com/market-updates/bitcoin-survives-going-to-zero-fears-as-strategist-calls-the-bottom/",
-   "ad": false
-  },
-  {
-   "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-   "summary": "Coinbase director Conor Grogan analyzed Bitcoin's earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
-   "source": "Cointelegraph",
-   "ts": 1798631063,
-   "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
    "ad": false
   }
  ]

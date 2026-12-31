@@ -1,8 +1,32 @@
 {
- "updated": 1798686099,
+ "updated": 1798713493,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Bitcoin-Steuer ab 2027: Kippt der Stichtag doch noch?",
+   "summary": "Ab morgen greift der Stichtag aus dem Entwurf zur Abschaffung der Bitcoin-Haltefrist, beschlossen ist aber nichts. Frank Schäffler erklärt, wo das Gesetz noch scheitern kann und warum er den Stichtag für rechtlich angreifbar hält. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798711200,
+   "url": "https://www.btc-echo.de/news/das-raet-frank-schaeffler-bitcoin-anlegern-wegen-der-steuer-243184/",
+   "ad": false
+  },
+  {
+   "title": "Hat Bitcoin seinen Boden gefunden? BTC-Kurs steigt über 50.000 US-Dollar",
+   "summary": "So viele offene Bitcoin-Futures gab es zuletzt im Oktober 2025. Die US-Notenbank stellt derweil weitere Zinserhöhungen in Aussicht. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798700655,
+   "url": "https://www.btc-echo.de/news/hat-bitcoin-seinen-baerenmarktboden-bereits-gefunden-243255/",
+   "ad": false
+  },
+  {
+   "title": "Nur 10 bis 15 Prozent in Bitcoin? So würde Benjamin Cowen investieren",
+   "summary": "Krypto-Analyst Benjamin Cowen steckt deutlich mehr Geld in Aktien als in Krypto. Wie viel Prozent sollte Bitcoin im Portfolio ausmachen? Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798687800,
+   "url": "https://www.btc-echo.de/news/nur-10-bis-15-prozent-in-bitcoin-so-wuerde-benjamin-cowen-investieren-243240/",
+   "ad": false
+  },
   {
    "title": "US-Behörden konkretisieren Kryptografie-Warnung – Bitcoin-Upgrade nimmt Gestalt an",
    "summary": "US-Behörden liefern Details zu den von KI-Durchbrüchen betroffenen kryptografischen Verfahren. Fast zeitgleich erzielen Bitcoin-Entwickler wichtige Fortschritte beim geplanten Post-Quanten-Upgrade.",
@@ -57,30 +81,6 @@
    "source": "Blocktrainer",
    "ts": 1798631410,
    "url": "https://www.blocktrainer.de/blog/satoshi-offenbar-1-milliarde-us-dollar-reicher-als-gedacht",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin im Alltag: Metaplanet steigt bei Fintech ein und plant eine Kreditkarte",
-   "summary": "Bislang machte Metaplanet vor allem mit seinen milliardenschweren Bitcoin-Käufen auf sich aufmerksam. Nun steigt das Unternehmen ins Kreditkartengeschäft ein. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798621200,
-   "url": "https://www.btc-echo.de/news/bitcoin-im-alltag-metaplanet-steigt-bei-fintech-ein-und-plant-eine-kreditkarte-243201/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin vor dem Fed-Protokoll: Kommt die nächste Zinserhöhung im Januar?",
-   "summary": "Während Zcash zweistellig zulegt, droht Bitcoin ein historisch schwacher Jahresabschluss. Heute Abend meldet sich noch einmal die Fed zu Wort. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798613792,
-   "url": "https://www.btc-echo.de/news/bitcoin-vor-dem-fed-protokoll-kommt-die-naechste-zinserhoehung-im-januar-243198/",
-   "ad": false
-  },
-  {
-   "title": "Putin unterschreibt Mining-Gesetz: Ab Januar drohen bis zu fünf Jahre Haft",
-   "summary": "Vergangene Woche stimmte das Parlament zu, jetzt hat auch Putin unterschrieben. Für Russlands Miner wird die Zeit knapp. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798601400,
-   "url": "https://www.btc-echo.de/news/putin-unterschreibt-mining-gesetz-ab-januar-drohen-bis-zu-fuenf-jahre-haft-243193/",
    "ad": false
   }
  ]
