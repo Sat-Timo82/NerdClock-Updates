@@ -1,0 +1,16 @@
+{
+  "name": "Giga-Nerd-Miner 2,8 Zoll (180° gedreht)",
+  "version": "1.8.3 Nerdminer.de (Beta, ~345 KH/s)",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "nerdminer-28-giga-180.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
