@@ -1,0 +1,13 @@
+Bitcoin soll secp256k1 optional behalten
+
+Bitcoin-Core-Entwickler Matt Corallo spricht sich dafür aus, die elliptische Kurve secp256k1 als optionale Signaturmethode beizubehalten. Damit reagiert er auf eine Warnung von fünf US-Behörden, darunter die NSA, die einen schnellen Abschied von bestimmten 256-Bit-Kurven empfohlen hatten.
+
+Wallet-Sicherheit und Protokoll-Flexibilität
+
+Corallo sieht Risiken darin, wenn neue Wallets ausschließlich auf 256-Bit-Elliptic-Curve-Kryptografie setzen. Gleichzeitig sollte Bitcoin seiner Ansicht nach flexibel bleiben und über das vorgeschlagene Pay-to-Merkle-Root-Format (P2MR) weiterhin eine secp256k1-only-Option anbieten.
+
+Waystone und Hashstone im Wettbewerb
+
+Das überarbeitete Waystone-Design erlaubt P2MR-Nutzern, allein secp256k1 zu verwenden, statt für jeden Spending Path eine stärkere Signatur zu verlangen. Kritiker wollen den effizienten Bitcoin-Standard ebenfalls zugänglich halten und zugleich stärkere Alternativen ermöglichen – ein Ansatz, der auch die konkurrierende Hashstone-Initiative vorantrieb.
+
+Dein Bitcoin-Miner für zu Hause

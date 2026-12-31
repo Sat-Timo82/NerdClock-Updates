@@ -1,8 +1,16 @@
 {
- "updated": 1798713493,
+ "updated": 1798742294,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Pleiten, Pech und Pannen: So lief 2026 für Bitcoin und Co.",
+   "summary": "Selbst hartgesottene Bitcoin-Anleger brauchten in diesem Jahr starke Nerven. Das waren die High- und Lowlights am Krypto-Markt 2026. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798740000,
+   "url": "https://www.btc-echo.de/news/bitcoin-rueckblick-2026-243241/",
+   "ad": false
+  },
   {
    "title": "Bitcoin-Steuer ab 2027: Kippt der Stichtag doch noch?",
    "summary": "Ab morgen greift der Stichtag aus dem Entwurf zur Abschaffung der Bitcoin-Haltefrist, beschlossen ist aber nichts. Frank Schäffler erklärt, wo das Gesetz noch scheitern kann und warum er den Stichtag für rechtlich angreifbar hält. Source: BTC-ECHO BTC-ECHO",
@@ -73,14 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1798640391,
    "url": "https://www.btc-echo.de/news/geruechtekueche-auf-x-bitcoin-aus-der-playstation-3-243238/",
-   "ad": false
-  },
-  {
-   "title": "Neue Erkenntnisse zum Bitcoin-Erfinder: Satoshi offenbar 1 Milliarde US-Dollar reicher als…",
-   "summary": "Satoshi Nakamoto könnte über 20.000 Bitcoin mehr besitzen als bislang angenommen. Neue Erkenntnisse befeuern zudem Spekulationen über Mining mit der PlayStation 3.",
-   "source": "Blocktrainer",
-   "ts": 1798631410,
-   "url": "https://www.blocktrainer.de/blog/satoshi-offenbar-1-milliarde-us-dollar-reicher-als-gedacht",
    "ad": false
   }
  ]

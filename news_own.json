@@ -1,7 +1,15 @@
 {
- "updated": 1798713493,
+ "updated": 1798742294,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "matt-corallo-waystone-secp256k1-op-8c010",
+   "title": "Bitcoin-Entwickler verteidigt secp256k1 trotz NSA-Warnung",
+   "summary": "Matt Corallo plädiert dafür, secp256k1 in Bitcoin optional zu erhalten – trotz Sicherheitsbedenken und neuer Alternativen wie Waystone.",
+   "ts": 1798736165,
+   "url": "https://nerdminer.de/blogs/news/matt-corallo-waystone-secp256k1-optionale-signatur",
+   "author": "Yannic Fraebel"
+  },
   {
    "id": "kasachstan-bitcoin-mining-national-115f8",
    "title": "Kasachstan speist erstmals geschürfte Bitcoin in staatliche Krypto-Reserve ein",
@@ -232,14 +240,6 @@
    "summary": "Anthony Scaramucci erwartet weitere Bitcoin-Kapitulation bis in die niedrigen 30.000er. Sicherheit und ein mögliches Upgrade stehen im Fokus.",
    "ts": 1797149755,
    "url": "https://nerdminer.de/blogs/news/scaramucci-bitcoin-kurs-niedriger-30000er-bereich-verkaufswelle",
-   "author": "Yannic Fraebel"
-  },
-  {
-   "id": "td-cowen-senkt-bitcoin-prognose-20-fe8a2",
-   "title": "TD Cowen senkt Bitcoin-Prognose für 2027 auf 104.038 US-Dollar – Quantenrisiken im Fokus",
-   "summary": "TD Cowen reduziert die Bitcoin-Prognose für 2027 auf 104.038 US-Dollar. Quantencomputer und KI sorgen für Unsicherheit am Krypto-Markt.",
-   "ts": 1797113032,
-   "url": "https://nerdminer.de/blogs/news/td-cowen-senkt-bitcoin-prognose-2027-um-35-prozent",
    "author": "Yannic Fraebel"
   }
  ]

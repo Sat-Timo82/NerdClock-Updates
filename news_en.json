@@ -1,8 +1,24 @@
 {
- "updated": 1798713493,
+ "updated": 1798742294,
  "mode": "stichworte",
  "lang": "en",
  "items": [
+  {
+   "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+   "summary": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.",
+   "source": "Decrypt",
+   "ts": 1798732863,
+   "url": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
+   "ad": false
+  },
+  {
+   "title": "Saylor's 2140 Bitcoin Prediction: Satoshi's Stash Intact, Last Coin Mined, Network Stronger",
+   "summary": "Michael Saylor predicts Bitcoin will keep producing blocks and grow more secure after issuance ends, with coins attributed to Satoshi Nakamoto remaining untouched. He imagines great-grandchildren asking whether people could really buy a whole bitcoin.",
+   "source": "Bitcoin.com News",
+   "ts": 1798722000,
+   "url": "https://news.bitcoin.com/featured/saylors-2140-bitcoin-prediction-satoshis-stash-intact-last-coin-mined-network-stronger/",
+   "ad": false
+  },
   {
    "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
    "summary": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
@@ -65,22 +81,6 @@
    "source": "Cointelegraph",
    "ts": 1798647692,
    "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=",
-   "ad": false
-  },
-  {
-   "title": "Satoshi's estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director…",
-   "summary": "A Coinbase executive has released his findings on the Bitcoin creator's early mining activity, inviting independent examination of the data.",
-   "source": "The Block",
-   "ts": 1798641971,
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-4580",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom",
-   "summary": "The bitcoin price traded near $48,600 Wednesday morning after an overnight bounce from $47,640.41, leaving bitcoin 44.5% lower for 2026 after a December sell-off driven by cryptography fears. This post Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom first appeared on Bitcoin Magazine…",
-   "source": "Bitcoin Magazine",
-   "ts": 1798639021,
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600",
    "ad": false
   }
  ]
