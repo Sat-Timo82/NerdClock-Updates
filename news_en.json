@@ -1,8 +1,32 @@
 {
- "updated": 1798819359,
+ "updated": 1798841521,
  "mode": "stichworte",
  "lang": "en",
  "items": [
+  {
+   "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+   "summary": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and why it may be happening now.",
+   "source": "Decrypt",
+   "ts": 1798826463,
+   "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+   "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
+   "source": "Cointelegraph",
+   "ts": 1798820053,
+   "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss_tag_bi",
+   "ad": false
+  },
+  {
+   "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+   "summary": "Bitcoin's quantum scare cost holders dearly in December. Learn what's at risk, what isn't, and how to check your own wallet for free.",
+   "source": "Decrypt",
+   "ts": 1798819264,
+   "url": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+   "ad": false
+  },
   {
    "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
    "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin's price fell more than 43%.",
@@ -57,30 +81,6 @@
    "source": "The Block",
    "ts": 1798708415,
    "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-   "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
-   "source": "Cointelegraph",
-   "ts": 1798706309,
-   "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inb",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-   "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
-   "source": "Cointelegraph",
-   "ts": 1798693747,
-   "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campai",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-   "summary": "Bitcoin's early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
-   "source": "Cointelegraph",
-   "ts": 1798683245,
-   "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaig",
    "ad": false
   }
  ]
