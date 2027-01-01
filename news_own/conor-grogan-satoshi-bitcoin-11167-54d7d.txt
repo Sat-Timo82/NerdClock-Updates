@@ -1,0 +1,13 @@
+Neue Schätzung zu Satoshis Bitcoin-Beständen
+
+Conor Grogan, Senior Director bei Coinbase, hat ein Open-Source-Ledger veröffentlicht, das Satoshi Nakamotos ungenutzte originale Mining-Rewards auf 1.116.702,49 BTC beziffert. Bei einem Bitcoin-Kurs von 47.975 US-Dollar am 29. Dezember entsprach dies einem Wert von rund 53,6 Milliarden US-Dollar – etwa 1 Milliarde Dollar mehr als bisher angenommen.
+
+Analyse von mehr als 22.000 Blocks
+
+Grogans Ledger untersucht 22.334 Blocks und verfolgt das vermutete Mining-Muster bis Block 54.316. Die Analyse berücksichtigt einen charakteristischen Rückgang der Mining-Aktivität in den Jahren 2009 und 2010. Nahezu alle 350 möglichen Blocks aus dem Frühjahr 2010 blieben bislang unspent.
+
+Keine eindeutige Bestätigung der Eigentümerschaft
+
+Die Schätzung liegt je nach Einordnung von Grenzfällen zwischen 1.104.802,49 und 1.119.302,49 BTC. Grogan betont, dass das Muster weder Satoshis rechtliches Eigentum noch den Besitz der Private Keys beweist. Die Daten stehen zum Download bereit und können offline unabhängig überprüft werden.
+
+Dein Bitcoin-Miner für zu Hause

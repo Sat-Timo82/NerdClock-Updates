@@ -1,8 +1,24 @@
 {
- "updated": 1798742294,
+ "updated": 1798762854,
  "mode": "stichworte",
  "lang": "fr",
  "items": [
+  {
+   "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and…",
+   "summary": "Crypto stocks had a rough 2026. MSTR fell 60% and COIN 58%, while Riot gained on AI data center deals. GEMI and XXII dropped over 90%.",
+   "source": "The Block",
+   "ts": 1798745462,
+   "url": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
+   "ad": false
+  },
+  {
+   "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum…",
+   "summary": "CryptoQuant's downside, base, and upside estimates for bitcoin's 2027 high are $74,000, $84,000, and $99,000.",
+   "source": "The Block",
+   "ts": 1798743698,
+   "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-45810",
+   "ad": false
+  },
   {
    "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
    "summary": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.",
@@ -65,22 +81,6 @@
    "source": "Bitcoin Magazine",
    "ts": 1798670185,
    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
-   "ad": false
-  },
-  {
-   "title": "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin's",
-   "summary": "The NSA and four other U.S. government offices urged companies to speed up their move to post-quantum cryptography, flagging categories that include the elliptic curve behind bitcoin's signatures. This post NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin's first appeared on Bitcoin Magazine and is…",
-   "source": "Bitcoin Magazine",
-   "ts": 1798669959,
-   "url": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration",
-   "ad": false
-  },
-  {
-   "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-   "summary": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
-   "source": "Cointelegraph",
-   "ts": 1798647692,
-   "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=",
    "ad": false
   }
  ]

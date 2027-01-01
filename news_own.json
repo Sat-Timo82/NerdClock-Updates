@@ -1,7 +1,15 @@
 {
- "updated": 1798742294,
+ "updated": 1798762854,
  "source": "Nerdminer.de",
  "items": [
+  {
+   "id": "conor-grogan-satoshi-bitcoin-11167-54d7d",
+   "title": "Satoshi Nakamoto soll 1 Milliarde Dollar mehr besitzen als bisher angenommen",
+   "summary": "Coinbase-Director Conor Grogan schätzt Satoshis ungenutzte Mining-Rewards auf 1,116 Millionen BTC im Wert von rund 53,6 Milliarden Dollar.",
+   "ts": 1798736165,
+   "url": "https://nerdminer.de/blogs/news/conor-grogan-satoshi-bitcoin-1116702-btc-22334-blocke",
+   "author": "Yannic Fraebel"
+  },
   {
    "id": "matt-corallo-waystone-secp256k1-op-8c010",
    "title": "Bitcoin-Entwickler verteidigt secp256k1 trotz NSA-Warnung",
@@ -232,14 +240,6 @@
    "summary": "Nach einer NSA-Warnung wurden Bitcoin im Wert von über 30 Mrd. US-Dollar aus potenziell quantengefährdeten Adressen verschoben.",
    "ts": 1797247794,
    "url": "https://nerdminer.de/blogs/news/bitcoin-30-milliarden-quantenangriffsgefaehrdete-adressen",
-   "author": "Yannic Fraebel"
-  },
-  {
-   "id": "scaramucci-bitcoin-kurs-niedriger--67470",
-   "title": "Scaramucci warnt: Bitcoin könnte auf knapp über 30.000 US-Dollar fallen",
-   "summary": "Anthony Scaramucci erwartet weitere Bitcoin-Kapitulation bis in die niedrigen 30.000er. Sicherheit und ein mögliches Upgrade stehen im Fokus.",
-   "ts": 1797149755,
-   "url": "https://nerdminer.de/blogs/news/scaramucci-bitcoin-kurs-niedriger-30000er-bereich-verkaufswelle",
    "author": "Yannic Fraebel"
   }
  ]
