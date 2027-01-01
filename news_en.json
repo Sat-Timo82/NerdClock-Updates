@@ -1,8 +1,16 @@
 {
- "updated": 1798788908,
+ "updated": 1798819359,
  "mode": "stichworte",
  "lang": "en",
  "items": [
+  {
+   "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+   "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin's price fell more than 43%.",
+   "source": "Cointelegraph",
+   "ts": 1798810383,
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "ad": false
+  },
   {
    "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and…",
    "summary": "Crypto stocks had a rough 2026. MSTR fell 60% and COIN 58%, while Riot gained on AI data center deals. GEMI and XXII dropped over 90%.",
@@ -73,14 +81,6 @@
    "source": "Cointelegraph",
    "ts": 1798683245,
    "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaig",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
-   "summary": "The bitcoin price surged to $49,946.35 on Wednesday evening, up 3.8% from its early-afternoon low, even as Fed minutes signaled more rate hikes and crypto stocks closed lower. This post Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
-   "source": "Bitcoin Magazine",
-   "ts": 1798670185,
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
    "ad": false
   }
  ]
