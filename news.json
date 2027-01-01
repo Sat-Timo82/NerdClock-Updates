@@ -1,8 +1,24 @@
 {
- "updated": 1798762854,
+ "updated": 1798788908,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "Bitcoin startet ins neue Jahr: Steigende Ölpreise trüben die Aussichten",
+   "summary": "Berichte über neue US-Angriffe auf den Iran treiben die Inflationssorgen an. Eine weitere Zinserhöhung wird damit wahrscheinlicher. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798787406,
+   "url": "https://www.btc-echo.de/news/bitcoin-startet-ins-neue-jahr-steigende-oelpreise-trueben-die-aussichten-243269/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin-Haltefrist vor der Abschaffung: Das müssen Anleger für 2027 wissen",
+   "summary": "Die Abschaffung der Bitcoin-Haltefrist ist vorerst vertagt. Trotzdem könnte ein einziger Tag darüber entscheiden, wie Krypto-Gewinne künftig besteuert werden. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798772400,
+   "url": "https://www.btc-echo.de/news/bitcoin-haltefrist-vor-der-abschaffung-das-muessen-anleger-fuer-2027-wissen-243135/",
+   "ad": false
+  },
   {
    "title": "Pleiten, Pech und Pannen: So lief 2026 für Bitcoin und Co.",
    "summary": "Selbst hartgesottene Bitcoin-Anleger brauchten in diesem Jahr starke Nerven. Das waren die High- und Lowlights am Krypto-Markt 2026. Source: BTC-ECHO BTC-ECHO",
@@ -65,22 +81,6 @@
    "source": "BTC-ECHO",
    "ts": 1798650603,
    "url": "https://www.btc-echo.de/news/eigenheim-statt-bitcoin-was-an-der-anekdote-wirklich-dran-ist-243247/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin ETFs ziehen zum Jahresende nochmal an: Guter Start für 2027?",
-   "summary": "Zum Jahresende fließt wieder Geld in die Bitcoin ETFs. Für 2026 steht trotzdem ein Minus, doch unter der Oberfläche sieht es besser aus, als die Bilanz vermuten lässt. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798646400,
-   "url": "https://www.btc-echo.de/news/bitcoin-etfs-ziehen-zum-jahresende-nochmal-an-guter-start-fuer-2027-243168/",
-   "ad": false
-  },
-  {
-   "title": "Gerüchteküche auf X: Bitcoin aus der PlayStation 3?",
-   "summary": "Satoshi Nakamoto soll Bitcoin mit einer PlayStation 3 gemined haben. Was steckt hinter dem Gerücht und wie reich ist er wirklich? Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798640391,
-   "url": "https://www.btc-echo.de/news/geruechtekueche-auf-x-bitcoin-aus-der-playstation-3-243238/",
    "ad": false
   }
  ]
