@@ -25,3 +25,4 @@
 4126720	857f867969f8b71cd42199bea6c9f77a444547c0b09379d6e067042d0e9f50f6	/.nerdclock/blind/pak/de_24.pak	files/blind/de_24.pak
 4126735	9c52b7213fbee29ce95fa4484e309c18066fa5dc17170912620502aa5e44d547	/.nerdclock/blind/pak/de_25.pak	files/blind/de_25.pak
 336492	07c16c889816fa3eda38e4249a8bcf4f7fe723e89b606d43431af5a5d072e980	/.nerdclock/blind/pak/de_26.pak	files/blind/de_26.pak
+2770661	e87040de32b4635980c982abe1e7d47a19be99af1d3e84712d8c0d84f19a2cc8	/.nerdclock/blind/pak/de_27.pak	files/blind/de_27.pak
