@@ -1,5 +1,5 @@
 {
- "updated": 1798841521,
+ "updated": 1798858468,
  "mode": "stichworte",
  "lang": "de",
  "items": [
@@ -65,14 +65,6 @@
    "source": "BTC-ECHO",
    "ts": 1798687800,
    "url": "https://www.btc-echo.de/news/nur-10-bis-15-prozent-in-bitcoin-so-wuerde-benjamin-cowen-investieren-243240/",
-   "ad": false
-  },
-  {
-   "title": "US-Behörden konkretisieren Kryptografie-Warnung – Bitcoin-Upgrade nimmt Gestalt an",
-   "summary": "US-Behörden liefern Details zu den von KI-Durchbrüchen betroffenen kryptografischen Verfahren. Fast zeitgleich erzielen Bitcoin-Entwickler wichtige Fortschritte beim geplanten Post-Quanten-Upgrade.",
-   "source": "Blocktrainer",
-   "ts": 1798673914,
-   "url": "https://www.blocktrainer.de/blog/us-regierung-konkretisiert-kryptografie-warnung-bitcoin-upgrade-nimmt-gestalt-an",
    "ad": false
   }
  ]

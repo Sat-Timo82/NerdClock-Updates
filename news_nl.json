@@ -1,8 +1,16 @@
 {
- "updated": 1798841521,
+ "updated": 1798858468,
  "mode": "stichworte",
  "lang": "nl",
  "items": [
+  {
+   "title": "Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran",
+   "summary": "The bitcoin price fell below $47,000 on New Year's Day after the U.S. and Israel launched new strikes on Iran and Tehran fired missiles toward Israel. This post Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+   "source": "Bitcoin Magazine",
+   "ts": 1798855011,
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-47000-iran",
+   "ad": false
+  },
   {
    "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
    "summary": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and why it may be happening now.",
@@ -57,14 +65,6 @@
    "source": "Decrypt",
    "ts": 1798732863,
    "url": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
-   "ad": false
-  },
-  {
-   "title": "Saylor's 2140 Bitcoin Prediction: Satoshi's Stash Intact, Last Coin Mined, Network Stronger",
-   "summary": "Michael Saylor predicts Bitcoin will keep producing blocks and grow more secure after issuance ends, with coins attributed to Satoshi Nakamoto remaining untouched. He imagines great-grandchildren asking whether people could really buy a whole bitcoin.",
-   "source": "Bitcoin.com News",
-   "ts": 1798722000,
-   "url": "https://news.bitcoin.com/featured/saylors-2140-bitcoin-prediction-satoshis-stash-intact-last-coin-mined-network-stronger/",
    "ad": false
   },
   {
