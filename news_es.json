@@ -1,14 +1,22 @@
 {
- "updated": 1798858468,
+ "updated": 1798884705,
  "mode": "stichworte",
  "lang": "es",
  "items": [
   {
-   "title": "Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran",
-   "summary": "The bitcoin price fell below $47,000 on New Year's Day after the U.S. and Israel launched new strikes on Iran and Tehran fired missiles toward Israel. This post Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
-   "source": "Bitcoin Magazine",
-   "ts": 1798855011,
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-47000-iran",
+   "title": "Researcher Links Satoshi's First Bitcoin to 5-GPU Nvidia Rig",
+   "summary": "Timo Hanke links Satoshi's Bitcoin mining to five Nvidia 9600 GT GPUs, countering PS3 rumors.",
+   "source": "Bitcoin.com News",
+   "ts": 1798876800,
+   "url": "https://news.bitcoin.com/featured/researcher-links-satoshis-first-bitcoin-to-5-gpu-nvidia-rig/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin Sinks to $46.5K as US and Israel Strike Iran",
+   "summary": "Bitcoin drops to $46,500 with $465M+ liquidated as US and Israel launch new strikes on Iran.",
+   "source": "Bitcoin.com News",
+   "ts": 1798862400,
+   "url": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/",
    "ad": false
   },
   {
@@ -73,14 +81,6 @@
    "source": "Cointelegraph",
    "ts": 1798712750,
    "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_par",
-   "ad": false
-  },
-  {
-   "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion…",
-   "summary": "The North Korean man allegedly took part in an organized online fraud scheme targeting American and Canadian nationals.",
-   "source": "The Block",
-   "ts": 1798708415,
-   "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
    "ad": false
   }
  ]

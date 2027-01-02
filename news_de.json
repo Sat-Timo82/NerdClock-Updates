@@ -1,8 +1,24 @@
 {
- "updated": 1798858468,
+ "updated": 1798884705,
  "mode": "stichworte",
  "lang": "de",
  "items": [
+  {
+   "title": "USA und Israel greifen Iran an: Bitcoin verliert seine Neujahrsgewinne",
+   "summary": "Über Nacht wurden gehebelte Bitcoin-Wetten im Wert von Hunderten Millionen US-Dollar liquidiert. Der Ölmarkt verheißt nichts Gutes. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798873753,
+   "url": "https://www.btc-echo.de/news/usa-und-israel-greifen-iran-an-bitcoin-verliert-seine-neujahrsgewinne-243278/",
+   "ad": false
+  },
+  {
+   "title": "Bitcoin 2027: Droht der größte Glaubenskrieg seit den Blocksize Wars?",
+   "summary": "Die Blocksize Wars endeten in mehreren Bitcoin-Aufspaltungen. Zehn Jahre danach steht die Community wieder vor einer wegweisenden Entscheidung. Source: BTC-ECHO BTC-ECHO",
+   "source": "BTC-ECHO",
+   "ts": 1798858800,
+   "url": "https://www.btc-echo.de/news/bitcoin-2027-droht-der-groesste-glaubenskrieg-seit-den-blocksize-wars-243207/",
+   "ad": false
+  },
   {
    "title": "Bitcoin: Das Krisenjahr 2026 im Rückblick – Welche Chancen bietet 2027?",
    "summary": "Bitcoin ist im herausfordernden Jahr 2026 um mehr als 43 % gefallen. Was belastete den Kurs und welche Chancen und Risiken bringt 2027 mit sich?",
@@ -41,30 +57,6 @@
    "source": "BTC-ECHO",
    "ts": 1798740000,
    "url": "https://www.btc-echo.de/news/bitcoin-rueckblick-2026-243241/",
-   "ad": false
-  },
-  {
-   "title": "Bitcoin-Steuer ab 2027: Kippt der Stichtag doch noch?",
-   "summary": "Ab morgen greift der Stichtag aus dem Entwurf zur Abschaffung der Bitcoin-Haltefrist, beschlossen ist aber nichts. Frank Schäffler erklärt, wo das Gesetz noch scheitern kann und warum er den Stichtag für rechtlich angreifbar hält. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798711200,
-   "url": "https://www.btc-echo.de/news/das-raet-frank-schaeffler-bitcoin-anlegern-wegen-der-steuer-243184/",
-   "ad": false
-  },
-  {
-   "title": "Hat Bitcoin seinen Boden gefunden? BTC-Kurs steigt über 50.000 US-Dollar",
-   "summary": "So viele offene Bitcoin-Futures gab es zuletzt im Oktober 2025. Die US-Notenbank stellt derweil weitere Zinserhöhungen in Aussicht. Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798700655,
-   "url": "https://www.btc-echo.de/news/hat-bitcoin-seinen-baerenmarktboden-bereits-gefunden-243255/",
-   "ad": false
-  },
-  {
-   "title": "Nur 10 bis 15 Prozent in Bitcoin? So würde Benjamin Cowen investieren",
-   "summary": "Krypto-Analyst Benjamin Cowen steckt deutlich mehr Geld in Aktien als in Krypto. Wie viel Prozent sollte Bitcoin im Portfolio ausmachen? Source: BTC-ECHO BTC-ECHO",
-   "source": "BTC-ECHO",
-   "ts": 1798687800,
-   "url": "https://www.btc-echo.de/news/nur-10-bis-15-prozent-in-bitcoin-so-wuerde-benjamin-cowen-investieren-243240/",
    "ad": false
   }
  ]
